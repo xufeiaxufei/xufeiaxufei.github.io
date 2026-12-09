@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>撕日 TearDay — 隐私政策 / Privacy Policy</title>
+  <meta name="description" content="TearDay (撕日) Privacy Policy — 100% offline, zero tracking, zero ads." />
+  <style>
+    :root {
+      --paper: #faf6ef;
+      --card: #fffdf9;
+      --ink: #241f1c;
+      --muted: #6c625a;
+      --vermilion: #c2422d;
+      --gold: #c49746;
+      --border: rgba(36, 31, 28, 0.10);
+      --soft: rgba(194, 66, 45, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(196, 151, 70, 0.09), transparent 42%),
+        radial-gradient(circle at 86% 24%, rgba(194, 66, 45, 0.06), transparent 44%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 18px 48px rgba(36, 31, 28, 0.07);
+      overflow: hidden;
+    }
+    .top-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--vermilion), var(--gold), var(--vermilion));
+    }
+    .inner {
+      padding: 32px 28px 36px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .seal {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--vermilion);
+      color: #fffdf9;
+      display: grid;
+      place-items: center;
+      font-family: "Songti SC", "STSong", Georgia, serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      box-shadow: inset 0 0 0 2px rgba(255, 253, 249, 0.25);
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(36, 31, 28, 0.05);
+      padding: 4px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--vermilion);
+      color: #fffdf9;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 10px;
+    }
+    .badge {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--vermilion);
+      background: var(--soft);
+      border: 1px solid rgba(194, 66, 45, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    section {
+      margin-top: 24px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--vermilion);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    p, li {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: #3a3430;
+    }
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+    .summary-box {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(196, 151, 70, 0.08);
+      border: 1px solid rgba(196, 151, 70, 0.24);
+      font-size: 14px;
+      color: #443929;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    a {
+      color: var(--vermilion);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .hidden { display: none; }
+    @media (max-width: 560px) {
+      .inner { padding: 24px 18px 28px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar"></div>
+    <div class="inner">
+      <header>
+        <div class="brand">
+          <div class="seal" aria-hidden="true">撕日</div>
+          <div>
+            <h1>撕日 TearDay · 隐私政策</h1>
+            <p class="subtitle">Privacy Policy · 更新日期 / Effective Date: 2026-12-09</p>
+          </div>
+        </div>
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button class="lang-btn active" id="btn-zh" type="button" onclick="setLang('zh')">中文</button>
+          <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">English</button>
+          <button class="lang-btn" id="btn-both" type="button" onclick="setLang('both')">中 / EN</button>
+        </div>
+      </header>
+
+      <!-- 中文版 -->
+      <article id="lang-zh">
+        <div class="badges">
+          <span class="badge">100% 本地离线存储</span>
+          <span class="badge">零广告 · 零埋点追踪</span>
+          <span class="badge">无需注册登录</span>
+          <span class="badge">照片仅留存在本机</span>
+        </div>
+
+        <div class="summary-box">
+          <strong>核心承诺：</strong>《撕日（TearDay）》是一款以隐私与静谧体验为核心的东方岁月手撕日历应用。我们<strong>不收集、不上传、不共享、不出售</strong>您的任何个人身份信息、使用轨迹或日历手记。
+        </div>
+
+        <section>
+          <h2>一、我们不会收集的信息</h2>
+          <ul>
+            <li>不要求您注册账号，也不收集姓名、手机号、邮箱、设备广告标识符（IDFA）或精确地理位置。</li>
+            <li>不接入任何第三方广告 SDK、行为分析 SDK 或跨应用追踪框架。</li>
+            <li>不会将您的生辰年份、生肖信息、重要日子或手记正文上传至任何外部服务器。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>二、本地数据存储方式</h2>
+          <p>您在应用内创建的所有内容，包括：已撕日历档案、手记感悟、自定义重要日子、生辰年柱设定、皮肤与音效偏好，均通过 Apple 系统级本地存储（SwiftData、UserDefaults 及用于桌面/锁屏小组件共享的本地 App Group）<strong>仅保存在您当前设备中</strong>。</p>
+          <p>您可以随时在应用内删除单条记录，或通过卸载应用彻底清除设备上的全部本地数据。</p>
+        </section>
+
+        <section>
+          <h2>三、相册权限说明（仅在您主动使用时触发）</h2>
+          <p>当您主动为某一日的时光手记添加配图，或将撕下的日历页保存为纪念海报至系统相册时，系统会请求相册访问权限。所选图片仅用于本地展示与本地海报导出，绝不会上传至任何服务器。</p>
+        </section>
+
+        <section>
+          <h2>四、应用内购买与订阅（StoreKit 2）</h2>
+          <p>撕日 Pro 会员（月度、年度订阅及终身买断）与恢复购买流程完全由 Apple App Store 及 StoreKit 2 安全处理。我们无法获取、也绝不存储您的 Apple ID、银行卡或支付账单信息。</p>
+          <p>订阅续费与取消管理均由 Apple 在您设备的「设置 → Apple 账户 → 订阅」中统一提供，遵循 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（EULA）</a>。</p>
+        </section>
+
+        <section>
+          <h2>五、儿童隐私保护</h2>
+          <p>由于本应用不收集任何个人数据，亦不会有意向任何年龄段用户（包括 13 岁以下儿童）收集个人信息。</p>
+        </section>
+
+        <section>
+          <h2>六、政策更新与联系我们</h2>
+          <p>如未来版本新增需要联网的功能（例如您主动开启的云同步），我们将在功能上线前更新本隐私政策，并在应用内明确告知并征得您的同意。</p>
+          <p>若您对本隐私政策有任何疑问或建议，请通过邮件联系 TearDay Studio：<a href="mailto:18855974469@163.com">18855974469@163.com</a>。</p>
+        </section>
+      </article>
+
+      <!-- English Version -->
+      <article id="lang-en" class="hidden" style="margin-top: 28px;">
+        <div class="badges">
+          <span class="badge">100% On-Device Offline Storage</span>
+          <span class="badge">Zero Ads · Zero Tracking</span>
+          <span class="badge">No Account Required</span>
+          <span class="badge">Photos Stay on Your Device</span>
+        </div>
+
+        <div class="summary-box">
+          <strong>Our Core Promise:</strong> TearDay (撕日) is an offline-first cultural tear-off calendar crafted for calm and privacy. We <strong>do not collect, transmit, track, share, or sell</strong> your personal data, journal entries, or calendar usage.
+        </div>
+
+        <section>
+          <h2>1. Information We Do Not Collect</h2>
+          <ul>
+            <li>No account sign-up is required, and we do not collect your name, phone number, email address, advertising identifier (IDFA), or precise location.</li>
+            <li>TearDay includes zero third-party advertising SDKs, behavioral analytics SDKs, or cross-app tracking technologies.</li>
+            <li>Your birth year / zodiac profile, special days, and daily journal notes are never uploaded to any external server.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>2. Local On-Device Storage</h2>
+          <p>All content you create in TearDay—including torn calendar pages, keepsake notes, special days, birth-year preferences, skins, and sound settings—is stored <strong>exclusively on your device</strong> using Apple's native storage frameworks (SwiftData, UserDefaults, and a local App Group container solely to display your own Home Screen and Lock Screen widgets).</p>
+          <p>You can delete individual records inside the app at any time, or remove all local data completely by uninstalling the app.</p>
+        </section>
+
+        <section>
+          <h2>3. Photo Library Access (Optional)</h2>
+          <p>Photo Library access is requested only when you explicitly attach a photo to a keepsake note or export a calendar page poster to your device Photos. Selected photos are processed locally and never leave your device.</p>
+        </section>
+
+        <section>
+          <h2>4. In-App Purchases &amp; Subscriptions (StoreKit 2)</h2>
+          <p>TearDay Pro purchases (monthly, annual, and lifetime) and purchase restoration are handled exclusively by Apple via the App Store and StoreKit 2. We never receive or store your Apple ID credentials or payment information.</p>
+          <p>Subscriptions can be managed or canceled anytime in your device's Settings → Apple Account → Subscriptions, governed by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Standard End User License Agreement (EULA)</a>.</p>
+        </section>
+
+        <section>
+          <h2>5. Children's Privacy</h2>
+          <p>Because TearDay does not collect personal information from anyone, we do not knowingly collect any personal information from children under 13 (or the applicable minimum age in your jurisdiction).</p>
+        </section>
+
+        <section>
+          <h2>6. Policy Updates &amp; Contact Us</h2>
+          <p>If a future version introduces any optional network-enabled feature, we will update this Privacy Policy before release and clearly inform you inside the app.</p>
+          <p>If you have any questions about this Privacy Policy, please contact TearDay Studio at <a href="mailto:18855974469@163.com">18855974469@163.com</a>.</p>
+        </section>
+      </article>
+
+      <footer>
+        <span>© 2026 TearDay Studio · 撕日</span>
+        <span>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple EULA)</a>
+        </span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    function setLang(mode) {
+      var zh = document.getElementById('lang-zh');
+      var en = document.getElementById('lang-en');
+      document.getElementById('btn-zh').classList.toggle('active', mode === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', mode === 'en');
+      document.getElementById('btn-both').classList.toggle('active', mode === 'both');
+      zh.classList.toggle('hidden', mode === 'en');
+      en.classList.toggle('hidden', mode === 'zh');
+      en.style.borderTop = (mode === 'both') ? '1px dashed rgba(36, 31, 28, 0.14)' : 'none';
+      en.style.paddingTop = (mode === 'both') ? '24px' : '0';
+    }
+    (function initLang() {
+      var lang = (navigator.language || '').toLowerCase();
+      if (lang && !lang.startsWith('zh')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
