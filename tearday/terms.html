@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>撕日 TearDay — 使用条款 / Terms of Use</title>
+  <meta name="description" content="TearDay (撕日) Terms of Use & EULA — subscriptions, lifetime scope, cultural disclaimer, and Apple Standard EULA." />
+  <style>
+    :root {
+      --paper: #faf6ef;
+      --card: #fffdf9;
+      --ink: #241f1c;
+      --muted: #6c625a;
+      --vermilion: #c2422d;
+      --gold: #c49746;
+      --border: rgba(36, 31, 28, 0.10);
+      --soft: rgba(194, 66, 45, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(196, 151, 70, 0.09), transparent 42%),
+        radial-gradient(circle at 86% 24%, rgba(194, 66, 45, 0.06), transparent 44%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 18px 48px rgba(36, 31, 28, 0.07);
+      overflow: hidden;
+    }
+    .top-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--vermilion), var(--gold), var(--vermilion));
+    }
+    .inner {
+      padding: 32px 28px 36px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .seal {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--vermilion);
+      color: #fffdf9;
+      display: grid;
+      place-items: center;
+      font-family: "Songti SC", "STSong", Georgia, serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      box-shadow: inset 0 0 0 2px rgba(255, 253, 249, 0.25);
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(36, 31, 28, 0.05);
+      padding: 4px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--vermilion);
+      color: #fffdf9;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 10px;
+    }
+    .badge {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--vermilion);
+      background: var(--soft);
+      border: 1px solid rgba(194, 66, 45, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    section {
+      margin-top: 24px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--vermilion);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    p, li {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: #3a3430;
+    }
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+    .summary-box {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(196, 151, 70, 0.08);
+      border: 1px solid rgba(196, 151, 70, 0.24);
+      font-size: 14px;
+      color: #443929;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    a {
+      color: var(--vermilion);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .hidden { display: none; }
+    @media (max-width: 560px) {
+      .inner { padding: 24px 18px 28px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar"></div>
+    <div class="inner">
+      <header>
+        <div class="brand">
+          <div class="seal" aria-hidden="true">撕日</div>
+          <div>
+            <h1>撕日 TearDay · 使用条款</h1>
+            <p class="subtitle">Terms of Use · 更新日期 / Effective Date: 2026-12-11</p>
+          </div>
+        </div>
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button class="lang-btn active" id="btn-zh" type="button" onclick="setLang('zh')">中文</button>
+          <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">English</button>
+          <button class="lang-btn" id="btn-both" type="button" onclick="setLang('both')">中 / EN</button>
+        </div>
+      </header>
+
+      <!-- 中文版 -->
+      <article id="lang-zh">
+        <div class="badges">
+          <span class="badge">并入 Apple 标准 EULA</span>
+          <span class="badge">透明自动续费说明</span>
+          <span class="badge">传统文化娱乐参考</span>
+          <span class="badge">100% 本地离线隐私</span>
+        </div>
+
+        <div class="summary-box">
+          <strong>条款摘要：</strong>下载或使用《撕日（TearDay）》即表示您同意本使用条款及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（Standard EULA）</a>。所有应用内购买、订阅续费与取消均由 Apple App Store 安全透明地管理。
+        </div>
+
+        <section>
+          <h2>一、许可范围与 Apple 标准协议</h2>
+          <p>《撕日（TearDay）》由 TearDay Studio 开发并通过 Apple App Store 提供。本应用授予您一项有限的、非独占、不可转让的个人非商业使用许可。</p>
+          <p>本使用条款作为补充说明，<strong>明确并入并受 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 授权应用程序标准最终用户许可协议（Standard EULA）</a> 管辖</strong>。若本条款任何内容与 Apple 标准 EULA 存在冲突，以 Apple 标准 EULA 及您所在地区的强制适用法律为准。</p>
+        </section>
+
+        <section>
+          <h2>二、传统文化与黄历内容免责声明</h2>
+          <p>本应用内置的农历换算、二十四节气、干支纪日、传统黄历宜忌、生肖契合与择吉参考，均基于公开的传统历法与东方民俗文化整理制作，<strong>仅供传统文化欣赏、日常节奏仪式感与生活趣味参考</strong>。</p>
+          <p>上述内容不构成任何医疗、健康、金融投资、法律或重大人生决策的专业建议，请您结合自身实际情况理性判断。</p>
+        </section>
+
+        <section>
+          <h2>三、TearDay Pro 订阅、免费试用与终身买断</h2>
+          <ul>
+            <li><strong>自动续期订阅（月度 / 年度）</strong>：确认购买后费用将通过您的 Apple ID 账户结算。若某方案含免费试用期（仅限 Apple 判定符合首购试用资格的用户），试用结束前至少 24 小时未取消将自动转为所选付费周期继续扣费。</li>
+            <li><strong>管理与取消订阅</strong>：订阅将在当前周期结束前 24 小时内自动续费。您可随时在设备的「设置 → Apple 账户 → 订阅」中管理或取消自动续订，取消后您仍可继续使用当前已付费周期的 Pro 权益直至周期届满。</li>
+            <li><strong>终身买断权益范围</strong>：「终身买断（Lifetime）」为一次性非消耗型购买，永久解锁 TearDay Pro 全部核心功能（未来 90 天择吉、无限时光柜、无限特殊日子、专属深度流年解读、私人画册等）及当前全部常驻 Pro 主题皮肤；未来版本若推出独立限定联名/典藏皮肤包或独立增值服务，将按需另售，不强制消费。</li>
+            <li><strong>恢复购买与退款</strong>：在同 Apple ID 下的新设备或重装后，您可通过应用内「恢复购买」免费恢复既有权益。所有支付结算与退款均由 Apple 统一处理，如需申请退款请前往 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">Apple 报告问题页面</a>。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>四、本地数据与用户自定义内容</h2>
+          <p>您在应用内创建的日历手记、特殊日子、生辰档案以及通过系统相册选择器导入「私人画册」的图片均仅保存在您当前设备本地（详情请参阅 <a href="./privacy.html">隐私政策</a>）。</p>
+          <p>请您确保导入私人画册的图片为您合法拥有或已获授权使用。由于本应用当前采用 100% 本地离线存储且无需注册账号，卸载应用将清除本机数据，暂不自动跨设备云同步。</p>
+        </section>
+
+        <section>
+          <h2>五、知识产权与合理使用</h2>
+          <p>《撕日（TearDay）》的软件代码、界面设计、原创插画皮肤、篆印视觉及定制音效均受著作权法与相关知识产权法律保护。欢迎您将应用生成的日历海报用于个人分享或个人壁纸，但未经书面许可，不得对本应用进行反向工程、批量提取内置素材或用于任何商业再分发。</p>
+        </section>
+
+        <section>
+          <h2>六、条款变更与联系我们</h2>
+          <p>如未来版本新增云同步或其他服务形态，我们将在上线前更新本条款并在本页面公布最新生效日期。您对本条款有任何疑问，请联系 TearDay Studio：<a href="mailto:18855974469@163.com">18855974469@163.com</a>。</p>
+        </section>
+      </article>
+
+      <!-- English Version -->
+      <article id="lang-en" class="hidden" style="margin-top: 28px;">
+        <div class="badges">
+          <span class="badge">Incorporates Apple Standard EULA</span>
+          <span class="badge">Transparent Auto-Renewal Terms</span>
+          <span class="badge">Cultural &amp; Lifestyle Reference</span>
+          <span class="badge">100% On-Device Privacy</span>
+        </div>
+
+        <div class="summary-box">
+          <strong>Summary:</strong> By downloading or using TearDay (撕日), you agree to these Terms of Use and <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Standard End User License Agreement (EULA)</a>. All purchases, renewals, cancellations, and refunds are handled securely through the Apple App Store.
+        </div>
+
+        <section>
+          <h2>1. License &amp; Apple Standard EULA</h2>
+          <p>TearDay is developed by TearDay Studio and distributed via the Apple App Store. We grant you a limited, non-exclusive, non-transferable license for personal, non-commercial use.</p>
+          <p>These Terms supplement and <strong>explicitly incorporate <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Licensed Application Standard End User License Agreement (Standard EULA)</a></strong>. In the event of any conflict between these Terms and Apple's Standard EULA, Apple's Standard EULA and applicable mandatory law shall prevail.</p>
+        </section>
+
+        <section>
+          <h2>2. Cultural &amp; Almanac Content Disclaimer</h2>
+          <p>Lunar dates, solar terms, sexagenary pillars, traditional Good/Avoid almanac guidance, zodiac compatibility, and auspicious date suggestions in TearDay are curated from traditional East Asian calendrical culture <strong>solely for cultural appreciation, daily mindfulness, and entertainment purposes</strong>.</p>
+          <p>Nothing in the app constitutes medical, health, financial, legal, or professional advice. Please rely on your own judgment for important life decisions.</p>
+        </section>
+
+        <section>
+          <h2>3. TearDay Pro Subscriptions, Free Trials &amp; Lifetime Unlock</h2>
+          <ul>
+            <li><strong>Auto-Renewable Subscriptions (Monthly / Yearly):</strong> Payment is charged to your Apple ID account upon confirmation of purchase. Where an introductory free trial is offered (subject to Apple's eligibility rules), the subscription automatically converts to the selected paid plan unless canceled at least 24 hours before the trial ends.</li>
+            <li><strong>Managing &amp; Canceling:</strong> Subscriptions renew automatically unless canceled at least 24 hours before the end of the current billing period. You can manage or cancel anytime in your device's Settings → Apple Account → Subscriptions. Your Pro access continues through the end of the paid period.</li>
+            <li><strong>Lifetime Unlock Scope:</strong> "TearDay Pro Lifetime" is a one-time non-consumable purchase that permanently unlocks all core Pro features (90-day Auspicious Date Finder, unlimited Time Cabinet, unlimited Special Days, full birth-year almanac insights, Custom Photo Skins) and all permanent Pro skins. Future optional limited collector skin packs or standalone add-ons may be offered separately.</li>
+            <li><strong>Restoring &amp; Refunds:</strong> You may restore eligible purchases anytime via "Restore Purchases" in the app using the same Apple ID. All billing and refund requests are handled exclusively by Apple via <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. Local Storage &amp; User-Provided Content</h2>
+          <p>All journal notes, special days, birth profiles, and photos imported into Custom Photo Skins stay strictly on your device (see our <a href="./privacy.html">Privacy Policy</a> for details).</p>
+          <p>You are responsible for ensuring that any photo you select for Custom Photo Skins does not infringe third-party rights. Because TearDay is currently 100% offline with no cloud account, uninstalling the app removes all local on-device data.</p>
+        </section>
+
+        <section>
+          <h2>5. Intellectual Property &amp; Acceptable Use</h2>
+          <p>All source code, UI design, original illustrated skins, seal artwork, and bespoke audio assets in TearDay are protected by applicable intellectual property laws. You are welcome to share exported calendar posters personally or use them as personal wallpapers, but you may not reverse-engineer the app, extract bundled artwork in bulk, or redistribute its assets commercially without permission.</p>
+        </section>
+
+        <section>
+          <h2>6. Updates &amp; Contact Us</h2>
+          <p>We may update these Terms if future releases introduce new services such as optional cloud sync, and will post the updated effective date on this page. For questions or support, please contact TearDay Studio at <a href="mailto:18855974469@163.com">18855974469@163.com</a>.</p>
+        </section>
+      </article>
+
+      <footer>
+        <span>© 2026 TearDay Studio · 撕日</span>
+        <span class="links">
+          <a href="./privacy.html">Privacy Policy · 隐私政策</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>
+        </span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    function setLang(mode) {
+      var zh = document.getElementById('lang-zh');
+      var en = document.getElementById('lang-en');
+      document.getElementById('btn-zh').classList.toggle('active', mode === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', mode === 'en');
+      document.getElementById('btn-both').classList.toggle('active', mode === 'both');
+      zh.classList.toggle('hidden', mode === 'en');
+      en.classList.toggle('hidden', mode === 'zh');
+      en.style.borderTop = (mode === 'both') ? '1px dashed rgba(36, 31, 28, 0.14)' : 'none';
+      en.style.paddingTop = (mode === 'both') ? '24px' : '0';
+    }
+    (function initLang() {
+      var lang = (navigator.language || '').toLowerCase();
+      if (lang && !lang.startsWith('zh')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
