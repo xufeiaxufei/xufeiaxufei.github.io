@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一籤 OneLot — 隱私政策 / Privacy Policy</title>
+  <meta name="description" content="OneLot (一籤 / 一签) Privacy Policy — 100% offline, zero tracking, zero data collection." />
+  <style>
+    :root {
+      --paper: #f7f2e8;
+      --card: #fffdf8;
+      --ink: #241f1c;
+      --muted: #6c625a;
+      --cinnabar: #b83b28;
+      --gold: #c49746;
+      --border: rgba(36, 31, 28, 0.11);
+      --soft: rgba(184, 59, 40, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background:
+        radial-gradient(circle at 16% 10%, rgba(196, 151, 70, 0.10), transparent 42%),
+        radial-gradient(circle at 86% 24%, rgba(184, 59, 40, 0.06), transparent 44%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.74;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 18px 48px rgba(36, 31, 28, 0.07);
+      overflow: hidden;
+    }
+    .top-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--cinnabar), var(--gold), var(--cinnabar));
+    }
+    .inner { padding: 32px 28px 36px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .seal {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--cinnabar);
+      color: #fffdf8;
+      display: grid;
+      place-items: center;
+      font-family: "Songti TC", "Songti SC", "Hiragino Mincho ProN", Georgia, serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      box-shadow: inset 0 0 0 2px rgba(255, 253, 248, 0.25);
+      flex-shrink: 0;
+    }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: 0.4px; }
+    .subtitle { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+    .lang-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      background: rgba(36, 31, 28, 0.05);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--cinnabar);
+      color: #fffdf8;
+    }
+    .badge {
+      margin: 22px 0 0;
+      padding: 14px 16px;
+      background: var(--soft);
+      border-left: 3.5px solid var(--cinnabar);
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    p, li { font-size: 14.5px; color: #362f2b; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--cinnabar); text-decoration: none; border-bottom: 1px solid rgba(184, 59, 40, 0.35); }
+    a:hover { border-bottom-color: var(--cinnabar); }
+    .lang-pane { display: none; }
+    .lang-pane.active { display: block; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .inner { padding: 24px 18px 28px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar"></div>
+    <div class="inner">
+      <header>
+        <div class="brand">
+          <div class="seal" aria-hidden="true">一籤</div>
+          <div>
+            <h1 id="page-title">一籤 OneLot · 隱私政策</h1>
+            <p class="subtitle" id="page-sub">更新日期：2026 年 12 月 16 日 · 100% 本地離線 · 零數據收集</p>
+          </div>
+        </div>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+          <button class="lang-btn" data-lang="en">English</button>
+          <button class="lang-btn" data-lang="ja">日本語</button>
+          <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
+        </nav>
+      </header>
+
+      <!-- Traditional Chinese -->
+      <section class="lang-pane" data-pane="zh-Hant" lang="zh-Hant">
+        <div class="badge">
+          <strong>核心承諾：</strong>一籤（OneLot）為 100% 離線運行的單機東方文化與正念器物應用。我們<strong>不收集、不傳輸、不出售</strong>任何個人資料，無需註冊帳號，無第三方廣告，無行為分析 SDK。
+        </div>
+        <h2>1. 我們收集哪些資料？</h2>
+        <p><strong>零個人資料收集。</strong>所有靈籤抽籤、易經六爻起卦、擲聖杯儀式、卦匣歷史記錄與您的個人覆盤筆記，均僅儲存於您裝置本地的 SwiftData 資料庫中，絕不會上傳至任何伺服器或第三方服務。</p>
+        <h2>2. 動作感測器（CoreMotion）使用說明</h2>
+        <p>當您在案頭搖動手機以體驗「搖靈籤、搖古銅錢、擲聖杯」的物理手感時，應用僅在互動當下於裝置本機即時讀取加速度計數據以驅動 3D 器物物理與聲觸回饋。感測器數據<strong>從不記錄、不儲存、不離開您的裝置</strong>；您亦可在不搖晃手機的情況下，以單手輕點或滑動完成全部儀式。</p>
+        <h2>3. 本機儲存與主畫面小工具</h2>
+        <p>為了讓主畫面與鎖定畫面小工具顯示您今日的主籤與靜心狀態，應用使用 Apple App Group（<code>group.com.xufei.onelot</code>）與本機 <code>UserDefaults</code> 在同一台裝置上的主應用與小工具之間同步必要狀態。卸載應用即可徹底刪除所有本機資料。</p>
+        <h2>4. 內購與訂閱隱私</h2>
+        <p>OneLot Pro 會員訂閱與終身買斷均由 Apple App Store 透過 StoreKit 2 端到端加密處理。我們不會取得、處理或保存您的 Apple ID、付款方式或帳單詳情。</p>
+        <h2>5. 兒童隱私</h2>
+        <p>由於我們不收集任何個人資訊，本應用不會有意收集任何年齡層（包括 13 歲以下兒童）的個人資料。</p>
+        <h2>6. 聯絡我們</h2>
+        <p>如對本隱私政策有任何疑問，請來信：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另可查閱 <a href="./terms.html?lang=zh-Hant">使用條款</a>。</p>
+      </section>
+
+      <!-- English -->
+      <section class="lang-pane" data-pane="en" lang="en">
+        <div class="badge">
+          <strong>Core Promise:</strong> OneLot is a 100% offline Eastern cultural exploration and mindfulness craft app. We collect, transmit, and sell <strong>zero personal data</strong> — no account sign-in, no ads, and no third-party analytics or tracking SDKs.
+        </div>
+        <h2>1. Data We Collect</h2>
+        <p><strong>None.</strong> Every bamboo lot draw, I Ching six-line cast, moon blocks toss, archive entry, and personal reflection note is generated and stored exclusively on your device via Apple SwiftData. Nothing is uploaded to our servers or any third party.</p>
+        <h2>2. Motion Sensors (CoreMotion)</h2>
+        <p>When you gently shake your iPhone during an active ceremony, OneLot reads accelerometer input locally in real time to drive 3D physics, procedural acoustics, and haptic feedback. Motion readings are <strong>never logged, persisted, or transmitted</strong>. Touch and flick fallback gestures are always available.</p>
+        <h2>3. On-Device Storage &amp; Widgets</h2>
+        <p>OneLot uses an Apple App Group container (<code>group.com.xufei.onelot</code>) and local <code>UserDefaults</code> solely to share your chosen desk aesthetics and today's primary reading between the app and its Home Screen / Lock Screen widgets on the same device. Deleting the app removes all locally stored data.</p>
+        <h2>4. In-App Purchases &amp; Subscriptions</h2>
+        <p>All OneLot Pro subscriptions and lifetime unlocks are processed directly by Apple through StoreKit 2. We never receive or store your Apple ID, payment cards, or billing records.</p>
+        <h2>5. Children's Privacy</h2>
+        <p>Because OneLot collects no personal data of any kind, we do not knowingly collect personal information from children under 13 or any other users.</p>
+        <h2>6. Contact Us</h2>
+        <p>Questions about privacy? Email us at <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. You may also review our <a href="./terms.html?lang=en">Terms of Use</a>.</p>
+      </section>
+
+      <!-- Japanese -->
+      <section class="lang-pane" data-pane="ja" lang="ja">
+        <div class="badge">
+          <strong>プライバシーへの約束：</strong>OneLot（一籤）は 100% オフラインで動作する東洋文化・マインドフルネス体験アプリです。個人情報の収集・送信・販売は<strong>一切行いません</strong>。アカウント登録、広告、第三者の解析・トラッキング SDK もありません。
+        </div>
+        <h2>1. 収集するデータ</h2>
+        <p><strong>一切ありません。</strong>おみくじ、易経六爻、擲筊の結果、履歴アーカイブ、振り返りメモはすべてお客様の端末内の SwiftData にのみ保存され、外部サーバーへ送信されることはありません。</p>
+        <h2>2. モーションセンサー（CoreMotion）の利用</h2>
+        <p>端末を振って籤筒や古銭を動かす操作中のみ、リアルタイムの加速度データを端末内で物理演出・音響・触覚フィードバックのために使用します。センサー値が<strong>保存・送信されることは一切ありません</strong>。タップやスワイプ操作でも同様に体験できます。</p>
+        <h2>3. 端末内ストレージとウィジェット</h2>
+        <p>ホーム画面・ロック画面ウィジェットに今日の結果や選択テーマを反映するため、Apple App Group（<code>group.com.xufei.onelot</code>）および端末内の <code>UserDefaults</code> のみを使用します。アプリを削除すると端末内データもすべて消去されます。</p>
+        <h2>4. アプリ内課金とサブスクリプション</h2>
+        <p>OneLot Pro のサブスクリプションおよび買い切り購入は、すべて Apple の StoreKit 2 により安全に処理されます。開発者がお客様の Apple ID や決済情報を取得・保持することはありません。</p>
+        <h2>5. お子様のプライバシー</h2>
+        <p>本アプリはいかなる個人情報も収集しないため、13 歳未満のお子様を含む利用者の個人情報を意図的に収集することはありません。</p>
+        <h2>6. お問い合わせ</h2>
+        <p>本ポリシーに関するご質問は <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a> までご連絡ください。<a href="./terms.html?lang=ja">利用規約</a> もあわせてご確認ください。</p>
+      </section>
+
+      <!-- Simplified Chinese -->
+      <section class="lang-pane" data-pane="zh-Hans" lang="zh-Hans">
+        <div class="badge">
+          <strong>核心承诺：</strong>一签（OneLot）是一款 100% 本地离线运行的东方文化与正念器物应用。我们<strong>不收集、不传输、不出售</strong>任何个人数据，无需注册账号，无广告，无第三方统计或追踪 SDK。
+        </div>
+        <h2>1. 我们收集哪些数据？</h2>
+        <p><strong>零个人数据收集。</strong>所有求灵签、摇铜钱起卦、掷圣杯记录以及您在卦匣中书写的个人复盘笔记，均仅保存在您设备本地的 SwiftData 数据库中，绝不会上传至任何服务器或第三方。</p>
+        <h2>2. 运动传感器（CoreMotion）说明</h2>
+        <p>仅在您主动摇动手机体验摇签、摇钱、掷杯手感时，应用会在设备本地实时读取加速度计数据以驱动 3D 器物物理与声触反馈。传感器数据<strong>从不记录、不存储、不离开本机</strong>；您也可以随时使用单手轻点或滑动完成全部交互。</p>
+        <h2>3. 本地存储与桌面小组件</h2>
+        <p>为支持主屏幕与锁屏小组件展示今日主签与静心状态，应用仅通过 Apple App Group（<code>group.com.xufei.onelot</code>）与本地 <code>UserDefaults</code> 在同一台设备的 App 与小组件间共享状态。卸载应用即彻底清除全部本地数据。</p>
+        <h2>4. 应用内购买与订阅隐私</h2>
+        <p>OneLot Pro 订阅与终身买断均由 Apple App Store 通过 StoreKit 2 端到端加密处理，开发者不接触或保存您的 Apple ID、银行卡或账单信息。</p>
+        <h2>5. 儿童隐私</h2>
+        <p>鉴于本应用不收集任何个人数据，我们不会有意收集包括 13 岁以下儿童在内的任何用户的个人信息。</p>
+        <h2>6. 联系我们</h2>
+        <p>如有隐私相关疑问，请联系：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另请查阅 <a href="./terms.html?lang=zh-Hans">使用条款</a>。</p>
+      </section>
+
+      <footer>
+        <span>© 2026 Dayleaf Studio · OneLot (一籤 / 一签)</span>
+        <span><a href="./terms.html" id="footer-terms">Terms of Use / 使用條款</a></span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var meta = {
+        "zh-Hant": { title: "一籤 OneLot · 隱私政策", sub: "更新日期：2026 年 12 月 16 日 · 100% 本地離線 · 零數據收集", terms: "使用條款" },
+        "en":      { title: "OneLot · Privacy Policy", sub: "Effective December 16, 2026 · 100% Offline · Zero Data Collected", terms: "Terms of Use" },
+        "ja":      { title: "OneLot · プライバシーポリシー", sub: "発効日：2026年12月16日 · 100% オフライン · データ収集なし", terms: "利用規約" },
+        "zh-Hans": { title: "一签 OneLot · 隐私政策", sub: "更新日期：2026 年 12 月 16 日 · 100% 本地离线 · 零数据收集", terms: "使用条款" }
+      };
+      function detectLang() {
+        var q = new URLSearchParams(location.search).get("lang");
+        if (q && meta[q]) return q;
+        var nav = (navigator.language || "en").toLowerCase();
+        if (nav.indexOf("ja") === 0) return "ja";
+        if (nav.indexOf("zh-hans") === 0 || nav.indexOf("zh-cn") === 0 || nav.indexOf("zh-sg") === 0) return "zh-Hans";
+        if (nav.indexOf("zh") === 0) return "zh-Hant";
+        return "en";
+      }
+      function apply(lang) {
+        if (!meta[lang]) lang = "en";
+        document.documentElement.lang = lang;
+        document.getElementById("page-title").textContent = meta[lang].title;
+        document.getElementById("page-sub").textContent = meta[lang].sub;
+        var ft = document.getElementById("footer-terms");
+        ft.textContent = meta[lang].terms;
+        ft.href = "./terms.html?lang=" + encodeURIComponent(lang);
+        document.querySelectorAll(".lang-pane").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-pane") === lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-lang")); });
+      });
+      apply(detectLang());
+    })();
+  </script>
+</body>
+</html>
