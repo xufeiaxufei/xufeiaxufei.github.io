@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一籤 OneLot — 使用條款 / Terms of Use</title>
+  <meta name="description" content="OneLot (一籤 / 一签) Terms of Use & EULA — subscriptions, lifetime scope, cultural disclaimer, and Apple Standard EULA." />
+  <style>
+    :root {
+      --paper: #f7f2e8;
+      --card: #fffdf8;
+      --ink: #241f1c;
+      --muted: #6c625a;
+      --cinnabar: #b83b28;
+      --gold: #c49746;
+      --border: rgba(36, 31, 28, 0.11);
+      --soft: rgba(184, 59, 40, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background:
+        radial-gradient(circle at 16% 10%, rgba(196, 151, 70, 0.10), transparent 42%),
+        radial-gradient(circle at 86% 24%, rgba(184, 59, 40, 0.06), transparent 44%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.74;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 18px 48px rgba(36, 31, 28, 0.07);
+      overflow: hidden;
+    }
+    .top-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--cinnabar), var(--gold), var(--cinnabar));
+    }
+    .inner { padding: 32px 28px 36px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .seal {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--cinnabar);
+      color: #fffdf8;
+      display: grid;
+      place-items: center;
+      font-family: "Songti TC", "Songti SC", "Hiragino Mincho ProN", Georgia, serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      box-shadow: inset 0 0 0 2px rgba(255, 253, 248, 0.25);
+      flex-shrink: 0;
+    }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: 0.4px; }
+    .subtitle { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+    .lang-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      background: rgba(36, 31, 28, 0.05);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--cinnabar);
+      color: #fffdf8;
+    }
+    .badge {
+      margin: 22px 0 0;
+      padding: 14px 16px;
+      background: var(--soft);
+      border-left: 3.5px solid var(--cinnabar);
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    h2 { margin: 26px 0 10px; font-size: 17px; font-weight: 700; color: var(--ink); }
+    p, li { font-size: 14.5px; color: #362f2b; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--cinnabar); text-decoration: none; border-bottom: 1px solid rgba(184, 59, 40, 0.35); }
+    a:hover { border-bottom-color: var(--cinnabar); }
+    .lang-pane { display: none; }
+    .lang-pane.active { display: block; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .inner { padding: 24px 18px 28px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar"></div>
+    <div class="inner">
+      <header>
+        <div class="brand">
+          <div class="seal" aria-hidden="true">一籤</div>
+          <div>
+            <h1 id="page-title">一籤 OneLot · 使用條款</h1>
+            <p class="subtitle" id="page-sub">更新日期：2026 年 12 月 16 日 · 含訂閱條款與文化免責聲明</p>
+          </div>
+        </div>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+          <button class="lang-btn" data-lang="en">English</button>
+          <button class="lang-btn" data-lang="ja">日本語</button>
+          <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
+        </nav>
+      </header>
+
+      <!-- Traditional Chinese -->
+      <section class="lang-pane" data-pane="zh-Hant" lang="zh-Hant">
+        <div class="badge">
+          <strong>東方文化與正念體驗聲明：</strong>一籤（OneLot）內含的靈籤、易經六十四卦與聖杯儀式皆以本機隨機演算法結合經典文化文本呈現，僅供東方傳統文化賞析、日常正念覺察與休閒娛樂之用，不構成醫療、心理諮商、法律、財務或重大人生決策建議。
+        </div>
+        <h2>1. 授權協議</h2>
+        <p>下載或使用一籤（OneLot）即表示您同意本使用條款以及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準最終用戶授權協議（Standard EULA）</a>。</p>
+        <h2>2. OneLot Pro 會員訂閱與終身買斷</h2>
+        <ul>
+          <li><strong>免費核心體驗：</strong>求靈籤、搖銅錢、擲聖杯三種儀式與預設案頭器物皆免費開放，卦匣免費保存最近 30 條記錄。</li>
+          <li><strong>自動續訂方案：</strong>提供月度（<code>pro.monthly</code>）與年度（<code>pro.yearly</code>，符合資格之新用戶享有 7 天免費試用並支援 Apple 家人共享）自動續訂方案，解鎖全部典藏案頭空間、全部 Pro 器物材質與聲觸、無限卦匣存檔、統計洞察及典藏海報畫框。</li>
+          <li><strong>續訂與取消：</strong>費用將於確認購買（或免費試用結束）時從您的 Apple ID 帳戶扣款。訂閱將在當期結束前 24 小時自動續訂，除非您至少提前 24 小時於「iPhone 設定 → Apple ID → 訂閱項目」中取消。</li>
+          <li><strong>終身買斷方案（<code>pro.lifetime</code>）：</strong>一次性付費永久解鎖現有及未來標準 OneLot Pro 會員權益（支援家人共享）。若未來另行推出特別聯名限定典藏器物包，將於購買頁單獨清晰標示。</li>
+          <li><strong>恢復購買與退款：</strong>更換裝置或重裝後，可於應用內「案頭偏好 → 恢復購買」免費恢復已購權益。所有扣款與退款均由 Apple 透過 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 處理。</li>
+        </ul>
+        <h2>3. 知識產權</h2>
+        <p>本應用內的介面設計、原創詩籤釋義文本、3D 器物造型、視覺皮膚與聲學合成設計均歸 Dayleaf Studio 所有，未經授權不得用於商業再分發。</p>
+        <h2>4. 免責與責任限制</h2>
+        <p>本應用按「現狀」提供，不對任何決策結果作明示或暗示之保證。因不可抗力、系統更新或本機資料遺失所引致之損失，開發者在適用法律允許之最大範圍內不承擔間接或附帶責任。</p>
+        <h2>5. 聯絡我們</h2>
+        <p>如有任何問題或建議，請致信 <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另可查閱 <a href="./privacy.html?lang=zh-Hant">隱私政策</a>。</p>
+      </section>
+
+      <!-- English -->
+      <section class="lang-pane" data-pane="en" lang="en">
+        <div class="badge">
+          <strong>Cultural &amp; Mindfulness Disclaimer:</strong> OneLot's Bamboo Lots, I Ching Six Lines, and Moon Blocks use on-device random mechanics paired with curated classical Eastern texts purely for cultural exploration, quiet reflection, and entertainment. OneLot does not provide medical, psychological, legal, financial, or life-decision advice.
+        </div>
+        <h2>1. License &amp; Apple Standard EULA</h2>
+        <p>By downloading or using OneLot, you agree to these Terms of Use together with <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Standard End User License Agreement (EULA)</a>.</p>
+        <h2>2. OneLot Pro Subscriptions &amp; Lifetime Unlock</h2>
+        <ul>
+          <li><strong>Free Core Experience:</strong> All three oracle modes (Moon Blocks, Bamboo Lots, and I Ching Coins) and default instruments are free to use, with up to 30 archive entries included.</li>
+          <li><strong>Auto-Renewable Subscriptions:</strong> Monthly (<code>pro.monthly</code>) and Yearly (<code>pro.yearly</code>, including a 7-day free trial for eligible new subscribers and Apple Family Sharing) unlock all Pro desk environments, tactile instruments, unlimited archive history, annual statistics, and collector poster frames.</li>
+          <li><strong>Billing &amp; Cancellation:</strong> Payment is charged to your Apple ID account upon purchase confirmation (or at the end of the free trial). Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in iOS Settings → Apple ID → Subscriptions.</li>
+          <li><strong>Lifetime Unlock (<code>pro.lifetime</code>):</strong> A one-time purchase permanently unlocking all current and future standard OneLot Pro features (with Apple Family Sharing). Any future special limited-edition collector skin packs, if offered separately, will be clearly labeled.</li>
+          <li><strong>Restore &amp; Refunds:</strong> You can restore prior purchases anytime in Preferences → Restore Purchases. Billing and refund requests are handled exclusively by Apple via <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+        </ul>
+        <h2>3. Intellectual Property</h2>
+        <p>All app visuals, curated texts, 3D instrument craft, procedural sound designs, and user interface elements are owned by Dayleaf Studio and may not be redistributed commercially without written consent.</p>
+        <h2>4. Disclaimer &amp; Limitation of Liability</h2>
+        <p>OneLot is provided "as is" without warranties of any kind. To the maximum extent permitted by law, Dayleaf Studio is not liable for indirect, incidental, or consequential damages arising from use of the app or loss of local device data.</p>
+        <h2>5. Contact Us</h2>
+        <p>Need help? Contact us at <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Please also review our <a href="./privacy.html?lang=en">Privacy Policy</a>.</p>
+      </section>
+
+      <!-- Japanese -->
+      <section class="lang-pane" data-pane="ja" lang="ja">
+        <div class="badge">
+          <strong>東洋文化・マインドフルネスに関する免責事項：</strong>OneLot のおみくじ・易経六爻・擲筊は、端末内の乱数アルゴリズムと古典文化テキストを用いた文化体験・自己省察・エンターテインメント機能であり、医療・心理療法・法律・投資その他の重要な意思決定に対する専門的助言ではありません。
+        </div>
+        <h2>1. ライセンスと Apple 標準 EULA</h2>
+        <p>本アプリをダウンロードまたは利用することで、本利用規約および <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準エンドユーザー使用許諾契約（Standard EULA）</a> に同意したものとみなされます。</p>
+        <h2>2. OneLot Pro サブスクリプションと買い切りプラン</h2>
+        <ul>
+          <li><strong>無料コア体験：</strong>擲筊・おみくじ・易経コインの 3 つの儀式と標準器物は無料でご利用いただけます（アーカイブ保存は最新 30 件まで無料）。</li>
+          <li><strong>自動更新サブスクリプション：</strong>月額（<code>pro.monthly</code>）および年額（<code>pro.yearly</code>・対象の新規利用者向け 7 日間無料トライアルおよび Apple ファミリー共有対応）により、すべての Pro 書斎テーマ・器物素材・無制限アーカイブ・統計・ポスター装飾が解放されます。</li>
+          <li><strong>課金と解約：</strong>お支払いは購入確定時（無料トライアル終了時）に Apple ID へ請求されます。現在の期間終了の 24 時間前までに「設定 → Apple ID → サブスクリプション」から解約しない限り自動更新されます。</li>
+          <li><strong>永久アンロック（<code>pro.lifetime</code>）：</strong>一度のお支払いで現行および将来の標準 OneLot Pro 機能を永久に利用できます（ファミリー共有対応）。将来的に別売の限定コレクター器物パックを提供する場合は、購入画面にて明確に表示します。</li>
+          <li><strong>購入の復元と返金：</strong>アプリ内「設定 → 購入を復元」からいつでも復元可能です。請求および返金手続きは Apple（<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>）にて管理されます。</li>
+        </ul>
+        <h2>3. 知的財産権</h2>
+        <p>本アプリのデザイン、解説テキスト、3D 器物表現および音響設計に関する権利は Dayleaf Studio に帰属します。無断の商用再配布は禁止されています。</p>
+        <h2>4. 免責事項</h2>
+        <p>本アプリは現状有姿で提供されます。法令で認められる最大限の範囲において、利用結果や端末データ消失に伴う間接的・付随的損害について開発者は責任を負いません。</p>
+        <h2>5. お問い合わせ</h2>
+        <p>ご不明点は <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a> までお問い合わせください。<a href="./privacy.html?lang=ja">プライバシーポリシー</a> もあわせてご確認ください。</p>
+      </section>
+
+      <!-- Simplified Chinese -->
+      <section class="lang-pane" data-pane="zh-Hans" lang="zh-Hans">
+        <div class="badge">
+          <strong>东方文化与正念体验声明：</strong>一签（OneLot）中的求灵签、易经六十四卦与掷圣杯均基于设备本地随机算法与经典文化文本呈现，仅供东方传统文化探索、正念觉察与休闲娱乐参考，不构成医疗、心理咨询、法律、投资或重大人生决策建议。
+        </div>
+        <h2>1. 许可协议</h2>
+        <p>下载或使用一签（OneLot）即表示您同意本使用条款及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（Standard EULA）</a>。</p>
+        <h2>2. OneLot Pro 会员订阅与终身买断</h2>
+        <ul>
+          <li><strong>免费核心体验：</strong>掷圣杯、求灵签、摇铜钱三种仪式及默认器物免费开放，卦匣免费保留最近 30 条记录。</li>
+          <li><strong>自动续订方案：</strong>提供月度（<code>pro.monthly</code>）与年度（<code>pro.yearly</code>，符合条件的新用户享 7 天免费试用并支持 Apple 家人共享）订阅方案，解锁全部案头空间、全部 Pro 器物材质声触、无限卦匣存档、统计洞察及典藏海报框。</li>
+          <li><strong>续订与取消：</strong>费用将在确认购买（或免费试用结束）时从您的 Apple ID 扣款。除非您在当前计费周期结束前至少 24 小时于「iPhone 设置 → Apple ID → 订阅」中取消，否则订阅将自动续订。</li>
+          <li><strong>终身买断方案（<code>pro.lifetime</code>）：</strong>一次性购买永久解锁当前及未来标准 OneLot Pro 会员权益（支持家人共享）。未来若单独推出限定联名典藏器物包，将在购买页面清晰标注。</li>
+          <li><strong>恢复购买与退款：</strong>您可随时在应用内「案头偏好 → 恢复购买」免费恢复权益。所有扣款与退款均由 Apple 通过 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 处理。</li>
+        </ul>
+        <h2>3. 知识产权</h2>
+        <p>本应用的界面设计、原创释义文本、3D 器物美学、皮肤主题与声学合成设计均归 Dayleaf Studio 所有，未经书面许可不得用于商业再分发。</p>
+        <h2>4. 免责与责任限制</h2>
+        <p>本应用按「现状」提供，不作任何明示或暗示的担保。在适用法律允许的最大范围内，开发者不对因使用本应用或本地数据丢失而产生的间接或附带损失承担责任。</p>
+        <h2>5. 联系我们</h2>
+        <p>如有任何疑问，请联系：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另请查阅 <a href="./privacy.html?lang=zh-Hans">隐私政策</a>。</p>
+      </section>
+
+      <footer>
+        <span>© 2026 Dayleaf Studio · OneLot (一籤 / 一签)</span>
+        <span><a href="./privacy.html" id="footer-privacy">Privacy Policy / 隱私政策</a></span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var meta = {
+        "zh-Hant": { title: "一籤 OneLot · 使用條款", sub: "更新日期：2026 年 12 月 16 日 · 含訂閱條款與文化免責聲明", privacy: "隱私政策" },
+        "en":      { title: "OneLot · Terms of Use", sub: "Effective December 16, 2026 · Subscriptions, Lifetime & Disclaimer", privacy: "Privacy Policy" },
+        "ja":      { title: "OneLot · 利用規約", sub: "発効日：2026年12月16日 · サブスクリプション・免責事項", privacy: "プライバシーポリシー" },
+        "zh-Hans": { title: "一签 OneLot · 使用条款", sub: "更新日期：2026 年 12 月 16 日 · 含订阅条款与文化免责声明", privacy: "隐私政策" }
+      };
+      function detectLang() {
+        var q = new URLSearchParams(location.search).get("lang");
+        if (q && meta[q]) return q;
+        var nav = (navigator.language || "en").toLowerCase();
+        if (nav.indexOf("ja") === 0) return "ja";
+        if (nav.indexOf("zh-hans") === 0 || nav.indexOf("zh-cn") === 0 || nav.indexOf("zh-sg") === 0) return "zh-Hans";
+        if (nav.indexOf("zh") === 0) return "zh-Hant";
+        return "en";
+      }
+      function apply(lang) {
+        if (!meta[lang]) lang = "en";
+        document.documentElement.lang = lang;
+        document.getElementById("page-title").textContent = meta[lang].title;
+        document.getElementById("page-sub").textContent = meta[lang].sub;
+        var fp = document.getElementById("footer-privacy");
+        fp.textContent = meta[lang].privacy;
+        fp.href = "./privacy.html?lang=" + encodeURIComponent(lang);
+        document.querySelectorAll(".lang-pane").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-pane") === lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-lang")); });
+      });
+      apply(detectLang());
+    })();
+  </script>
+</body>
+</html>
