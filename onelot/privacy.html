@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>一籤 OneLot — 隱私政策 / Privacy Policy</title>
-  <meta name="description" content="OneLot (一籤 / 一签) Privacy Policy — 100% offline, zero tracking, zero data collection." />
+  <meta name="description" content="OneLot (一籤 / 一签) Privacy Policy — Local-first &amp; offline-capable with optional private Apple iCloud sync, zero developer servers, zero tracking, zero data collection." />
   <style>
     :root {
       --paper: #f7f2e8;
@@ -25,7 +25,7 @@
         radial-gradient(circle at 86% 24%, rgba(184, 59, 40, 0.06), transparent 44%),
         var(--paper);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Helvetica Neue", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
       line-height: 1.74;
       -webkit-font-smoothing: antialiased;
     }
@@ -74,20 +74,22 @@
       display: inline-flex;
       flex-wrap: wrap;
       gap: 4px;
+      max-width: 100%;
       background: rgba(36, 31, 28, 0.05);
       padding: 4px;
-      border-radius: 999px;
+      border-radius: 16px;
       border: 1px solid var(--border);
     }
     .lang-btn {
       border: 0;
       background: transparent;
       color: var(--muted);
-      padding: 6px 12px;
+      padding: 5px 11px;
       border-radius: 999px;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
+      white-space: nowrap;
       transition: all 0.18s ease;
     }
     .lang-btn.active {
@@ -141,28 +143,32 @@
           <div class="seal" aria-hidden="true">一籤</div>
           <div>
             <h1 id="page-title">一籤 OneLot · 隱私政策</h1>
-            <p class="subtitle" id="page-sub">更新日期：2026 年 12 月 16 日 · 100% 本地離線 · 零數據收集</p>
+            <p class="subtitle" id="page-sub">更新日期：2026 年 12 月 26 日 · 本地優先離線可用 · 零數據收集</p>
           </div>
         </div>
         <nav class="lang-switch" aria-label="Language switcher">
           <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+          <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
           <button class="lang-btn" data-lang="en">English</button>
           <button class="lang-btn" data-lang="ja">日本語</button>
-          <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
+          <button class="lang-btn" data-lang="ko">한국어</button>
+          <button class="lang-btn" data-lang="fr">Français</button>
+          <button class="lang-btn" data-lang="de">Deutsch</button>
+          <button class="lang-btn" data-lang="ru">Русский</button>
         </nav>
       </header>
 
       <!-- Traditional Chinese -->
       <section class="lang-pane" data-pane="zh-Hant" lang="zh-Hant">
         <div class="badge">
-          <strong>核心承諾：</strong>一籤（OneLot）為 100% 離線運行的單機東方文化與正念器物應用。我們<strong>不收集、不傳輸、不出售</strong>任何個人資料，無需註冊帳號，無第三方廣告，無行為分析 SDK。
+          <strong>核心承諾：</strong>一籤（OneLot）為本地優先、可離線使用的東方文化與正念器物應用，並支援可選的個人 Apple iCloud 私人同步。我們<strong>無自有伺服器、不收集、不傳輸、不出售</strong>任何個人資料，無需註冊帳號，無第三方廣告，無行為分析 SDK。
         </div>
         <h2>1. 我們收集哪些資料？</h2>
-        <p><strong>零個人資料收集。</strong>所有靈籤抽籤、易經六爻起卦、擲聖杯儀式、卦匣歷史記錄與您的個人覆盤筆記，均僅儲存於您裝置本地的 SwiftData 資料庫中，絕不會上傳至任何伺服器或第三方服務。</p>
+        <p><strong>零個人資料收集。</strong>所有周天六十四卦羅盤起卦、內嵌擲聖杯印證、卦匣歷史記錄與您的個人覆盤筆記，均儲存於您裝置本機的 SwiftData 資料庫，並可選擇透過您個人的 <strong>Apple iCloud 私人資料庫（<code>iCloud.com.xufei.onelot</code>）</strong>與 iCloud 偏好設定在您的 Apple 裝置間加密同步。開發者無法存取、查看或收集您 iCloud 內的任何資料，也不存在任何開發者伺服器。</p>
         <h2>2. 動作感測器（CoreMotion）使用說明</h2>
-        <p>當您在案頭搖動手機以體驗「搖靈籤、搖古銅錢、擲聖杯」的物理手感時，應用僅在互動當下於裝置本機即時讀取加速度計數據以驅動 3D 器物物理與聲觸回饋。感測器數據<strong>從不記錄、不儲存、不離開您的裝置</strong>；您亦可在不搖晃手機的情況下，以單手輕點或滑動完成全部儀式。</p>
-        <h2>3. 本機儲存與主畫面小工具</h2>
-        <p>為了讓主畫面與鎖定畫面小工具顯示您今日的主籤與靜心狀態，應用使用 Apple App Group（<code>group.com.xufei.onelot</code>）與本機 <code>UserDefaults</code> 在同一台裝置上的主應用與小工具之間同步必要狀態。卸載應用即可徹底刪除所有本機資料。</p>
+        <p>當您在案頭體驗「周天六十四卦羅盤」轉盤與內嵌「擲聖杯」印證儀式時，應用僅在互動當下於裝置本機即時讀取加速度計與傾斜數據以驅動物理慣性與聲觸回饋。感測器數據<strong>從不記錄、不儲存、不離開您的裝置</strong>；您亦可在不搖晃手機的情況下，以單手滑動或輕點完成全部儀式。</p>
+        <h2>3. 本機儲存、iCloud 私人同步與主畫面小工具</h2>
+        <p>為了讓主畫面與鎖定畫面小工具顯示您今日的主卦與靜心狀態，應用使用 Apple App Group（<code>group.com.xufei.onelot</code>）在本機同步必要狀態。若您的裝置已登入 Apple iCloud，卦匣記錄與案頭／羅盤外觀偏好（共 6 款案頭與 6 款羅盤）將自動安全同步至您自己的私人 iCloud 空間，以便換機或重裝後恢復；您可隨時在 iOS「設定 → iCloud」中管理或清除。</p>
         <h2>4. 內購與訂閱隱私</h2>
         <p>OneLot Pro 會員訂閱與終身買斷均由 Apple App Store 透過 StoreKit 2 端到端加密處理。我們不會取得、處理或保存您的 Apple ID、付款方式或帳單詳情。</p>
         <h2>5. 兒童隱私</h2>
@@ -174,14 +180,14 @@
       <!-- English -->
       <section class="lang-pane" data-pane="en" lang="en">
         <div class="badge">
-          <strong>Core Promise:</strong> OneLot is a 100% offline Eastern cultural exploration and mindfulness craft app. We collect, transmit, and sell <strong>zero personal data</strong> — no account sign-in, no ads, and no third-party analytics or tracking SDKs.
+          <strong>Core Promise:</strong> OneLot is a local-first, offline-capable Eastern cultural exploration and mindfulness craft app with optional private Apple iCloud sync. We operate <strong>zero developer servers</strong> and collect, transmit, and sell <strong>zero personal data</strong> — no account sign-in, no ads, and no third-party analytics or tracking SDKs.
         </div>
         <h2>1. Data We Collect</h2>
-        <p><strong>None.</strong> Every bamboo lot draw, I Ching six-line cast, moon blocks toss, archive entry, and personal reflection note is generated and stored exclusively on your device via Apple SwiftData. Nothing is uploaded to our servers or any third party.</p>
+        <p><strong>None.</strong> Every Zhoutian 64-Hexagram Compass reading, embedded Moon Blocks confirmation, archive entry, and personal reflection note is stored locally on your device via Apple SwiftData and optionally synced solely inside your private <strong>Apple iCloud Private Database (<code>iCloud.com.xufei.onelot</code>)</strong> and iCloud Key-Value Store. We operate zero servers and cannot access, view, or collect anything stored in your private iCloud container.</p>
         <h2>2. Motion Sensors (CoreMotion)</h2>
-        <p>When you gently shake your iPhone during an active ceremony, OneLot reads accelerometer input locally in real time to drive 3D physics, procedural acoustics, and haptic feedback. Motion readings are <strong>never logged, persisted, or transmitted</strong>. Touch and flick fallback gestures are always available.</p>
-        <h2>3. On-Device Storage &amp; Widgets</h2>
-        <p>OneLot uses an Apple App Group container (<code>group.com.xufei.onelot</code>) and local <code>UserDefaults</code> solely to share your chosen desk aesthetics and today's primary reading between the app and its Home Screen / Lock Screen widgets on the same device. Deleting the app removes all locally stored data.</p>
+        <p>When you gently tilt or shake your iPhone during an active Zhoutian Compass ceremony or embedded Moon Blocks confirmation, OneLot reads accelerometer input locally in real time to drive physics inertia, procedural acoustics, and haptic feedback. Motion readings are <strong>never logged, persisted, or transmitted</strong>. Touch and flick fallback gestures are always available.</p>
+        <h2>3. On-Device Storage, Private iCloud Sync &amp; Widgets</h2>
+        <p>OneLot uses an Apple App Group container (<code>group.com.xufei.onelot</code>) to share your chosen desk aesthetics and today's primary reading between the app and its Home Screen / Lock Screen widgets. When iCloud is enabled on your iPhone, your archive and desk/compass appearance preferences (6 Desks &amp; 6 Compasses) sync privately through Apple CloudKit so they persist seamlessly across reinstalls or new devices. You may disable or purge iCloud data anytime in iOS Settings → iCloud.</p>
         <h2>4. In-App Purchases &amp; Subscriptions</h2>
         <p>All OneLot Pro subscriptions and lifetime unlocks are processed directly by Apple through StoreKit 2. We never receive or store your Apple ID, payment cards, or billing records.</p>
         <h2>5. Children's Privacy</h2>
@@ -193,14 +199,14 @@
       <!-- Japanese -->
       <section class="lang-pane" data-pane="ja" lang="ja">
         <div class="badge">
-          <strong>プライバシーへの約束：</strong>OneLot（一籤）は 100% オフラインで動作する東洋文化・マインドフルネス体験アプリです。個人情報の収集・送信・販売は<strong>一切行いません</strong>。アカウント登録、広告、第三者の解析・トラッキング SDK もありません。
+          <strong>プライバシーへの約束：</strong>OneLot（一籤）はローカルファースト・オフライン対応の東洋文化・マインドフルネス体験アプリであり、任意のプライベート Apple iCloud 同期に対応しています。<strong>開発者サーバーは存在せず</strong>、個人情報の収集・送信・販売は<strong>一切行いません</strong>。アカウント登録、広告、第三者の解析・トラッキング SDK もありません。
         </div>
         <h2>1. 収集するデータ</h2>
-        <p><strong>一切ありません。</strong>おみくじ、易経六爻、擲筊の結果、履歴アーカイブ、振り返りメモはすべてお客様の端末内の SwiftData にのみ保存され、外部サーバーへ送信されることはありません。</p>
+        <p><strong>一切ありません。</strong>周天六十四卦コンパスの結果、内蔵の擲筊（聖杯）確認、履歴アーカイブ、振り返りメモはお客様の端末内 SwiftData に保存され、ご希望に応じてお客様ご自身の <strong>Apple iCloud プライベートデータベース（<code>iCloud.com.xufei.onelot</code>）</strong>および iCloud Key-Value Store 経由でのみ同期されます。開発者サーバーは存在せず、開発者が iCloud 内のデータへアクセスすることは一切できません。</p>
         <h2>2. モーションセンサー（CoreMotion）の利用</h2>
-        <p>端末を振って籤筒や古銭を動かす操作中のみ、リアルタイムの加速度データを端末内で物理演出・音響・触覚フィードバックのために使用します。センサー値が<strong>保存・送信されることは一切ありません</strong>。タップやスワイプ操作でも同様に体験できます。</p>
-        <h2>3. 端末内ストレージとウィジェット</h2>
-        <p>ホーム画面・ロック画面ウィジェットに今日の結果や選択テーマを反映するため、Apple App Group（<code>group.com.xufei.onelot</code>）および端末内の <code>UserDefaults</code> のみを使用します。アプリを削除すると端末内データもすべて消去されます。</p>
+        <p>周天六十四卦コンパスや内蔵の擲筊確認の操作中のみ、リアルタイムの加速度・傾きデータを端末内で物理演出・音響・触覚フィードバックのために使用します。センサー値が<strong>保存・送信されることは一切ありません</strong>。タップやスワイプ操作でも同様に体験できます。</p>
+        <h2>3. 端末内ストレージ・iCloud 同期・ウィジェット</h2>
+        <p>ホーム画面・ロック画面ウィジェットへの反映には Apple App Group（<code>group.com.xufei.onelot</code>）を使用します。iCloud が有効な場合、履歴とデスク・コンパス外観設定（全 6 種のデスク・全 6 種のコンパス）は機種変更・再インストール時の復元のためにお客様のプライベート iCloud に安全に同期され、iOS の「設定 → iCloud」からいつでも管理・削除できます。</p>
         <h2>4. アプリ内課金とサブスクリプション</h2>
         <p>OneLot Pro のサブスクリプションおよび買い切り購入は、すべて Apple の StoreKit 2 により安全に処理されます。開発者がお客様の Apple ID や決済情報を取得・保持することはありません。</p>
         <h2>5. お子様のプライバシー</h2>
@@ -212,20 +218,96 @@
       <!-- Simplified Chinese -->
       <section class="lang-pane" data-pane="zh-Hans" lang="zh-Hans">
         <div class="badge">
-          <strong>核心承诺：</strong>一签（OneLot）是一款 100% 本地离线运行的东方文化与正念器物应用。我们<strong>不收集、不传输、不出售</strong>任何个人数据，无需注册账号，无广告，无第三方统计或追踪 SDK。
+          <strong>核心承诺：</strong>一签（OneLot）是一款本地优先、可离线使用的东方文化与正念器物应用，并支持可选的个人 Apple iCloud 私人同步。我们<strong>无自有服务器、不收集、不传输、不出售</strong>任何个人数据，无需注册账号，无广告，无第三方统计或追踪 SDK。
         </div>
         <h2>1. 我们收集哪些数据？</h2>
-        <p><strong>零个人数据收集。</strong>所有求灵签、摇铜钱起卦、掷圣杯记录以及您在卦匣中书写的个人复盘笔记，均仅保存在您设备本地的 SwiftData 数据库中，绝不会上传至任何服务器或第三方。</p>
+        <p><strong>零个人数据收集。</strong>所有周天六十四卦罗盘起卦、内嵌掷圣杯印证、卦匣历史记录以及您书写的个人复盘笔记，均保存在您设备本地的 SwiftData 数据库中，并可选择通过您自己的 <strong>Apple iCloud 私人数据库（<code>iCloud.com.xufei.onelot</code>）</strong>与 iCloud 偏好存储在您的设备间加密同步。我们没有任何自有服务器，也绝无法访问或查看您的 iCloud 数据。</p>
         <h2>2. 运动传感器（CoreMotion）说明</h2>
-        <p>仅在您主动摇动手机体验摇签、摇钱、掷杯手感时，应用会在设备本地实时读取加速度计数据以驱动 3D 器物物理与声触反馈。传感器数据<strong>从不记录、不存储、不离开本机</strong>；您也可以随时使用单手轻点或滑动完成全部交互。</p>
-        <h2>3. 本地存储与桌面小组件</h2>
-        <p>为支持主屏幕与锁屏小组件展示今日主签与静心状态，应用仅通过 Apple App Group（<code>group.com.xufei.onelot</code>）与本地 <code>UserDefaults</code> 在同一台设备的 App 与小组件间共享状态。卸载应用即彻底清除全部本地数据。</p>
+        <p>仅在您主动体验周天六十四卦罗盘或内嵌掷圣杯印证仪式时，应用会在设备本地实时读取加速度计与倾斜数据以驱动物理惯性与声触反馈。传感器数据<strong>从不记录、不存储、不离开本机</strong>；您也可以随时使用单手滑动或轻点完成全部交互。</p>
+        <h2>3. 本地存储、iCloud 私人同步与桌面小组件</h2>
+        <p>为支持主屏幕与锁屏小组件展示今日主卦与静心状态，应用通过 Apple App Group（<code>group.com.xufei.onelot</code>）在本地共享状态。若您开启了 Apple iCloud，卦匣历史、珍藏记录与案头／罗盘外观偏好（共 6 款案头与 6 款罗盘）将自动加密同步至您的个人 iCloud 空间，卸载重装或更换手机后自动还原；您可随时在 iOS「设置 → iCloud」中关闭或清理。</p>
         <h2>4. 应用内购买与订阅隐私</h2>
         <p>OneLot Pro 订阅与终身买断均由 Apple App Store 通过 StoreKit 2 端到端加密处理，开发者不接触或保存您的 Apple ID、银行卡或账单信息。</p>
         <h2>5. 儿童隐私</h2>
         <p>鉴于本应用不收集任何个人数据，我们不会有意收集包括 13 岁以下儿童在内的任何用户的个人信息。</p>
         <h2>6. 联系我们</h2>
         <p>如有隐私相关疑问，请联系：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另请查阅 <a href="./terms.html?lang=zh-Hans">使用条款</a>。</p>
+      </section>
+
+      <!-- Korean -->
+      <section class="lang-pane" data-pane="ko" lang="ko">
+        <div class="badge">
+          <strong>핵심 약속:</strong> OneLot(一籤)은 로컬 우선·오프라인 사용이 가능한 동양 문화 및 마음챙김 도구 앱으로, 선택 사항인 개인 Apple iCloud 비공개 동기화를 지원합니다. 당사는 <strong>자체 서버를 운영하지 않으며</strong>, 어떠한 개인정보도 수집·전송·판매하지 않습니다. 계정 가입, 광고, 제3자 분석·추적 SDK가 전혀 없습니다.
+        </div>
+        <h2>1. 수집하는 데이터</h2>
+        <p><strong>수집하는 개인정보가 없습니다.</strong> 모든 주천 64괘 나침반 점괘, 내장 성배 확인, 보관함 기록 및 개인 회고 메모는 기기 내 Apple SwiftData에 로컬 저장되며, 선택적으로 사용자 본인의 <strong>Apple iCloud 비공개 데이터베이스(<code>iCloud.com.xufei.onelot</code>)</strong>와 iCloud 키-값 저장소를 통해서만 동기화됩니다. 자체 서버는 없으며 개발자는 사용자의 iCloud 데이터에 접근하거나 열람할 수 없습니다.</p>
+        <h2>2. 모션 센서(CoreMotion) 사용 안내</h2>
+        <p>주천 나침반 또는 내장 성배 확인 의식을 진행하는 동안에만 물리 관성, 음향 및 햅틱 피드백을 구현하기 위해 가속도계와 기울기 데이터를 기기 내에서 실시간으로 읽습니다. 센서 데이터는 <strong>기록·저장·외부 전송되지 않으며</strong>, 터치나 스와이프만으로도 모든 기능을 이용할 수 있습니다.</p>
+        <h2>3. 기기 내 저장소, 비공개 iCloud 동기화 및 위젯</h2>
+        <p>홈 화면 및 잠금 화면 위젯에 오늘의 주요 괘와 상태를 표시하기 위해 Apple App Group(<code>group.com.xufei.onelot</code>)을 기기 내에서 사용합니다. Apple iCloud가 켜져 있는 경우, 보관함 기록과 서재·나침반 외관 설정(서재 6종 및 나침반 6종)이 재설치 또는 기기 변경 시 복원되도록 개인 iCloud에 안전하게 동기화됩니다. 언제든 iOS 「설정 → iCloud」에서 관리하거나 삭제할 수 있습니다.</p>
+        <h2>4. 인앱 결제 및 구독 개인정보</h2>
+        <p>OneLot Pro 구독 및 평생 소장 결제는 모두 Apple App Store의 StoreKit 2를 통해 안전하게 처리됩니다. 개발자는 사용자의 Apple ID, 결제 수단 또는 청구 내역을 취득하거나 보관하지 않습니다.</p>
+        <h2>5. 아동 개인정보 보호</h2>
+        <p>본 앱은 어떠한 개인정보도 수집하지 않으므로, 13세 미만 아동을 포함한 모든 이용자의 개인정보를 의도적으로 수집하지 않습니다.</p>
+        <h2>6. 문의</h2>
+        <p>개인정보 처리방침에 대한 문의는 <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>으로 보내 주세요. <a href="./terms.html?lang=ko">이용약관</a>도 함께 확인하실 수 있습니다.</p>
+      </section>
+
+      <!-- French -->
+      <section class="lang-pane" data-pane="fr" lang="fr">
+        <div class="badge">
+          <strong>Engagement fondamental :</strong> OneLot (一籤) est une application de culture orientale et de pleine conscience conçue pour fonctionner localement et hors ligne, avec synchronisation privée Apple iCloud facultative. Nous n’exploitons <strong>aucun serveur propre</strong> et ne collectons, ne transmettons ni ne vendons <strong>aucune donnée personnelle</strong> — sans compte, sans publicité et sans SDK tiers d’analyse ou de suivi.
+        </div>
+        <h2>1. Données collectées</h2>
+        <p><strong>Aucune.</strong> Chaque tirage de la boussole Zhoutian à 64 hexagrammes, chaque confirmation intégrée par bois sacrés (Moon Blocks), chaque entrée d’archive et chaque note de réflexion personnelle sont enregistrés localement sur votre appareil via Apple SwiftData et, si vous le souhaitez, synchronisés uniquement dans votre <strong>base de données privée Apple iCloud (<code>iCloud.com.xufei.onelot</code>)</strong> et iCloud Key-Value Store. Nous ne disposons d’aucun serveur et ne pouvons jamais accéder à votre conteneur iCloud privé.</p>
+        <h2>2. Capteurs de mouvement (CoreMotion)</h2>
+        <p>Lorsque vous inclinez ou secouez doucement votre iPhone pendant un tirage à la boussole Zhoutian ou un lancer de bois sacrés, OneLot lit localement et en temps réel les données de l’accéléromètre afin de piloter l’inertie physique, l’acoustique et le retour haptique. Ces données ne sont <strong>jamais enregistrées, stockées ni transmises</strong>. Des gestes tactiles sont toujours disponibles en alternative.</p>
+        <h2>3. Stockage local, synchronisation iCloud privée et widgets</h2>
+        <p>OneLot utilise un conteneur Apple App Group (<code>group.com.xufei.onelot</code>) pour partager localement votre esthétique de bureau et votre tirage du jour avec les widgets de l’écran d’accueil et de l’écran verrouillé. Si iCloud est activé sur votre appareil, vos archives et préférences d’apparence (6 bureaux et 6 boussoles) se synchronisent de façon privée via Apple CloudKit afin de persister après une réinstallation ou un changement d’appareil. Vous pouvez gérer ou supprimer ces données à tout moment dans Réglages iOS → iCloud.</p>
+        <h2>4. Achats intégrés et abonnements</h2>
+        <p>Tous les abonnements OneLot Pro et l’achat à vie sont traités directement par Apple via StoreKit 2. Nous ne recevons ni ne conservons jamais votre identifiant Apple, vos cartes bancaires ou vos informations de facturation.</p>
+        <h2>5. Confidentialité des enfants</h2>
+        <p>Comme OneLot ne collecte aucune donnée personnelle, nous ne collectons sciemment aucune information auprès d’enfants de moins de 13 ans ni d’aucun autre utilisateur.</p>
+        <h2>6. Nous contacter</h2>
+        <p>Pour toute question relative à la confidentialité, écrivez-nous à <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Vous pouvez également consulter nos <a href="./terms.html?lang=fr">Conditions d’utilisation</a>.</p>
+      </section>
+
+      <!-- German -->
+      <section class="lang-pane" data-pane="de" lang="de">
+        <div class="badge">
+          <strong>Grundversprechen:</strong> OneLot (一籤) ist eine lokal arbeitende, offlinefähige App für ostasiatische Kultur und Achtsamkeit mit optionaler privater Apple-iCloud-Synchronisierung. Wir betreiben <strong>keine eigenen Server</strong> und erheben, übertragen oder verkaufen <strong>keinerlei personenbezogene Daten</strong> — ohne Konto, ohne Werbung und ohne Analyse- oder Tracking-SDKs Dritter.
+        </div>
+        <h2>1. Welche Daten wir erheben</h2>
+        <p><strong>Keine.</strong> Alle Ziehungen mit dem 64-Hexagramm-Zhoutian-Kompass, integrierte Mondblock-Bestätigungen, Archiveinträge und persönlichen Rückblicknotizen werden lokal über Apple SwiftData auf deinem Gerät gespeichert und auf Wunsch ausschließlich in deiner privaten <strong>Apple-iCloud-Datenbank (<code>iCloud.com.xufei.onelot</code>)</strong> sowie im iCloud Key-Value Store synchronisiert. Wir betreiben keine eigenen Server und haben keinen Zugriff auf deine iCloud-Daten.</p>
+        <h2>2. Bewegungssensoren (CoreMotion)</h2>
+        <p>Wenn du dein iPhone während einer aktiven Kompass- oder Mondblock-Ziehung leicht neigst oder schüttelst, liest OneLot Beschleunigungsdaten in Echtzeit lokal aus, um Trägheit, Klang und Haptik zu steuern. Sensordaten werden <strong>niemals protokolliert, gespeichert oder übertragen</strong>. Alle Rituale lassen sich jederzeit auch per Tippen oder Wischen bedienen.</p>
+        <h2>3. Lokaler Speicher, private iCloud-Synchronisierung &amp; Widgets</h2>
+        <p>OneLot nutzt eine Apple App Group (<code>group.com.xufei.onelot</code>), um das gewählte Pultdesign und deine heutige Ziehung lokal mit den Home- und Sperrbildschirm-Widgets zu teilen. Ist iCloud aktiviert, werden dein Archiv sowie deine Designeinstellungen (6 Pulte &amp; 6 Kompasse) privat über Apple CloudKit synchronisiert, damit sie nach einer Neuinstallation oder einem Gerätewechsel erhalten bleiben. Du kannst diese Daten jederzeit unter iOS-Einstellungen → iCloud verwalten oder löschen.</p>
+        <h2>4. In-App-Käufe &amp; Abonnements</h2>
+        <p>Alle OneLot-Pro-Abonnements und der Einmalkauf werden direkt von Apple über StoreKit 2 abgewickelt. Wir erhalten oder speichern niemals deine Apple-ID, Zahlungskarten oder Rechnungsdaten.</p>
+        <h2>5. Datenschutz für Kinder</h2>
+        <p>Da OneLot keinerlei personenbezogene Daten erhebt, erfassen wir wissentlich keine Informationen von Kindern unter 13 Jahren oder anderen Nutzern.</p>
+        <h2>6. Kontakt</h2>
+        <p>Bei Fragen zum Datenschutz erreichst du uns unter <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Bitte beachte auch unsere <a href="./terms.html?lang=de">Nutzungsbedingungen</a>.</p>
+      </section>
+
+      <!-- Russian -->
+      <section class="lang-pane" data-pane="ru" lang="ru">
+        <div class="badge">
+          <strong>Главное обещание:</strong> OneLot (一籤) — это локально-ориентированное офлайн-приложение о восточной культуре и осознанности с необязательной личной синхронизацией Apple iCloud. У нас <strong>нет собственных серверов</strong>, мы не собираем, не передаём и не продаём <strong>никакие персональные данные</strong> — без аккаунтов, рекламы и сторонних SDK аналитики или трекинга.
+        </div>
+        <h2>1. Какие данные мы собираем</h2>
+        <p><strong>Никаких.</strong> Все гадания на компасе Чжоутянь из 64 гексаграмм, встроенные подтверждения лунными блоками, записи архива и личные заметки хранятся локально на вашем устройстве через Apple SwiftData и при желании синхронизируются исключительно в вашей личной <strong>приватной базе Apple iCloud (<code>iCloud.com.xufei.onelot</code>)</strong> и хранилище ключей iCloud. У разработчика нет серверов и нет доступа к вашему iCloud.</p>
+        <h2>2. Датчики движения (CoreMotion)</h2>
+        <p>Во время вращения компаса Чжоутянь или броска лунных блоков OneLot в реальном времени и только локально считывает данные акселерометра для физической инерции, акустики и тактильного отклика. Показания датчиков <strong>никогда не записываются, не сохраняются и не покидают устройство</strong>. Управление касанием и свайпом доступно всегда.</p>
+        <h2>3. Локальное хранилище, приватный iCloud и виджеты</h2>
+        <p>Для отображения сегодняшней гексаграммы и выбранного стиля стола в виджетах экрана «Домой» и экрана блокировки используется Apple App Group (<code>group.com.xufei.onelot</code>). Если iCloud включён, архив и настройки оформления (6 столов и 6 компасов) приватно синхронизируются через Apple CloudKit для восстановления после переустановки или смены устройства. Вы можете управлять данными или удалить их в любое время в «Настройки iOS → iCloud».</p>
+        <h2>4. Встроенные покупки и подписки</h2>
+        <p>Все подписки OneLot Pro и пожизненная покупка обрабатываются напрямую компанией Apple через StoreKit 2. Мы не получаем и не храним ваш Apple ID, платёжные карты или сведения о счетах.</p>
+        <h2>5. Конфиденциальность детей</h2>
+        <p>Поскольку OneLot не собирает никаких персональных данных, мы сознательно не собираем сведения о детях младше 13 лет или любых других пользователях.</p>
+        <h2>6. Связь с нами</h2>
+        <p>По вопросам конфиденциальности пишите на <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Также вы можете ознакомиться с <a href="./terms.html?lang=ru">Условиями использования</a>.</p>
       </section>
 
       <footer>
@@ -238,19 +320,35 @@
   <script>
     (function () {
       var meta = {
-        "zh-Hant": { title: "一籤 OneLot · 隱私政策", sub: "更新日期：2026 年 12 月 16 日 · 100% 本地離線 · 零數據收集", terms: "使用條款" },
-        "en":      { title: "OneLot · Privacy Policy", sub: "Effective December 16, 2026 · 100% Offline · Zero Data Collected", terms: "Terms of Use" },
-        "ja":      { title: "OneLot · プライバシーポリシー", sub: "発効日：2026年12月16日 · 100% オフライン · データ収集なし", terms: "利用規約" },
-        "zh-Hans": { title: "一签 OneLot · 隐私政策", sub: "更新日期：2026 年 12 月 16 日 · 100% 本地离线 · 零数据收集", terms: "使用条款" }
+        "zh-Hant": { title: "一籤 OneLot · 隱私政策", sub: "更新日期：2026 年 12 月 26 日 · 本地優先離線可用 · 零數據收集", terms: "使用條款" },
+        "zh-Hans": { title: "一签 OneLot · 隐私政策", sub: "更新日期：2026 年 12 月 26 日 · 本地优先离线可用 · 零数据收集", terms: "使用条款" },
+        "en":      { title: "OneLot · Privacy Policy", sub: "Effective December 26, 2026 · Local-First & Offline-Capable · Zero Data Collected", terms: "Terms of Use" },
+        "ja":      { title: "OneLot · プライバシーポリシー", sub: "発効日：2026年12月26日 · ローカルファースト・オフライン対応 · データ収集なし", terms: "利用規約" },
+        "ko":      { title: "OneLot · 개인정보 처리방침", sub: "시행일: 2026년 12월 26일 · 로컬 우선·오프라인 지원 · 데이터 수집 없음", terms: "이용약관" },
+        "fr":      { title: "OneLot · Confidentialité", sub: "En vigueur le 26 décembre 2026 · Local et hors ligne · Aucune donnée collectée", terms: "Conditions d’utilisation" },
+        "de":      { title: "OneLot · Datenschutz", sub: "Gültig ab 26. Dezember 2026 · Lokal & offlinefähig · Keine Datenerhebung", terms: "Nutzungsbedingungen" },
+        "ru":      { title: "OneLot · Конфиденциальность", sub: "Вступает в силу 26 декабря 2026 г. · Локально и офлайн · Без сбора данных", terms: "Условия использования" }
       };
+      function normalizeTag(tag) {
+        var t = (tag || "").toLowerCase().replace(/_/g, "-");
+        if (!t) return null;
+        if (t === "zh-hant" || t.indexOf("zh-tw") === 0 || t.indexOf("zh-hk") === 0 || t.indexOf("zh-mo") === 0) return "zh-Hant";
+        if (t === "zh-hans" || t.indexOf("zh-cn") === 0 || t.indexOf("zh-sg") === 0) return "zh-Hans";
+        if (t.indexOf("zh") === 0) return "zh-Hant";
+        if (t.indexOf("ja") === 0) return "ja";
+        if (t.indexOf("ko") === 0) return "ko";
+        if (t.indexOf("fr") === 0) return "fr";
+        if (t.indexOf("de") === 0) return "de";
+        if (t.indexOf("ru") === 0) return "ru";
+        if (t.indexOf("en") === 0) return "en";
+        return null;
+      }
       function detectLang() {
         var q = new URLSearchParams(location.search).get("lang");
-        if (q && meta[q]) return q;
-        var nav = (navigator.language || "en").toLowerCase();
-        if (nav.indexOf("ja") === 0) return "ja";
-        if (nav.indexOf("zh-hans") === 0 || nav.indexOf("zh-cn") === 0 || nav.indexOf("zh-sg") === 0) return "zh-Hans";
-        if (nav.indexOf("zh") === 0) return "zh-Hant";
-        return "en";
+        var matched = normalizeTag(q);
+        if (matched && meta[matched]) return matched;
+        var nav = normalizeTag(navigator.language || "en");
+        return (nav && meta[nav]) ? nav : "en";
       }
       function apply(lang) {
         if (!meta[lang]) lang = "en";

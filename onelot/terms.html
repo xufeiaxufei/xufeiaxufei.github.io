@@ -25,7 +25,7 @@
         radial-gradient(circle at 86% 24%, rgba(184, 59, 40, 0.06), transparent 44%),
         var(--paper);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Helvetica Neue", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
       line-height: 1.74;
       -webkit-font-smoothing: antialiased;
     }
@@ -74,20 +74,22 @@
       display: inline-flex;
       flex-wrap: wrap;
       gap: 4px;
+      max-width: 100%;
       background: rgba(36, 31, 28, 0.05);
       padding: 4px;
-      border-radius: 999px;
+      border-radius: 16px;
       border: 1px solid var(--border);
     }
     .lang-btn {
       border: 0;
       background: transparent;
       color: var(--muted);
-      padding: 6px 12px;
+      padding: 5px 11px;
       border-radius: 999px;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
+      white-space: nowrap;
       transition: all 0.18s ease;
     }
     .lang-btn.active {
@@ -136,34 +138,38 @@
           <div class="seal" aria-hidden="true">一籤</div>
           <div>
             <h1 id="page-title">一籤 OneLot · 使用條款</h1>
-            <p class="subtitle" id="page-sub">更新日期：2026 年 12 月 16 日 · 含訂閱條款與文化免責聲明</p>
+            <p class="subtitle" id="page-sub">更新日期：2026 年 12 月 26 日 · 含訂閱條款與文化免責聲明</p>
           </div>
         </div>
         <nav class="lang-switch" aria-label="Language switcher">
           <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+          <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
           <button class="lang-btn" data-lang="en">English</button>
           <button class="lang-btn" data-lang="ja">日本語</button>
-          <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
+          <button class="lang-btn" data-lang="ko">한국어</button>
+          <button class="lang-btn" data-lang="fr">Français</button>
+          <button class="lang-btn" data-lang="de">Deutsch</button>
+          <button class="lang-btn" data-lang="ru">Русский</button>
         </nav>
       </header>
 
       <!-- Traditional Chinese -->
       <section class="lang-pane" data-pane="zh-Hant" lang="zh-Hant">
         <div class="badge">
-          <strong>東方文化與正念體驗聲明：</strong>一籤（OneLot）內含的靈籤、易經六十四卦與聖杯儀式皆以本機隨機演算法結合經典文化文本呈現，僅供東方傳統文化賞析、日常正念覺察與休閒娛樂之用，不構成醫療、心理諮商、法律、財務或重大人生決策建議。
+          <strong>東方文化與正念體驗聲明：</strong>一籤（OneLot）內含的周天六十四卦羅盤與內嵌擲聖杯印證儀式皆以本機隨機演算法結合經典文化文本呈現，僅供東方傳統文化賞析、日常正念覺察與休閒娛樂之用，不構成醫療、心理諮商、法律、財務或重大人生決策建議。
         </div>
         <h2>1. 授權協議</h2>
         <p>下載或使用一籤（OneLot）即表示您同意本使用條款以及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準最終用戶授權協議（Standard EULA）</a>。</p>
         <h2>2. OneLot Pro 會員訂閱與終身買斷</h2>
         <ul>
-          <li><strong>免費核心體驗：</strong>求靈籤、搖銅錢、擲聖杯三種儀式與預設案頭器物皆免費開放，卦匣免費保存最近 30 條記錄。</li>
-          <li><strong>自動續訂方案：</strong>提供月度（<code>com.xufei.onelot.pro.monthly</code>）與年度（<code>com.xufei.onelot.pro.yearly</code>，符合資格之新用戶享有 7 天免費試用）自動續訂方案，解鎖全部典藏案頭空間、全部 Pro 器物材質與聲觸、無限卦匣存檔、統計洞察及典藏海報畫框。</li>
+          <li><strong>免費核心體驗：</strong>周天六十四卦羅盤與內嵌擲聖杯印證功能完整免費開放，內含 1 款免費案頭（宣紙）與 2 款免費羅盤（古青銅、精工黃銅），卦匣免費保存最近 30 條記錄。本應用為本地優先、可離線使用，並支援可選的個人 Apple iCloud 私人同步（無開發者伺服器、零數據收集）。</li>
+          <li><strong>自動續訂方案：</strong>提供月度（<code>com.xufei.onelot.pro.monthly</code>）與年度（<code>com.xufei.onelot.pro.yearly</code>，符合資格之新用戶享有 7 天免費試用）自動續訂方案，解鎖全部 6 款典藏案頭（1 款免費 + 5 款 Pro）、全部 6 款羅盤材質（2 款免費 + 4 款 Pro）、無限卦匣存檔、統計洞察及典藏海報畫框。</li>
           <li><strong>續訂與取消：</strong>費用將於確認購買（或免費試用結束）時從您的 Apple ID 帳戶扣款。訂閱將在當期結束前 24 小時自動續訂，除非您至少提前 24 小時於「iPhone 設定 → Apple ID → 訂閱項目」中取消。</li>
-          <li><strong>終身買斷方案（<code>com.xufei.onelot.pro.lifetime</code>）：</strong>一次性付費永久解鎖現有及未來標準 OneLot Pro 會員權益。若未來另行推出特別聯名限定典藏器物包，將於購買頁單獨清晰標示。</li>
-          <li><strong>恢復購買與退款：</strong>更換裝置或重裝後，可於應用內「案頭偏好 → 恢復購買」免費恢復已購權益。所有扣款與退款均由 Apple 透過 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 處理。</li>
+          <li><strong>終身買斷方案（<code>com.xufei.onelot.pro.lifetime</code>）：</strong>一次性付費永久解鎖現有及未來標準 OneLot Pro 會員權益。若未來另行推出特別聯名限定典藏外觀包，將於購買頁單獨清晰標示。</li>
+          <li><strong>恢復購買與退款：</strong>更換裝置或重裝後，可於應用內「設定 → 恢復購買」免費恢復已購權益。所有扣款與退款均由 Apple 透過 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 處理。</li>
         </ul>
         <h2>3. 知識產權</h2>
-        <p>本應用內的介面設計、原創詩籤釋義文本、3D 器物造型、視覺皮膚與聲學合成設計均歸 Dayleaf Studio 所有，未經授權不得用於商業再分發。</p>
+        <p>本應用內的介面設計、原創卦義文本、羅盤與聖杯視覺造型、皮膚主題及聲學合成設計均歸 Dayleaf Studio 所有，未經授權不得用於商業再分發。</p>
         <h2>4. 免責與責任限制</h2>
         <p>本應用按「現狀」提供，不對任何決策結果作明示或暗示之保證。因不可抗力、系統更新或本機資料遺失所引致之損失，開發者在適用法律允許之最大範圍內不承擔間接或附帶責任。</p>
         <h2>5. 聯絡我們</h2>
@@ -173,20 +179,20 @@
       <!-- English -->
       <section class="lang-pane" data-pane="en" lang="en">
         <div class="badge">
-          <strong>Cultural &amp; Mindfulness Disclaimer:</strong> OneLot's Bamboo Lots, I Ching Six Lines, and Moon Blocks use on-device random mechanics paired with curated classical Eastern texts purely for cultural exploration, quiet reflection, and entertainment. OneLot does not provide medical, psychological, legal, financial, or life-decision advice.
+          <strong>Cultural &amp; Mindfulness Disclaimer:</strong> OneLot's Zhoutian 64-Hexagram Compass and embedded Moon Blocks confirmation use on-device random mechanics paired with curated classical Eastern texts purely for cultural exploration, quiet reflection, and entertainment. OneLot does not provide medical, psychological, legal, financial, or life-decision advice.
         </div>
         <h2>1. License &amp; Apple Standard EULA</h2>
         <p>By downloading or using OneLot, you agree to these Terms of Use together with <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Standard End User License Agreement (EULA)</a>.</p>
         <h2>2. OneLot Pro Subscriptions &amp; Lifetime Unlock</h2>
         <ul>
-          <li><strong>Free Core Experience:</strong> All three oracle modes (Moon Blocks, Bamboo Lots, and I Ching Coins) and default instruments are free to use, with up to 30 archive entries included.</li>
-          <li><strong>Auto-Renewable Subscriptions:</strong> Monthly (<code>com.xufei.onelot.pro.monthly</code>) and Yearly (<code>com.xufei.onelot.pro.yearly</code>, including a 7-day free trial for eligible new subscribers) unlock all Pro desk environments, tactile instruments, unlimited archive history, annual statistics, and collector poster frames.</li>
+          <li><strong>Free Core Experience:</strong> The Zhoutian 64-Hexagram Compass and embedded Moon Blocks confirmation are free to use, including 1 free desk (Xuan Paper), 2 free compasses (Aged Bronze &amp; Machined Brass), and up to 30 archive entries. OneLot is local-first and offline-capable with optional private Apple iCloud sync (zero developer servers, zero tracking, zero data collection).</li>
+          <li><strong>Auto-Renewable Subscriptions:</strong> Monthly (<code>com.xufei.onelot.pro.monthly</code>) and Yearly (<code>com.xufei.onelot.pro.yearly</code>, including a 7-day free trial for eligible new subscribers) unlock all 6 Desks (1 free + 5 Pro), all 6 Compasses (2 free + 4 Pro), unlimited archive history, annual statistics, and collector poster frames.</li>
           <li><strong>Billing &amp; Cancellation:</strong> Payment is charged to your Apple ID account upon purchase confirmation (or at the end of the free trial). Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in iOS Settings → Apple ID → Subscriptions.</li>
           <li><strong>Lifetime Unlock (<code>com.xufei.onelot.pro.lifetime</code>):</strong> A one-time purchase permanently unlocking all current and future standard OneLot Pro features. Any future special limited-edition collector skin packs, if offered separately, will be clearly labeled.</li>
           <li><strong>Restore &amp; Refunds:</strong> You can restore prior purchases anytime in Preferences → Restore Purchases. Billing and refund requests are handled exclusively by Apple via <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
         </ul>
         <h2>3. Intellectual Property</h2>
-        <p>All app visuals, curated texts, 3D instrument craft, procedural sound designs, and user interface elements are owned by Dayleaf Studio and may not be redistributed commercially without written consent.</p>
+        <p>All app visuals, curated texts, Zhoutian Compass and Moon Blocks craft, procedural sound designs, and user interface elements are owned by Dayleaf Studio and may not be redistributed commercially without written consent.</p>
         <h2>4. Disclaimer &amp; Limitation of Liability</h2>
         <p>OneLot is provided "as is" without warranties of any kind. To the maximum extent permitted by law, Dayleaf Studio is not liable for indirect, incidental, or consequential damages arising from use of the app or loss of local device data.</p>
         <h2>5. Contact Us</h2>
@@ -196,20 +202,20 @@
       <!-- Japanese -->
       <section class="lang-pane" data-pane="ja" lang="ja">
         <div class="badge">
-          <strong>東洋文化・マインドフルネスに関する免責事項：</strong>OneLot のおみくじ・易経六爻・擲筊は、端末内の乱数アルゴリズムと古典文化テキストを用いた文化体験・自己省察・エンターテインメント機能であり、医療・心理療法・法律・投資その他の重要な意思決定に対する専門的助言ではありません。
+          <strong>東洋文化・マインドフルネスに関する免責事項：</strong>OneLot の周天六十四卦コンパスおよび内蔵の擲筊（聖杯）確認は、端末内の乱数アルゴリズムと古典文化テキストを用いた文化体験・自己省察・エンターテインメント機能であり、医療・心理療法・法律・投資その他の重要な意思決定に対する専門的助言ではありません。
         </div>
         <h2>1. ライセンスと Apple 標準 EULA</h2>
         <p>本アプリをダウンロードまたは利用することで、本利用規約および <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準エンドユーザー使用許諾契約（Standard EULA）</a> に同意したものとみなされます。</p>
         <h2>2. OneLot Pro サブスクリプションと買い切りプラン</h2>
         <ul>
-          <li><strong>無料コア体験：</strong>擲筊・おみくじ・易経コインの 3 つの儀式と標準器物は無料でご利用いただけます（アーカイブ保存は最新 30 件まで無料）。</li>
-          <li><strong>自動更新サブスクリプション：</strong>月額（<code>com.xufei.onelot.pro.monthly</code>）および年額（<code>com.xufei.onelot.pro.yearly</code>・対象の新規利用者向け 7 日間無料トライアル付き）により、すべての Pro 書斎テーマ・器物素材・無制限アーカイブ・統計・ポスター装飾が解放されます。</li>
+          <li><strong>無料コア体験：</strong>周天六十四卦コンパスおよび内蔵の擲筊確認は無料でご利用いただけます（無料デスク 1 種・宣紙、無料コンパス 2 種・古青銅／精密真鍮、アーカイブ保存は最新 30 件まで無料）。ローカルファースト・オフライン対応で、任意のプライベート Apple iCloud 同期に対応しています（開発者サーバーなし・データ収集なし）。</li>
+          <li><strong>自動更新サブスクリプション：</strong>月額（<code>com.xufei.onelot.pro.monthly</code>）および年額（<code>com.xufei.onelot.pro.yearly</code>・対象の新規利用者向け 7 日間無料トライアル付き）により、全 6 種のデスク（無料 1 種 + Pro 5 種）、全 6 種のコンパス（無料 2 種 + Pro 4 種）、無制限アーカイブ、統計、ポスター装飾が解放されます。</li>
           <li><strong>課金と解約：</strong>お支払いは購入確定時（無料トライアル終了時）に Apple ID へ請求されます。現在の期間終了の 24 時間前までに「設定 → Apple ID → サブスクリプション」から解約しない限り自動更新されます。</li>
-          <li><strong>永久アンロック（<code>com.xufei.onelot.pro.lifetime</code>）：</strong>一度のお支払いで現行および将来の標準 OneLot Pro 機能を永久に利用できます。将来的に別売の限定コレクター器物パックを提供する場合は、購入画面にて明確に表示します。</li>
+          <li><strong>永久アンロック（<code>com.xufei.onelot.pro.lifetime</code>）：</strong>一度のお支払いで現行および将来の標準 OneLot Pro 機能を永久に利用できます。将来的に別売の限定コレクター外観パックを提供する場合は、購入画面にて明確に表示します。</li>
           <li><strong>購入の復元と返金：</strong>アプリ内「設定 → 購入を復元」からいつでも復元可能です。請求および返金手続きは Apple（<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>）にて管理されます。</li>
         </ul>
         <h2>3. 知的財産権</h2>
-        <p>本アプリのデザイン、解説テキスト、3D 器物表現および音響設計に関する権利は Dayleaf Studio に帰属します。無断の商用再配布は禁止されています。</p>
+        <p>本アプリのデザイン、解説テキスト、コンパスと擲筊の表現および音響設計に関する権利は Dayleaf Studio に帰属します。無断の商用再配布は禁止されています。</p>
         <h2>4. 免責事項</h2>
         <p>本アプリは現状有姿で提供されます。法令で認められる最大限の範囲において、利用結果や端末データ消失に伴う間接的・付随的損害について開発者は責任を負いません。</p>
         <h2>5. お問い合わせ</h2>
@@ -219,24 +225,116 @@
       <!-- Simplified Chinese -->
       <section class="lang-pane" data-pane="zh-Hans" lang="zh-Hans">
         <div class="badge">
-          <strong>东方文化与正念体验声明：</strong>一签（OneLot）中的求灵签、易经六十四卦与掷圣杯均基于设备本地随机算法与经典文化文本呈现，仅供东方传统文化探索、正念觉察与休闲娱乐参考，不构成医疗、心理咨询、法律、投资或重大人生决策建议。
+          <strong>东方文化与正念体验声明：</strong>一签（OneLot）中的周天六十四卦罗盘与内嵌掷圣杯印证均基于设备本地随机算法与经典文化文本呈现，仅供东方传统文化探索、正念觉察与休闲娱乐参考，不构成医疗、心理咨询、法律、投资或重大人生决策建议。
         </div>
         <h2>1. 许可协议</h2>
         <p>下载或使用一签（OneLot）即表示您同意本使用条款及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（Standard EULA）</a>。</p>
         <h2>2. OneLot Pro 会员订阅与终身买断</h2>
         <ul>
-          <li><strong>免费核心体验：</strong>掷圣杯、求灵签、摇铜钱三种仪式及默认器物免费开放，卦匣免费保留最近 30 条记录。</li>
-          <li><strong>自动续订方案：</strong>提供月度（<code>com.xufei.onelot.pro.monthly</code>）与年度（<code>com.xufei.onelot.pro.yearly</code>，符合条件的新用户享 7 天免费试用）订阅方案，解锁全部案头空间、全部 Pro 器物材质声触、无限卦匣存档、统计洞察及典藏海报框。</li>
+          <li><strong>免费核心体验：</strong>周天六十四卦罗盘与内嵌掷圣杯印证功能完整免费开放，内含 1 款免费案头（宣纸）与 2 款免费罗盘（古青铜、精工黄铜），卦匣免费保留最近 30 条记录。本应用本地优先、可离线使用，并支持可选的个人 Apple iCloud 私人同步（无开发者服务器、零数据收集）。</li>
+          <li><strong>自动续订方案：</strong>提供月度（<code>com.xufei.onelot.pro.monthly</code>）与年度（<code>com.xufei.onelot.pro.yearly</code>，符合条件的新用户享 7 天免费试用）订阅方案，解锁全部 6 款案头（1 款免费 + 5 款 Pro）、全部 6 款罗盘（2 款免费 + 4 款 Pro）、无限卦匣存档、统计洞察及典藏海报框。</li>
           <li><strong>续订与取消：</strong>费用将在确认购买（或免费试用结束）时从您的 Apple ID 扣款。除非您在当前计费周期结束前至少 24 小时于「iPhone 设置 → Apple ID → 订阅」中取消，否则订阅将自动续订。</li>
-          <li><strong>终身买断方案（<code>com.xufei.onelot.pro.lifetime</code>）：</strong>一次性购买永久解锁当前及未来标准 OneLot Pro 会员权益。未来若单独推出限定联名典藏器物包，将在购买页面清晰标注。</li>
-          <li><strong>恢复购买与退款：</strong>您可随时在应用内「案头偏好 → 恢复购买」免费恢复权益。所有扣款与退款均由 Apple 通过 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 处理。</li>
+          <li><strong>终身买断方案（<code>com.xufei.onelot.pro.lifetime</code>）：</strong>一次性购买永久解锁当前及未来标准 OneLot Pro 会员权益。未来若单独推出限定联名典藏外观包，将在购买页面清晰标注。</li>
+          <li><strong>恢复购买与退款：</strong>您可随时在应用内「设置 → 恢复购买」免费恢复权益。所有扣款与退款均由 Apple 通过 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 处理。</li>
         </ul>
         <h2>3. 知识产权</h2>
-        <p>本应用的界面设计、原创释义文本、3D 器物美学、皮肤主题与声学合成设计均归 Dayleaf Studio 所有，未经书面许可不得用于商业再分发。</p>
+        <p>本应用的界面设计、原创释义文本、罗盘与圣杯视觉美学、皮肤主题与声学合成设计均归 Dayleaf Studio 所有，未经书面许可不得用于商业再分发。</p>
         <h2>4. 免责与责任限制</h2>
         <p>本应用按「现状」提供，不作任何明示或暗示的担保。在适用法律允许的最大范围内，开发者不对因使用本应用或本地数据丢失而产生的间接或附带损失承担责任。</p>
         <h2>5. 联系我们</h2>
         <p>如有任何疑问，请联系：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另请查阅 <a href="./privacy.html?lang=zh-Hans">隐私政策</a>。</p>
+      </section>
+
+      <!-- Korean -->
+      <section class="lang-pane" data-pane="ko" lang="ko">
+        <div class="badge">
+          <strong>동양 문화 및 마음챙김 면책 안내:</strong> OneLot(一籤)의 주천 64괘 나침반과 내장 성배 확인 기능은 기기 내 무작위 알고리즘과 엄선된 고전 문화 텍스트를 결합하여 문화 탐색, 차분한 성찰 및 엔터테인먼트 목적으로만 제공됩니다. OneLot은 의료, 심리 상담, 법률, 재무 또는 중대한 인생 결정을 위한 전문적 조언을 제공하지 않습니다.
+        </div>
+        <h2>1. 라이선스 및 Apple 표준 EULA</h2>
+        <p>OneLot을 다운로드하거나 사용함으로써 귀하는 본 이용약관과 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 표준 최종 사용자 사용권 계약(Standard EULA)</a>에 동의하게 됩니다.</p>
+        <h2>2. OneLot Pro 구독 및 평생 소장</h2>
+        <ul>
+          <li><strong>무료 핵심 체험:</strong> 주천 64괘 나침반과 내장 성배 확인은 무료로 이용할 수 있으며, 무료 서재 1종(한지/선지), 무료 나침반 2종(고청동·정밀 황동) 및 최근 30건의 보관함 기록이 포함됩니다. 본 앱은 로컬 우선·오프라인 사용이 가능하며 선택적 개인 Apple iCloud 비공개 동기화를 지원합니다(개발자 서버 없음, 데이터 수집 없음).</li>
+          <li><strong>자동 갱신 구독:</strong> 월간(<code>com.xufei.onelot.pro.monthly</code>) 및 연간(<code>com.xufei.onelot.pro.yearly</code>, 자격 있는 신규 구독자 대상 7일 무료 체험 제공) 구독을 통해 서재 6종 전체(무료 1 + Pro 5), 나침반 6종 전체(무료 2 + Pro 4), 무제한 보관함, 연간 통계 및 수장용 포스터 프레임이 잠금 해제됩니다.</li>
+          <li><strong>결제 및 해지:</strong> 결제는 구매 확정 시(또는 무료 체험 종료 시) Apple ID 계정으로 청구됩니다. 현재 기간 종료 최소 24시간 전에 iOS 「설정 → Apple ID → 구독」에서 해지하지 않으면 자동으로 갱신됩니다.</li>
+          <li><strong>평생 소장(<code>com.xufei.onelot.pro.lifetime</code>):</strong> 1회 결제로 현재 및 향후 표준 OneLot Pro 기능을 영구적으로 이용할 수 있습니다. 향후 별도로 출시되는 특별 한정판 테마 팩이 있을 경우 구매 화면에 명확히 안내됩니다.</li>
+          <li><strong>구매 복원 및 환불:</strong> 언제든 앱 내 「설정 → 구매 복원」에서 이전 구매를 복원할 수 있습니다. 모든 청구 및 환불은 Apple(<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>)에서 전담 처리합니다.</li>
+        </ul>
+        <h2>3. 지식재산권</h2>
+        <p>앱의 모든 시각 디자인, 해설 텍스트, 주천 나침반 및 성배 조형, 테마 및 음향 설계는 Dayleaf Studio의 자산이며, 서면 동의 없이 상업적으로 재배포할 수 없습니다.</p>
+        <h2>4. 면책 및 책임 제한</h2>
+        <p>OneLot은 “있는 그대로” 제공되며 어떠한 명시적·묵시적 보증도 하지 않습니다. 관련 법령이 허용하는 최대 범위 내에서 Dayleaf Studio는 앱 사용 또는 기기 데이터 손실로 인한 간접적·부수적 손해에 대해 책임을 지지 않습니다.</p>
+        <h2>5. 문의</h2>
+        <p>도움이 필요하시면 <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>으로 연락해 주세요. <a href="./privacy.html?lang=ko">개인정보 처리방침</a>도 함께 확인하시기 바랍니다.</p>
+      </section>
+
+      <!-- French -->
+      <section class="lang-pane" data-pane="fr" lang="fr">
+        <div class="badge">
+          <strong>Avertissement culturel et de pleine conscience :</strong> La boussole Zhoutian à 64 hexagrammes et la confirmation intégrée par bois sacrés (Moon Blocks) de OneLot reposent sur un tirage aléatoire local associé à des textes classiques orientaux, exclusivement à des fins d’exploration culturelle, de réflexion apaisée et de divertissement. OneLot ne fournit aucun conseil médical, psychologique, juridique, financier ni décisionnel.
+        </div>
+        <h2>1. Licence et CLUF standard d’Apple</h2>
+        <p>En téléchargeant ou en utilisant OneLot, vous acceptez les présentes Conditions d’utilisation ainsi que le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Contrat de licence utilisateur final standard d’Apple (Standard EULA)</a>.</p>
+        <h2>2. Abonnements OneLot Pro et achat à vie</h2>
+        <ul>
+          <li><strong>Expérience gratuite :</strong> La boussole Zhoutian à 64 hexagrammes et la confirmation par bois sacrés sont gratuites, avec 1 bureau gratuit (Papier Xuan), 2 boussoles gratuites (Bronze ancien et Laiton usiné) et jusqu’à 30 entrées d’archive. OneLot fonctionne localement et hors ligne, avec synchronisation privée Apple iCloud facultative (aucun serveur propre, aucune collecte ni suivi).</li>
+          <li><strong>Abonnements à renouvellement automatique :</strong> Mensuel (<code>com.xufei.onelot.pro.monthly</code>) et Annuel (<code>com.xufei.onelot.pro.yearly</code>, incluant 7 jours d’essai gratuit pour les nouveaux abonnés éligibles) débloquent les 6 bureaux (1 gratuit + 5 Pro), les 6 boussoles (2 gratuites + 4 Pro), l’archive illimitée, les statistiques annuelles et les cadres d’affiche de collection.</li>
+          <li><strong>Facturation et annulation :</strong> Le paiement est débité de votre identifiant Apple lors de la confirmation de l’achat (ou à la fin de l’essai gratuit). L’abonnement se renouvelle automatiquement sauf annulation au moins 24 heures avant la fin de la période en cours dans Réglages iOS → Identifiant Apple → Abonnements.</li>
+          <li><strong>Accès à vie (<code>com.xufei.onelot.pro.lifetime</code>) :</strong> Un achat unique débloquant définitivement toutes les fonctionnalités standard actuelles et futures de OneLot Pro. Tout futur pack de collection en édition limitée vendu séparément sera clairement indiqué.</li>
+          <li><strong>Restauration et remboursements :</strong> Vous pouvez restaurer vos achats à tout moment dans Préférences → Restaurer les achats. La facturation et les remboursements sont gérés exclusivement par Apple via <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+        </ul>
+        <h2>3. Propriété intellectuelle</h2>
+        <p>L’ensemble des visuels, textes originaux, créations de la boussole Zhoutian et des bois sacrés, sons procéduraux et éléments d’interface appartient à Dayleaf Studio et ne peut être redistribué à des fins commerciales sans autorisation écrite.</p>
+        <h2>4. Exclusion de garantie et limitation de responsabilité</h2>
+        <p>OneLot est fourni « en l’état », sans garantie d’aucune sorte. Dans toute la mesure permise par la loi, Dayleaf Studio ne saurait être tenu responsable des dommages indirects, accessoires ou consécutifs liés à l’utilisation de l’application ou à la perte de données locales.</p>
+        <h2>5. Nous contacter</h2>
+        <p>Besoin d’aide ? Écrivez-nous à <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Consultez également notre <a href="./privacy.html?lang=fr">Politique de confidentialité</a>.</p>
+      </section>
+
+      <!-- German -->
+      <section class="lang-pane" data-pane="de" lang="de">
+        <div class="badge">
+          <strong>Kultur- &amp; Achtsamkeitshinweis:</strong> Der 64-Hexagramm-Zhoutian-Kompass und die integrierte Mondblock-Bestätigung in OneLot nutzen lokale Zufallsmechanismen in Verbindung mit kuratierten klassischen Texten ausschließlich zur kulturellen Entdeckung, ruhigen Besinnung und Unterhaltung. OneLot bietet keine medizinische, psychologische, rechtliche, finanzielle oder lebensberatende Hilfe.
+        </div>
+        <h2>1. Lizenz &amp; Apple Standard-EULA</h2>
+        <p>Mit dem Herunterladen oder der Nutzung von OneLot stimmst du diesen Nutzungsbedingungen sowie der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standard-Endbenutzer-Lizenzvereinbarung von Apple (Standard EULA)</a> zu.</p>
+        <h2>2. OneLot-Pro-Abonnements &amp; Lebenslanger Zugang</h2>
+        <ul>
+          <li><strong>Kostenlose Basisfunktionen:</strong> Der 64-Hexagramm-Zhoutian-Kompass und die integrierte Mondblock-Bestätigung sind kostenlos nutzbar — inklusive 1 kostenlosem Pult (Xuan-Papier), 2 kostenlosen Kompassen (Altbronze &amp; Messing) und bis zu 30 Archiveinträgen. OneLot ist lokal-first und offlinefähig mit optionaler privater Apple-iCloud-Synchronisierung (keine Entwicklerserver, kein Tracking, keine Datenerhebung).</li>
+          <li><strong>Automatisch verlängerte Abonnements:</strong> Monatlich (<code>com.xufei.onelot.pro.monthly</code>) und Jährlich (<code>com.xufei.onelot.pro.yearly</code>, inkl. 7-tägiger Gratis-Testphase für berechtigte neue Abonnenten) schalten alle 6 Pulte (1 gratis + 5 Pro), alle 6 Kompasse (2 gratis + 4 Pro), unbegrenzten Archivverlauf, Jahresstatistiken und Sammler-Posterrahmen frei.</li>
+          <li><strong>Abrechnung &amp; Kündigung:</strong> Die Zahlung erfolgt bei Kaufbestätigung (bzw. nach Ablauf der Testphase) über deine Apple-ID. Das Abo verlängert sich automatisch, sofern es nicht mindestens 24 Stunden vor Ablauf der aktuellen Laufzeit unter iOS-Einstellungen → Apple-ID → Abonnements gekündigt wird.</li>
+          <li><strong>Lebenslanger Zugang (<code>com.xufei.onelot.pro.lifetime</code>):</strong> Einmaliger Kauf zur dauerhaften Freischaltung aller aktuellen und künftigen Standardfunktionen von OneLot Pro. Eventuell separat angebotene limitierte Sonder-Designpakete werden klar gekennzeichnet.</li>
+          <li><strong>Wiederherstellung &amp; Erstattungen:</strong> Frühere Käufe kannst du jederzeit unter Einstellungen → Käufe wiederherstellen reaktivieren. Abrechnungen und Erstattungen werden ausschließlich von Apple über <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> abgewickelt.</li>
+        </ul>
+        <h2>3. Urheberrecht</h2>
+        <p>Alle Grafiken, kuratierten Texte, Kompass- und Mondblock-Designs, prozeduralen Klänge sowie Oberflächenelemente gehören Dayleaf Studio und dürfen ohne schriftliche Genehmigung nicht kommerziell weiterverbreitet werden.</p>
+        <h2>4. Haftungsausschluss</h2>
+        <p>OneLot wird „wie besehen“ ohne jegliche Gewährleistung bereitgestellt. Im gesetzlich zulässigen Umfang haftet Dayleaf Studio nicht für mittelbare, zufällige oder Folgeschäden aus der Nutzung der App oder dem Verlust lokaler Gerätedaten.</p>
+        <h2>5. Kontakt</h2>
+        <p>Du brauchst Hilfe? Schreib uns an <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Bitte lies auch unsere <a href="./privacy.html?lang=de">Datenschutzerklärung</a>.</p>
+      </section>
+
+      <!-- Russian -->
+      <section class="lang-pane" data-pane="ru" lang="ru">
+        <div class="badge">
+          <strong>Уведомление о культурном и созерцательном характере:</strong> Компас Чжоутянь из 64 гексаграмм и встроенное подтверждение лунными блоками в OneLot используют локальные случайные алгоритмы и классические восточные тексты исключительно для знакомства с культурой, спокойного размышления и развлечения. OneLot не предоставляет медицинских, психологических, юридических, финансовых или жизненных рекомендаций.
+        </div>
+        <h2>1. Лицензия и стандартное соглашение EULA Apple</h2>
+        <p>Загружая или используя OneLot, вы соглашаетесь с настоящими Условиями использования и <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Стандартным лицензионным соглашением Apple с конечным пользователем (Standard EULA)</a>.</p>
+        <h2>2. Подписки OneLot Pro и пожизненный доступ</h2>
+        <ul>
+          <li><strong>Бесплатные базовые возможности:</strong> Компас Чжоутянь из 64 гексаграмм и встроенное подтверждение лунными блоками доступны бесплатно, включая 1 бесплатный стол (бумага Сюань), 2 бесплатных компаса (состаренная бронза и точёная латунь) и до 30 записей в архиве. Приложение работает локально и офлайн с необязательной личной синхронизацией Apple iCloud (без серверов разработчика, без трекинга и сбора данных).</li>
+          <li><strong>Автоматически продлеваемые подписки:</strong> Месячная (<code>com.xufei.onelot.pro.monthly</code>) и годовая (<code>com.xufei.onelot.pro.yearly</code>, с 7-дневным бесплатным периодом для подходящих новых подписчиков) открывают все 6 столов (1 бесплатный + 5 Pro), все 6 компасов (2 бесплатных + 4 Pro), безлимитный архив, годовую статистику и коллекционные постерные рамки.</li>
+          <li><strong>Оплата и отмена:</strong> Оплата списывается с вашего Apple ID при подтверждении покупки (или по окончании пробного периода). Подписка продлевается автоматически, если не отменить её не менее чем за 24 часа до окончания текущего периода в «Настройки iOS → Apple ID → Подписки».</li>
+          <li><strong>Пожизненный доступ (<code>com.xufei.onelot.pro.lifetime</code>):</strong> Разовая покупка, навсегда открывающая все текущие и будущие стандартные функции OneLot Pro. Возможные будущие лимитированные коллекционные наборы оформления будут отдельно и ясно обозначены.</li>
+          <li><strong>Восстановление и возврат средств:</strong> Вы можете восстановить покупки в любое время в разделе «Настройки → Восстановить покупки». Вопросы оплаты и возвратов обрабатываются исключительно компанией Apple через <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+        </ul>
+        <h2>3. Интеллектуальная собственность</h2>
+        <p>Все визуальные материалы, подобранные тексты, оформление компаса Чжоутянь и лунных блоков, процедурный звук и элементы интерфейса принадлежат Dayleaf Studio и не подлежат коммерческому распространению без письменного согласия.</p>
+        <h2>4. Отказ от гарантий и ограничение ответственности</h2>
+        <p>OneLot предоставляется «как есть» без каких-либо гарантий. В максимальной степени, допустимой законом, Dayleaf Studio не несёт ответственности за косвенные, случайные или последующие убытки, возникшие в связи с использованием приложения или потерей локальных данных.</p>
+        <h2>5. Связь с нами</h2>
+        <p>Нужна помощь? Напишите нам на <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Также ознакомьтесь с нашей <a href="./privacy.html?lang=ru">Политикой конфиденциальности</a>.</p>
       </section>
 
       <footer>
@@ -249,19 +347,35 @@
   <script>
     (function () {
       var meta = {
-        "zh-Hant": { title: "一籤 OneLot · 使用條款", sub: "更新日期：2026 年 12 月 16 日 · 含訂閱條款與文化免責聲明", privacy: "隱私政策" },
-        "en":      { title: "OneLot · Terms of Use", sub: "Effective December 16, 2026 · Subscriptions, Lifetime & Disclaimer", privacy: "Privacy Policy" },
-        "ja":      { title: "OneLot · 利用規約", sub: "発効日：2026年12月16日 · サブスクリプション・免責事項", privacy: "プライバシーポリシー" },
-        "zh-Hans": { title: "一签 OneLot · 使用条款", sub: "更新日期：2026 年 12 月 16 日 · 含订阅条款与文化免责声明", privacy: "隐私政策" }
+        "zh-Hant": { title: "一籤 OneLot · 使用條款", sub: "更新日期：2026 年 12 月 26 日 · 含訂閱條款與文化免責聲明", privacy: "隱私政策" },
+        "zh-Hans": { title: "一签 OneLot · 使用条款", sub: "更新日期：2026 年 12 月 26 日 · 含订阅条款与文化免责声明", privacy: "隐私政策" },
+        "en":      { title: "OneLot · Terms of Use", sub: "Effective December 26, 2026 · Subscriptions, Lifetime & Disclaimer", privacy: "Privacy Policy" },
+        "ja":      { title: "OneLot · 利用規約", sub: "発効日：2026年12月26日 · サブスクリプション・免責事項", privacy: "プライバシーポリシー" },
+        "ko":      { title: "OneLot · 이용약관", sub: "시행일: 2026년 12월 26일 · 구독 조건 및 문화 면책 안내", privacy: "개인정보 처리방침" },
+        "fr":      { title: "OneLot · Conditions d’utilisation", sub: "En vigueur le 26 décembre 2026 · Abonnements, accès à vie et avertissement", privacy: "Confidentialité" },
+        "de":      { title: "OneLot · Nutzungsbedingungen", sub: "Gültig ab 26. Dezember 2026 · Abonnements, Einmalkauf & Hinweis", privacy: "Datenschutz" },
+        "ru":      { title: "OneLot · Условия использования", sub: "Вступает в силу 26 декабря 2026 г. · Подписки, доступ навсегда и отказ от гарантий", privacy: "Конфиденциальность" }
       };
+      function normalizeTag(tag) {
+        var t = (tag || "").toLowerCase().replace(/_/g, "-");
+        if (!t) return null;
+        if (t === "zh-hant" || t.indexOf("zh-tw") === 0 || t.indexOf("zh-hk") === 0 || t.indexOf("zh-mo") === 0) return "zh-Hant";
+        if (t === "zh-hans" || t.indexOf("zh-cn") === 0 || t.indexOf("zh-sg") === 0) return "zh-Hans";
+        if (t.indexOf("zh") === 0) return "zh-Hant";
+        if (t.indexOf("ja") === 0) return "ja";
+        if (t.indexOf("ko") === 0) return "ko";
+        if (t.indexOf("fr") === 0) return "fr";
+        if (t.indexOf("de") === 0) return "de";
+        if (t.indexOf("ru") === 0) return "ru";
+        if (t.indexOf("en") === 0) return "en";
+        return null;
+      }
       function detectLang() {
         var q = new URLSearchParams(location.search).get("lang");
-        if (q && meta[q]) return q;
-        var nav = (navigator.language || "en").toLowerCase();
-        if (nav.indexOf("ja") === 0) return "ja";
-        if (nav.indexOf("zh-hans") === 0 || nav.indexOf("zh-cn") === 0 || nav.indexOf("zh-sg") === 0) return "zh-Hans";
-        if (nav.indexOf("zh") === 0) return "zh-Hant";
-        return "en";
+        var matched = normalizeTag(q);
+        if (matched && meta[matched]) return matched;
+        var nav = normalizeTag(navigator.language || "en");
+        return (nav && meta[nav]) ? nav : "en";
       }
       function apply(lang) {
         if (!meta[lang]) lang = "en";
