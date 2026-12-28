@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一炷香 OneIncense — 隱私政策 / Privacy Policy</title>
+  <meta name="description" content="OneIncense (一炷香) Privacy Policy — Offline-first Eastern focus companion with optional private Apple iCloud sync, zero developer servers, zero tracking, zero data collection." />
+  <style>
+    :root {
+      --paper: #f7f2e8;
+      --card: #fffdf8;
+      --ink: #241f1c;
+      --muted: #6c625a;
+      --cinnabar: #b83b28;
+      --gold: #c49746;
+      --border: rgba(36, 31, 28, 0.11);
+      --soft: rgba(184, 59, 40, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background:
+        radial-gradient(circle at 16% 10%, rgba(196, 151, 70, 0.10), transparent 42%),
+        radial-gradient(circle at 86% 24%, rgba(184, 59, 40, 0.06), transparent 44%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.74;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 18px 48px rgba(36, 31, 28, 0.07);
+      overflow: hidden;
+    }
+    .top-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--cinnabar), var(--gold), var(--cinnabar));
+    }
+    .inner { padding: 32px 28px 36px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .seal {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--cinnabar);
+      color: #fffdf8;
+      display: grid;
+      place-items: center;
+      font-family: "Songti TC", "Songti SC", "Hiragino Mincho ProN", Georgia, serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      box-shadow: inset 0 0 0 2px rgba(255, 253, 248, 0.25);
+      flex-shrink: 0;
+    }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: 0.4px; }
+    .subtitle { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+    .lang-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      max-width: 100%;
+      background: rgba(36, 31, 28, 0.05);
+      padding: 4px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--cinnabar);
+      color: #fffdf8;
+    }
+    .badge {
+      margin: 22px 0 0;
+      padding: 14px 16px;
+      background: var(--soft);
+      border-left: 3.5px solid var(--cinnabar);
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    p, li { font-size: 14.5px; color: #362f2b; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--cinnabar); text-decoration: none; border-bottom: 1px solid rgba(184, 59, 40, 0.35); }
+    a:hover { border-bottom-color: var(--cinnabar); }
+    .lang-pane { display: none; }
+    .lang-pane.active { display: block; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .inner { padding: 24px 18px 28px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar"></div>
+    <div class="inner">
+      <header>
+        <div class="brand">
+          <div class="seal" aria-hidden="true">一炷</div>
+          <div>
+            <h1 id="page-title">一炷香 · 隱私政策</h1>
+            <p class="subtitle" id="page-sub">生效日期：2026 年 12 月 28 日 · 離線優先東方專注伴侶 · 零資料收集</p>
+          </div>
+        </div>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+          <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
+          <button class="lang-btn" data-lang="en">English</button>
+          <button class="lang-btn" data-lang="ja">日本語</button>
+          <button class="lang-btn" data-lang="ko">한국어</button>
+          <button class="lang-btn" data-lang="fr">Français</button>
+          <button class="lang-btn" data-lang="de">Deutsch</button>
+          <button class="lang-btn" data-lang="ru">Русский</button>
+        </nav>
+      </header>
+
+      <!-- Traditional Chinese -->
+      <section class="lang-pane" data-pane="zh-Hant" lang="zh-Hant">
+        <div class="badge">
+          <strong>不收集資料（Data Not Collected）：</strong>「一炷香」是一款寧靜、離線優先的東方專注伴侶應用，並支援可選的個人 Apple iCloud 私有同步。我們無需註冊帳號，<strong>不設自有伺服器、不收集、不傳輸、不出售</strong>任何個人資料，亦不含第三方追蹤、行為分析或廣告 SDK。
+        </div>
+        <h2>1. 本機儲存與 App Group</h2>
+        <p>您的焚香專注紀錄、時長設定、香品與香案偏好均儲存於裝置本機的 SwiftData 資料庫，並透過 Apple App Group（<code>group.com.xufei.oneincense</code>）在本機共用必要狀態，專供主畫面小工具與鎖定畫面即時動態／動態島顯示。</p>
+        <h2>2. Apple iCloud 私有同步</h2>
+        <p>若您的裝置已登入 Apple iCloud，資料可選擇僅透過 Apple <strong>CloudKit 私有資料庫（<code>iCloud.com.xufei.oneincense</code>）</strong>與 iCloud 鍵值儲存在您本人的 Apple 裝置之間加密同步。開發者無法存取、查閱或匯出您的任何資料；您可隨時在 iOS「設定 → iCloud」中管理或清除。</p>
+        <h2>3. 離線程序化音訊與裝置權限</h2>
+        <p>應用內 5 路自然環境聲景與儀式音效均於本機離線即時程序化合成，無需聯網。「一炷香」<strong>不請求</strong>相機、麥克風、定位或聯絡人權限。</p>
+        <h2>4. 應用內購買（單次買斷永久典藏）</h2>
+        <p>「一炷香」僅提供單一可選之非消耗型買斷項目「永久典藏」（<code>com.xufei.oneincense.pro.lifetime</code>，參考售價 $9.99 USD 或當地 App Store 等值價格，<strong>無任何自動續訂項目</strong>）。交易與恢復購買全程由 Apple App Store 透過 StoreKit 2 直接安全處理，開發者絕不會取得您的付款資訊。</p>
+        <h2>5. 兒童隱私</h2>
+        <p>由於我們不收集任何個人資料，本應用不會有意收集任何年齡層（包括 13 歲以下兒童）的個人資訊。</p>
+        <h2>6. 聯絡我們</h2>
+        <p>如對本隱私政策有任何疑問，請來信：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另可查閱 <a href="./terms.html?lang=zh-Hant">使用條款</a>。</p>
+      </section>
+
+      <!-- Simplified Chinese -->
+      <section class="lang-pane" data-pane="zh-Hans" lang="zh-Hans">
+        <div class="badge">
+          <strong>不收集数据（Data Not Collected）：</strong>「一炷香」是一款宁静、离线优先的东方专注伴侣应用，并支持可选的个人 Apple iCloud 私有同步。我们无需注册账号，<strong>不设自有服务器、不收集、不传输、不出售</strong>任何个人数据，亦不含第三方追踪、行为统计或广告 SDK。
+        </div>
+        <h2>1. 本地存储与 App Group</h2>
+        <p>您的焚香专注记录、时长设置、香品与香案偏好均保存在设备本地的 SwiftData 数据库中，并通过 Apple App Group（<code>group.com.xufei.oneincense</code>）在本地共享必要状态，仅用于主屏幕小组件与锁屏实时活动／灵动岛显示。</p>
+        <h2>2. Apple iCloud 私有同步</h2>
+        <p>若您的设备已登录 Apple iCloud，数据可选择仅通过 Apple <strong>CloudKit 私有数据库（<code>iCloud.com.xufei.oneincense</code>）</strong>与 iCloud 键值存储在您本人的 Apple 设备间加密同步。开发者对您的私人数据零访问权限，无法查看或导出任何记录；您可随时在 iOS「设置 → iCloud」中管理或清除。</p>
+        <h2>3. 离线程序化音频与设备权限</h2>
+        <p>应用内 5 路自然环境声景与仪式音效均在设备本地离线程序化合成，无需联网。「一炷香」<strong>不请求</strong>相机、麦克风、定位或通讯录权限。</p>
+        <h2>4. 应用内购买（单次买断永久典藏）</h2>
+        <p>「一炷香」仅提供单一可选的非消耗型买断项目「永久典藏」（<code>com.xufei.oneincense.pro.lifetime</code>，参考售价 $9.99 USD 或当地 App Store 等值价格，<strong>无任何自动续费订阅</strong>）。所有交易与恢复购买均由 Apple App Store 通过 StoreKit 2 直接处理，开发者不会接触您的任何付款信息。</p>
+        <h2>5. 儿童隐私</h2>
+        <p>鉴于我们不收集任何个人数据，本应用不会有意收集包括 13 岁以下儿童在内的任何用户的个人信息。</p>
+        <h2>6. 联系我们</h2>
+        <p>如对本隐私政策有任何疑问，请联系：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另可查阅 <a href="./terms.html?lang=zh-Hans">使用条款</a>。</p>
+      </section>
+
+      <!-- English -->
+      <section class="lang-pane" data-pane="en" lang="en">
+        <div class="badge">
+          <strong>Data Not Collected:</strong> OneIncense is a calm, offline-first Eastern focus companion with optional private Apple iCloud sync. We require no account registration, operate <strong>zero developer servers</strong>, and collect, transmit, or sell <strong>zero personal data</strong> — with no tracking, analytics, or advertising SDKs.
+        </div>
+        <h2>1. Local Storage &amp; App Group</h2>
+        <p>Your incense focus records, duration settings, incense varieties, and desk preferences are stored locally on your device in SwiftData and shared exclusively through an Apple App Group container (<code>group.com.xufei.oneincense</code>) to power Home Screen Widgets and Lock Screen Live Activities / Dynamic Island.</p>
+        <h2>2. Private Apple iCloud Sync</h2>
+        <p>When signed in to iCloud, your data may optionally sync privately across your own Apple devices solely through Apple's <strong>CloudKit Private Database (<code>iCloud.com.xufei.oneincense</code>)</strong> and iCloud Key-Value Storage. The developer has zero access to your data. You can manage or remove iCloud data anytime in iOS Settings → iCloud.</p>
+        <h2>3. Offline Procedural Audio &amp; Permissions</h2>
+        <p>All 5 natural ambient soundscapes and ritual cues are synthesized procedurally offline on-device. OneIncense requests <strong>NO</strong> camera, microphone, location, or contacts permissions.</p>
+        <h2>4. In-App Purchase (Lifetime Collection)</h2>
+        <p>OneIncense offers a single optional Non-Consumable Lifetime Collection (<code>com.xufei.oneincense.pro.lifetime</code>, $9.99 USD or local App Store equivalent, with <strong>NO auto-renewing subscriptions</strong>). Purchases and restorations are processed directly by Apple App Store via StoreKit 2; the developer never sees your payment details.</p>
+        <h2>5. Children's Privacy</h2>
+        <p>Because OneIncense collects no personal data of any kind, we do not knowingly collect personal information from children under 13 or any other users.</p>
+        <h2>6. Contact Us</h2>
+        <p>Questions about this Privacy Policy? Email us at <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. You may also review our <a href="./terms.html?lang=en">Terms of Use</a>.</p>
+      </section>
+
+      <!-- Japanese -->
+      <section class="lang-pane" data-pane="ja" lang="ja">
+        <div class="badge">
+          <strong>データ収集なし（Data Not Collected）：</strong>OneIncense は穏やかでオフラインファーストな東洋の集中コンパニオンであり、任意のプライベート Apple iCloud 同期に対応しています。アカウント登録は不要で、<strong>開発者サーバーは存在せず</strong>、個人情報の収集・送信・販売は<strong>一切行いません</strong>。トラッキング・解析・広告 SDK も一切含まれていません。
+        </div>
+        <h2>1. 端末内ストレージと App Group</h2>
+        <p>お香の集中記録、時間設定、香の種類、デスク設定は端末内の SwiftData にローカル保存され、ホーム画面ウィジェットおよびロック画面のライブアクティビティ／Dynamic Island 表示のためだけに Apple App Group（<code>group.com.xufei.oneincense</code>）で共有されます。</p>
+        <h2>2. Apple iCloud プライベート同期</h2>
+        <p>iCloud にサインインしている場合、お客様ご自身の Apple デバイス間でのみ Apple の <strong>CloudKit プライベートデータベース（<code>iCloud.com.xufei.oneincense</code>）</strong>および iCloud Key-Value Storage を通じて任意でプライベート同期されます。開発者がお客様のデータにアクセスすることは一切できません。iOS の「設定 → iCloud」からいつでも管理・削除できます。</p>
+        <h2>3. オフライン音響合成とアクセス権限</h2>
+        <p>5 種類の自然環境サウンドスケープと儀式的な音演出は、すべて端末内でオフラインのままプロシージャル合成されます。カメラ・マイク・位置情報・連絡先へのアクセス権限は<strong>一切要求しません</strong>。</p>
+        <h2>4. アプリ内課金（永久コレクション）</h2>
+        <p>OneIncense が提供するのは、単一の任意・非消耗型の買い切り商品「永久コレクション」（<code>com.xufei.oneincense.pro.lifetime</code>、$9.99 USD または各国 App Store 相当額、<strong>自動更新サブスクリプションは一切ありません</strong>）のみです。決済および復元は StoreKit 2 を通じて Apple App Store が直接処理し、開発者が決済情報を見ることはありません。</p>
+        <h2>5. お子様のプライバシー</h2>
+        <p>本アプリはいかなる個人情報も収集しないため、13 歳未満のお子様を含む利用者の個人情報を意図的に収集することはありません。</p>
+        <h2>6. お問い合わせ</h2>
+        <p>本ポリシーに関するご質問は <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a> までご連絡ください。<a href="./terms.html?lang=ja">利用規約</a> もあわせてご確認ください。</p>
+      </section>
+
+      <!-- Korean -->
+      <section class="lang-pane" data-pane="ko" lang="ko">
+        <div class="badge">
+          <strong>데이터 수집 없음(Data Not Collected):</strong> OneIncense는 차분하고 오프라인을 우선하는 동양적 집중 컴패니언 앱으로, 선택 사항인 개인 Apple iCloud 비공개 동기화를 지원합니다. 계정 가입이 필요 없고 <strong>자체 서버를 운영하지 않으며</strong>, 추적·분석·광고 SDK 없이 어떠한 개인정보도 수집·전송·판매하지 않습니다.
+        </div>
+        <h2>1. 기기 내 저장소 및 App Group</h2>
+        <p>향 집중 기록, 시간 설정, 향 종류 및 서재 환경 설정은 기기 내 SwiftData에 로컬 저장되며, 홈 화면 위젯과 잠금 화면 실시간 현황 / Dynamic Island 표시 목적으로만 Apple App Group(<code>group.com.xufei.oneincense</code>)을 통해 공유됩니다.</p>
+        <h2>2. Apple iCloud 비공개 동기화</h2>
+        <p>iCloud에 로그인된 경우, 사용자 본인의 Apple 기기 간에만 Apple <strong>CloudKit 비공개 데이터베이스(<code>iCloud.com.xufei.oneincense</code>)</strong> 및 iCloud 키-값 저장소를 통해 선택적으로 비공개 동기화됩니다. 개발자는 사용자 데이터에 전혀 접근할 수 없으며, iOS 「설정 → iCloud」에서 언제든 관리하거나 삭제할 수 있습니다.</p>
+        <h2>3. 오프라인 절차적 오디오 및 권한</h2>
+        <p>5가지 자연 환경 사운드스케이프와 의식 음향은 모두 기기 내에서 오프라인으로 절차적 합성됩니다. 카메라, 마이크, 위치, 연락처 권한을 <strong>전혀 요청하지 않습니다</strong>.</p>
+        <h2>4. 인앱 결제(영구 소장)</h2>
+        <p>OneIncense는 단일 선택형 비소모성 영구 소장 상품(<code>com.xufei.oneincense.pro.lifetime</code>, $9.99 USD 또는 현지 App Store 동등 가격, <strong>자동 갱신 구독 없음</strong>)만 제공합니다. 모든 결제와 복원은 Apple App Store의 StoreKit 2를 통해 직접 처리되며 개발자는 결제 정보를 열람하지 않습니다.</p>
+        <h2>5. 아동 개인정보 보호</h2>
+        <p>본 앱은 어떠한 개인정보도 수집하지 않으므로, 13세 미만 아동을 포함한 모든 이용자의 개인정보를 의도적으로 수집하지 않습니다.</p>
+        <h2>6. 문의</h2>
+        <p>개인정보 처리방침에 대한 문의는 <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>으로 보내 주세요. <a href="./terms.html?lang=ko">이용약관</a>도 함께 확인하실 수 있습니다.</p>
+      </section>
+
+      <!-- French -->
+      <section class="lang-pane" data-pane="fr" lang="fr">
+        <div class="badge">
+          <strong>Aucune donnée collectée (Data Not Collected) :</strong> OneIncense est un compagnon de concentration oriental apaisant, conçu hors ligne avant tout, avec synchronisation privée Apple iCloud facultative. Aucun compte requis, <strong>aucun serveur propre</strong>, aucun SDK de suivi, d’analyse ou de publicité, et <strong>aucune donnée personnelle collectée</strong>.
+        </div>
+        <h2>1. Stockage local et App Group</h2>
+        <p>Vos sessions de concentration, réglages de durée, variétés d’encens et préférences de bureau sont stockés localement dans SwiftData et partagés exclusivement via un conteneur Apple App Group (<code>group.com.xufei.oneincense</code>) afin d’alimenter les widgets de l’écran d’accueil ainsi que les Activités en direct / Dynamic Island sur l’écran verrouillé.</p>
+        <h2>2. Synchronisation privée Apple iCloud</h2>
+        <p>Lorsque vous êtes connecté à iCloud, vos données peuvent être synchronisées de manière privée entre vos propres appareils Apple uniquement via la <strong>base de données privée Apple CloudKit (<code>iCloud.com.xufei.oneincense</code>)</strong> et iCloud Key-Value Storage. Le développeur n’a aucun accès à vos données. Vous pouvez les gérer ou les supprimer à tout moment dans Réglages iOS → iCloud.</p>
+        <h2>3. Audio procédural hors ligne et autorisations</h2>
+        <p>Les 5 paysages sonores naturels et signaux rituels sont synthétisés de façon procédurale et hors ligne sur votre appareil. OneIncense ne demande <strong>AUCUNE</strong> autorisation d’accès à la caméra, au micro, à la localisation ou aux contacts.</p>
+        <h2>4. Achat intégré (Collection à vie)</h2>
+        <p>OneIncense propose un unique achat intégré non consommable facultatif, la Collection à vie (<code>com.xufei.oneincense.pro.lifetime</code>, 9,99&nbsp;$ USD ou équivalent local sur l’App Store, <strong>SANS abonnement à renouvellement automatique</strong>). Les achats et restaurations sont traités directement par Apple App Store via StoreKit 2 ; le développeur ne voit jamais vos informations de paiement.</p>
+        <h2>5. Confidentialité des enfants</h2>
+        <p>Comme OneIncense ne collecte aucune donnée personnelle, nous ne recueillons sciemment aucune information auprès d’enfants de moins de 13 ans ni d’aucun autre utilisateur.</p>
+        <h2>6. Nous contacter</h2>
+        <p>Pour toute question relative à cette Politique de confidentialité, écrivez-nous à <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Vous pouvez également consulter nos <a href="./terms.html?lang=fr">Conditions d’utilisation</a>.</p>
+      </section>
+
+      <!-- German -->
+      <section class="lang-pane" data-pane="de" lang="de">
+        <div class="badge">
+          <strong>Keine Datenerhebung (Data Not Collected):</strong> OneIncense ist ein ruhiger, offline-orientierter ostasiatischer Fokus-Begleiter mit optionaler privater Apple-iCloud-Synchronisierung. Keine Kontoregistrierung, <strong>keine eigenen Server</strong>, keine Tracking-, Analyse- oder Werbe-SDKs und <strong>keinerlei Erhebung personenbezogener Daten</strong>.
+        </div>
+        <h2>1. Lokaler Speicher &amp; App Group</h2>
+        <p>Deine Räucherstäbchen-Fokussitzungen, Dauereinstellungen, Räuchersorten und Schreibtischpräferenzen werden lokal in SwiftData gespeichert und ausschließlich über eine Apple App Group (<code>group.com.xufei.oneincense</code>) für Home-Bildschirm-Widgets sowie Sperrbildschirm-Live-Aktivitäten / Dynamic Island geteilt.</p>
+        <h2>2. Private Apple-iCloud-Synchronisierung</h2>
+        <p>Wenn du bei iCloud angemeldet bist, können deine Daten optional privat zwischen deinen eigenen Apple-Geräten ausschließlich über Apples <strong>private CloudKit-Datenbank (<code>iCloud.com.xufei.oneincense</code>)</strong> und den iCloud Key-Value Store synchronisiert werden. Der Entwickler hat keinerlei Zugriff auf deine Daten. Du kannst sie jederzeit unter iOS-Einstellungen → iCloud verwalten oder löschen.</p>
+        <h2>3. Prozedurales Offline-Audio &amp; Berechtigungen</h2>
+        <p>Alle 5 natürlichen Klanglandschaften und rituellen Klangimpulse werden offline prozedural direkt auf dem Gerät erzeugt. OneIncense fordert <strong>KEINE</strong> Berechtigungen für Kamera, Mikrofon, Standort oder Kontakte an.</p>
+        <h2>4. In-App-Kauf (Dauerhafte Sammlung)</h2>
+        <p>OneIncense bietet ausschließlich einen einzelnen optionalen, nicht verbrauchbaren Einmalkauf an: die dauerhafte Sammlung (<code>com.xufei.oneincense.pro.lifetime</code>, 9,99&nbsp;$ USD oder entsprechender lokaler App-Store-Preis, <strong>KEINE automatisch verlängerten Abonnements</strong>). Käufe und Wiederherstellungen werden direkt über Apple App Store (StoreKit 2) abgewickelt; der Entwickler erhält niemals Zahlungsdaten.</p>
+        <h2>5. Datenschutz für Kinder</h2>
+        <p>Da OneIncense keinerlei personenbezogene Daten erhebt, erfassen wir wissentlich keine Informationen von Kindern unter 13 Jahren oder anderen Nutzern.</p>
+        <h2>6. Kontakt</h2>
+        <p>Fragen zu dieser Datenschutzerklärung? Schreib uns an <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Bitte beachte auch unsere <a href="./terms.html?lang=de">Nutzungsbedingungen</a>.</p>
+      </section>
+
+      <!-- Russian -->
+      <section class="lang-pane" data-pane="ru" lang="ru">
+        <div class="badge">
+          <strong>Данные не собираются (Data Not Collected):</strong> OneIncense — это спокойный офлайн-компаньон для концентрации в восточной эстетике с необязательной приватной синхронизацией Apple iCloud. Регистрация аккаунта не требуется, <strong>собственных серверов нет</strong>, отсутствуют SDK трекинга, аналитики и рекламы, и мы не собираем, не передаём и не продаём <strong>никакие персональные данные</strong>.
+        </div>
+        <h2>1. Локальное хранилище и App Group</h2>
+        <p>Ваши записи сессий концентрации, настройки длительности, виды благовоний и параметры стола хранятся локально в SwiftData и передаются исключительно через контейнер Apple App Group (<code>group.com.xufei.oneincense</code>) для работы виджетов экрана «Домой», Live Activities на экране блокировки и Dynamic Island.</p>
+        <h2>2. Приватная синхронизация Apple iCloud</h2>
+        <p>Если вы вошли в iCloud, данные могут приватно синхронизироваться между вашими устройствами Apple исключительно через <strong>приватную базу данных Apple CloudKit (<code>iCloud.com.xufei.oneincense</code>)</strong> и хранилище iCloud Key-Value Storage. У разработчика нет доступа к вашим данным. Вы можете управлять ими или удалить их в любое время в «Настройки iOS → iCloud».</p>
+        <h2>3. Процедурный офлайн-звук и разрешения</h2>
+        <p>Все 5 природных звуковых ландшафтов и ритуальных звуков синтезируются процедурно в офлайн-режиме прямо на устройстве. OneIncense <strong>НЕ</strong> запрашивает доступ к камере, микрофону, геолокации или контактам.</p>
+        <h2>4. Встроенная покупка (Пожизненная коллекция)</h2>
+        <p>OneIncense предлагает единственную необязательную непотребляемую покупку — Пожизненную коллекцию (<code>com.xufei.oneincense.pro.lifetime</code>, $9.99 USD или эквивалент в местном App Store, <strong>БЕЗ автоматически продлеваемых подписок</strong>). Все покупки и восстановления обрабатываются напрямую через Apple App Store (StoreKit 2); разработчик никогда не видит ваши платёжные данные.</p>
+        <h2>5. Конфиденциальность детей</h2>
+        <p>Поскольку OneIncense не собирает никаких персональных данных, мы сознательно не собираем сведения о детях младше 13 лет или любых других пользователях.</p>
+        <h2>6. Связь с нами</h2>
+        <p>По вопросам конфиденциальности пишите на <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Также вы можете ознакомиться с <a href="./terms.html?lang=ru">Условиями использования</a>.</p>
+      </section>
+
+      <footer>
+        <span>© 2026 Dayleaf Studio</span>
+        <span><a href="./terms.html" id="footer-terms">Terms of Use / 使用條款</a></span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var meta = {
+        "zh-Hant": { title: "一炷香 · 隱私政策", sub: "生效日期：2026 年 12 月 28 日 · 離線優先東方專注伴侶 · 零資料收集", terms: "使用條款" },
+        "zh-Hans": { title: "一炷香 · 隐私政策", sub: "生效日期：2026 年 12 月 28 日 · 离线优先东方专注伴侣 · 零数据收集", terms: "使用条款" },
+        "en":      { title: "OneIncense · Privacy Policy", sub: "Effective December 28, 2026 · Offline-First Focus Companion · Zero Data Collected", terms: "Terms of Use" },
+        "ja":      { title: "OneIncense · プライバシーポリシー", sub: "発効日：2026年12月28日 · オフラインファースト · データ収集なし", terms: "利用規約" },
+        "ko":      { title: "OneIncense · 개인정보 처리방침", sub: "시행일: 2026년 12월 28일 · 오프라인 우선 집중 컴패니언 · 데이터 수집 없음", terms: "이용약관" },
+        "fr":      { title: "OneIncense · Confidentialité", sub: "En vigueur le 28 décembre 2026 · Compagnon hors ligne · Aucune donnée collectée", terms: "Conditions d’utilisation" },
+        "de":      { title: "OneIncense · Datenschutz", sub: "Gültig ab 28. Dezember 2026 · Offline-Fokus-Begleiter · Keine Datenerhebung", terms: "Nutzungsbedingungen" },
+        "ru":      { title: "OneIncense · Конфиденциальность", sub: "Вступает в силу 28 декабря 2026 г. · Офлайн-компаньон · Без сбора данных", terms: "Условия использования" }
+      };
+      function normalizeTag(tag) {
+        var t = (tag || "").toLowerCase().replace(/_/g, "-");
+        if (!t) return null;
+        if (t === "zh-hant" || t.indexOf("zh-tw") === 0 || t.indexOf("zh-hk") === 0 || t.indexOf("zh-mo") === 0) return "zh-Hant";
+        if (t === "zh-hans" || t.indexOf("zh-cn") === 0 || t.indexOf("zh-sg") === 0) return "zh-Hans";
+        if (t.indexOf("zh") === 0) return "zh-Hant";
+        if (t.indexOf("ja") === 0) return "ja";
+        if (t.indexOf("ko") === 0) return "ko";
+        if (t.indexOf("fr") === 0) return "fr";
+        if (t.indexOf("de") === 0) return "de";
+        if (t.indexOf("ru") === 0) return "ru";
+        if (t.indexOf("en") === 0) return "en";
+        return null;
+      }
+      function detectLang() {
+        var q = new URLSearchParams(location.search).get("lang");
+        var matched = normalizeTag(q);
+        if (matched && meta[matched]) return matched;
+        var nav = normalizeTag(navigator.language || "en");
+        return (nav && meta[nav]) ? nav : "en";
+      }
+      function apply(lang) {
+        if (!meta[lang]) lang = "en";
+        document.documentElement.lang = lang;
+        document.getElementById("page-title").textContent = meta[lang].title;
+        document.getElementById("page-sub").textContent = meta[lang].sub;
+        var ft = document.getElementById("footer-terms");
+        ft.textContent = meta[lang].terms;
+        ft.href = "./terms.html?lang=" + encodeURIComponent(lang);
+        document.querySelectorAll(".lang-pane").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-pane") === lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-lang")); });
+      });
+      apply(detectLang());
+    })();
+  </script>
+</body>
+</html>

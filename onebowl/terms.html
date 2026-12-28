@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一鉢 OneBowl — 使用條款 / Terms of Use</title>
+  <meta name="description" content="OneBowl (一鉢 / 一钵) Terms of Use &amp; EULA — wellness non-medical disclaimer, free core features, single one-time Lifetime Collection purchase (no subscriptions), and Apple Standard EULA." />
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f2e8;
+      --card: #fffdf8;
+      --ink: #241f1c;
+      --body: #362f2b;
+      --muted: #6c625a;
+      --cinnabar: #b83b28;
+      --gold: #c49746;
+      --border: rgba(36, 31, 28, 0.11);
+      --soft: rgba(184, 59, 40, 0.08);
+      --switch-bg: rgba(36, 31, 28, 0.05);
+      --link-line: rgba(184, 59, 40, 0.35);
+      --shadow: rgba(36, 31, 28, 0.07);
+      --glow-a: rgba(196, 151, 70, 0.10);
+      --glow-b: rgba(184, 59, 40, 0.06);
+      --code-bg: rgba(36, 31, 28, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --paper: #14171c;
+        --card: #1c2027;
+        --ink: #ede6da;
+        --body: #d6cec2;
+        --muted: #9b9286;
+        --cinnabar: #d45d48;
+        --gold: #d2a858;
+        --border: rgba(237, 230, 218, 0.13);
+        --soft: rgba(212, 93, 72, 0.14);
+        --switch-bg: rgba(237, 230, 218, 0.07);
+        --link-line: rgba(212, 93, 72, 0.45);
+        --shadow: rgba(0, 0, 0, 0.42);
+        --glow-a: rgba(210, 168, 88, 0.09);
+        --glow-b: rgba(212, 93, 72, 0.08);
+        --code-bg: rgba(237, 230, 218, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background:
+        radial-gradient(circle at 16% 10%, var(--glow-a), transparent 42%),
+        radial-gradient(circle at 86% 24%, var(--glow-b), transparent 44%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.74;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 18px 48px var(--shadow);
+      overflow: hidden;
+    }
+    .top-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--cinnabar), var(--gold), var(--cinnabar));
+    }
+    .inner { padding: 32px 28px 36px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .seal {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--cinnabar);
+      color: #fffdf8;
+      display: grid;
+      place-items: center;
+      font-family: "Songti TC", "Songti SC", "Hiragino Mincho ProN", Georgia, serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      box-shadow: inset 0 0 0 2px rgba(255, 253, 248, 0.25);
+      flex-shrink: 0;
+    }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: 0.4px; }
+    .subtitle { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+    .lang-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      max-width: 100%;
+      background: var(--switch-bg);
+      padding: 4px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--cinnabar);
+      color: #fffdf8;
+    }
+    .badge {
+      margin: 22px 0 0;
+      padding: 14px 16px;
+      background: var(--soft);
+      border-left: 3.5px solid var(--cinnabar);
+      border-radius: 10px;
+      font-size: 14px;
+      color: var(--body);
+    }
+    h2 { margin: 26px 0 10px; font-size: 17px; font-weight: 700; color: var(--ink); }
+    p, li { font-size: 14.5px; color: var(--body); }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: var(--code-bg);
+    }
+    a { color: var(--cinnabar); text-decoration: none; border-bottom: 1px solid var(--link-line); }
+    a:hover { border-bottom-color: var(--cinnabar); }
+    .lang-pane { display: none; }
+    .lang-pane.active { display: block; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .inner { padding: 24px 18px 28px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar"></div>
+    <div class="inner">
+      <header>
+        <div class="brand">
+          <div class="seal" aria-hidden="true">一鉢</div>
+          <div>
+            <h1 id="page-title">一鉢 · 使用條款</h1>
+            <p class="subtitle" id="page-sub">生效日期：2026 年 12 月 28 日 · 一次性買斷與非醫療聲明</p>
+          </div>
+        </div>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+          <button type="button" class="lang-btn" data-lang="zh-Hans">简体中文</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+          <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+          <button type="button" class="lang-btn" data-lang="fr">Français</button>
+          <button type="button" class="lang-btn" data-lang="de">Deutsch</button>
+          <button type="button" class="lang-btn" data-lang="ru">Русский</button>
+        </nav>
+      </header>
+
+      <!-- Traditional Chinese -->
+      <section class="lang-pane" data-pane="zh-Hant" lang="zh-Hant">
+        <div class="badge">
+          <strong>健康放鬆與非醫療聲明：</strong>一鉢提供程式化合成的頌鉢聲學、引導式呼吸節奏與觸覺靜心念珠，專供個人平靜、助眠氛圍與正念陪伴使用。本應用<strong>並非醫療器材</strong>，亦不用於診斷、治療、治癒或預防任何醫學或睡眠障礙。
+        </div>
+        <h2>1. 授權與 Apple 標準 EULA</h2>
+        <p>下載或使用一鉢，即表示您同意本使用條款以及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準最終用戶授權協議（Standard EULA）</a>。</p>
+        <h2>2. 永久免費核心與單一終身買斷（無訂閱）</h2>
+        <ul>
+          <li><strong>永久免費、零廣告：</strong>手工鎚銅助眠鉢、檀香 108 顆佛珠、4-7-8 呼吸節奏與盲操模式永久免費開放，且無任何廣告。</li>
+          <li><strong>完整典藏一次性買斷（<code>com.xufei.onebowl.pro.lifetime</code>）：</strong>可選的完整典藏屬於<strong>單次非消耗型購買</strong>（US$9.99 或當地 App Store 等值價格），一次解鎖全部內容，<strong>不含任何自動續訂訂閱</strong>。</li>
+          <li><strong>恢復購買與退款：</strong>您可隨時在登入同一 Apple ID 的裝置上透過「恢復購買」還原已購項目。帳單與退款事宜均受 Apple App Store 政策及 Apple 標準 EULA 約束，請透過 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 申請辦理。</li>
+        </ul>
+        <h2>3. 智慧財產權</h2>
+        <p>一鉢中的聲學合成演算法、視覺工藝材質、文案與原始程式碼均歸 Dayleaf Studio 所有，僅授權您作個人、非商業用途使用。</p>
+        <h2>4. 免責聲明與責任限制</h2>
+        <p>一鉢按「現狀」提供，不附帶任何明示或默示保證。在法律允許的最大範圍內，Dayleaf Studio 不對因使用本應用或裝置本機資料遺失而產生的任何間接、附帶或衍生性損害承擔責任。</p>
+        <h2>5. 聯絡我們</h2>
+        <p>需要協助？歡迎來信：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另可查閱 <a href="./privacy.html?lang=zh-Hant">隱私政策</a>。</p>
+      </section>
+
+      <!-- Simplified Chinese -->
+      <section class="lang-pane" data-pane="zh-Hans" lang="zh-Hans">
+        <div class="badge">
+          <strong>健康放松与非医疗声明：</strong>一钵提供程序化合成的颂钵声学、引导呼吸节奏与触觉静心念珠，仅用于个人宁静、助眠氛围与正念陪伴。本应用<strong>不是医疗器械</strong>，亦不用于诊断、治疗、治愈或预防任何疾病或睡眠障碍。
+        </div>
+        <h2>1. 许可与 Apple 标准 EULA</h2>
+        <p>下载或使用一钵，即表示您同意本使用条款及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（Standard EULA）</a>。</p>
+        <h2>2. 永久免费核心与单一终身买断（无订阅）</h2>
+        <ul>
+          <li><strong>永久免费、零广告：</strong>手工锤铜助眠钵、檀香 108 颗念珠、4-7-8 呼吸节奏与盲操模式永久免费使用，且没有任何广告。</li>
+          <li><strong>完整典藏一次性买断（<code>com.xufei.onebowl.pro.lifetime</code>）：</strong>可选的完整典藏为<strong>一次性非消耗型购买</strong>（$9.99 美元或当地 App Store 等值价格），<strong>无任何自动续期订阅</strong>。</li>
+          <li><strong>恢复购买与退款：</strong>您可随时在登录同一 Apple ID 的设备上使用“恢复购买”功能还原已购权益。计费与退款均遵循 Apple App Store 政策与 Apple 标准 EULA，可通过 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 处理。</li>
+        </ul>
+        <h2>3. 知识产权</h2>
+        <p>本应用中的声学算法、视觉工艺质感、文案及源代码均归 Dayleaf Studio 所有，仅授权用于个人、非商业用途。</p>
+        <h2>4. 免责声明与责任限制</h2>
+        <p>一钵按“现状”提供，不作任何明示或默示担保。在法律允许的最大范围内，Dayleaf Studio 不对因使用本应用或本地数据丢失引起的任何间接、附带或后果性损失承担责任。</p>
+        <h2>5. 联系我们</h2>
+        <p>如需帮助，请联系：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另请查阅 <a href="./privacy.html?lang=zh-Hans">隐私政策</a>。</p>
+      </section>
+
+      <!-- English -->
+      <section class="lang-pane" data-pane="en" lang="en">
+        <div class="badge">
+          <strong>Wellness &amp; Relaxation Companion (Non-Medical Disclaimer):</strong> OneBowl provides procedural singing bowl acoustics, guided breathing rhythms, and tactile meditation beads for personal calm, sleep ambiance, and mindfulness. It is <strong>not a medical device</strong> and is not intended to diagnose, treat, cure, or prevent any medical or sleep disorder.
+        </div>
+        <h2>1. License &amp; Apple Standard EULA</h2>
+        <p>By downloading or using OneBowl, you agree to these Terms of Use and the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard End User License Agreement (EULA)</a>.</p>
+        <h2>2. Free Core &amp; Single Lifetime Purchase (No Subscriptions)</h2>
+        <ul>
+          <li><strong>Free Forever, Zero Ads:</strong> The Hand-Hammered Brass sleep bowl, Sandalwood 108 beads, 4-7-8 breathing, and Blind Mode are free forever with zero ads.</li>
+          <li><strong>Full Collection — One-Time Purchase (<code>com.xufei.onebowl.pro.lifetime</code>):</strong> The optional Full Collection ($9.99 USD or local App Store equivalent) is a <strong>one-time Non-Consumable purchase</strong> with zero auto-renewing subscriptions.</li>
+          <li><strong>Restore &amp; Refunds:</strong> Restore Purchase is available anytime on devices signed into the same Apple ID. Billing and refunds are governed by Apple App Store policies and Apple's Standard EULA via <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+        </ul>
+        <h2>3. Intellectual Property</h2>
+        <p>All acoustic algorithms, visual craft textures, copy, and source code belong to Dayleaf Studio and are licensed to you solely for personal, non-commercial use.</p>
+        <h2>4. Disclaimer &amp; Limitation of Liability</h2>
+        <p>OneBowl is provided “as is” without warranties of any kind. To the fullest extent permitted by law, Dayleaf Studio is not liable for indirect, incidental, or consequential damages arising from app use or loss of local device data.</p>
+        <h2>5. Contact Us</h2>
+        <p>Need help? Email <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Please also review our <a href="./privacy.html?lang=en">Privacy Policy</a>.</p>
+      </section>
+
+      <!-- Japanese -->
+      <section class="lang-pane" data-pane="ja" lang="ja">
+        <div class="badge">
+          <strong>ウェルネス・リラクゼーション目的（非医療免責事項）：</strong>OneBowl は個人の静穏、安眠の雰囲気づくり、マインドフルネスのためにプロシージャル合成のシンギングボウル音響、ガイド付き呼吸リズム、触覚瞑想数珠を提供するアプリです。<strong>医療機器ではなく</strong>、いかなる疾患や睡眠障害の診断・治療・治癒・予防を目的としたものではありません。
+        </div>
+        <h2>1. ライセンスおよび Apple 標準 EULA</h2>
+        <p>OneBowl をダウンロードまたは利用することにより、お客様は本利用規約および <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準エンドユーザー使用許諾契約（Standard EULA）</a> に同意したものとみなされます。</p>
+        <h2>2. 永久無料の基本機能と単一の買い切り（サブスクリプションなし）</h2>
+        <ul>
+          <li><strong>永久無料・広告なし：</strong>手打ち真鍮シンギングボウル、白檀108玉数珠、4-7-8呼吸法、およびブラインドモードは広告なしで永久に無料です。</li>
+          <li><strong>フルコレクション買い切り（<code>com.xufei.onebowl.pro.lifetime</code>）：</strong>任意のフルコレクション（$9.99 USD または各国 App Store 相当額）は<strong>1 回限りの非消耗型購入</strong>であり、自動更新サブスクリプションはありません。</li>
+          <li><strong>購入の復元と返金：</strong>同じ Apple ID でサインインした端末であれば、いつでも「購入を復元」から再有効化できます。請求および返金は Apple App Store ポリシーと Apple 標準 EULA に従い、<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> で手続きできます。</li>
+        </ul>
+        <h2>3. 知的財産権</h2>
+        <p>音響アルゴリズム、クラフト質感のビジュアル表現、文章、およびソースコードはすべて Dayleaf Studio に帰属し、個人的かつ非商用目的に限り利用が許諾されます。</p>
+        <h2>4. 免責事項および責任の制限</h2>
+        <p>OneBowl は「現状有姿」で提供され、いかなる保証も行いません。法律で許容される最大限の範囲において、アプリの利用または端末内データの消失に起因する間接的・付随的・結果的損害について Dayleaf Studio は責任を負いません。</p>
+        <h2>5. お問い合わせ</h2>
+        <p>サポートが必要な場合は <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a> までご連絡ください。<a href="./privacy.html?lang=ja">プライバシーポリシー</a> もご確認ください。</p>
+      </section>
+
+      <!-- Korean -->
+      <section class="lang-pane" data-pane="ko" lang="ko">
+        <div class="badge">
+          <strong>휴식 및 웰니스 안내(비의료 면책 조항):</strong> OneBowl은 개인의 평온, 수면 분위기 조성 및 마음챙김을 위해 절차적 싱잉볼 음향, 가이드 호흡 리듬 및 촉각 명상 염주를 제공합니다. 본 앱은 <strong>의료기기가 아니며</strong>, 어떠한 질병이나 수면 장애의 진단·치료·완치·예방을 목적으로 하지 않습니다.
+        </div>
+        <h2>1. 라이선스 및 Apple 표준 EULA</h2>
+        <p>OneBowl을 다운로드하거나 사용하면 본 이용약관 및 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 표준 최종 사용자 라이선스 계약(Standard EULA)</a>에 동의하는 것으로 간주됩니다.</p>
+        <h2>2. 평생 무료 핵심 기능 및 단일 평생 소장 구매(구독 없음)</h2>
+        <ul>
+          <li><strong>평생 무료, 광고 없음:</strong> 수제 해머드 황동 싱잉볼, 백단향 108 염주, 4-7-8 호흡 및 블라인드 모드는 광고 없이 평생 무료로 제공됩니다.</li>
+          <li><strong>전체 컬렉션 일회성 구매(<code>com.xufei.onebowl.pro.lifetime</code>):</strong> 선택 사항인 전체 컬렉션($9.99 USD 또는 현지 App Store 동등 금액)은 <strong>자동 갱신 구독이 없는 1회성 비소모성 구매</strong>입니다.</li>
+          <li><strong>구매 복원 및 환불:</strong> 동일한 Apple ID로 로그인한 기기에서 언제든지 구매 복원을 사용할 수 있습니다. 결제 및 환불은 Apple App Store 정책과 Apple 표준 EULA에 따르며, <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>에서 처리할 수 있습니다.</li>
+        </ul>
+        <h2>3. 지식재산권</h2>
+        <p>음향 알고리즘, 시각적 공예 질감, 문구 및 소스 코드는 모두 Dayleaf Studio의 자산이며 개인적·비상업적 용도로만 라이선스가 부여됩니다.</p>
+        <h2>4. 보증 부인 및 책임 제한</h2>
+        <p>OneBowl은 어떠한 보증 없이 “있는 그대로” 제공됩니다. 법률이 허용하는 최대 범위 내에서 Dayleaf Studio는 앱 사용 또는 기기 내 데이터 손실로 인한 간접적·부수적·결과적 손해에 대해 책임을 지지 않습니다.</p>
+        <h2>5. 문의</h2>
+        <p>도움이 필요하시면 <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>으로 문의해 주세요. <a href="./privacy.html?lang=ko">개인정보 처리방침</a>도 함께 확인해 주세요.</p>
+      </section>
+
+      <!-- French -->
+      <section class="lang-pane" data-pane="fr" lang="fr">
+        <div class="badge">
+          <strong>Compagnon de bien-être et de détente (Avertissement non médical) :</strong> OneBowl propose une acoustique procédurale de bol chantant, des rythmes respiratoires guidés et un chapelet tactile de méditation destinés au calme personnel, à l’ambiance de sommeil et à la pleine conscience. Ce n’est <strong>pas un dispositif médical</strong> et il ne vise pas à diagnostiquer, traiter, guérir ni prévenir un trouble médical ou du sommeil.
+        </div>
+        <h2>1. Licence et contrat EULA standard d’Apple</h2>
+        <p>En téléchargeant ou en utilisant OneBowl, vous acceptez les présentes Conditions d’utilisation ainsi que le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Contrat de licence utilisateur final standard d’Apple (Standard EULA)</a>.</p>
+        <h2>2. Fonctions essentielles gratuites et achat unique à vie (sans abonnement)</h2>
+        <ul>
+          <li><strong>Gratuit à vie, sans publicité :</strong> le bol chantant en laiton martelé à la main, le chapelet de 108 perles en bois de santal, la respiration 4-7-8 et le mode à l’aveugle sont gratuits pour toujours et sans publicité.</li>
+          <li><strong>Collection complète — achat unique (<code>com.xufei.onebowl.pro.lifetime</code>) :</strong> la Collection complète facultative (9,99 $ USD ou équivalent local App Store) est un <strong>achat unique non consommable</strong>, sans aucun abonnement à renouvellement automatique.</li>
+          <li><strong>Restauration et remboursements :</strong> la restauration des achats est disponible à tout moment sur les appareils connectés au même identifiant Apple. La facturation et les remboursements sont régis par les politiques de l’App Store d’Apple et le Standard EULA via <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+        </ul>
+        <h2>3. Propriété intellectuelle</h2>
+        <p>Les algorithmes acoustiques, les textures visuelles artisanales, les textes et le code source appartiennent à Dayleaf Studio et vous sont concédés sous licence pour un usage strictement personnel et non commercial.</p>
+        <h2>4. Exclusion de garantie et limitation de responsabilité</h2>
+        <p>OneBowl est fourni « en l’état » sans garantie d’aucune sorte. Dans la limite autorisée par la loi, Dayleaf Studio décline toute responsabilité en cas de dommages indirects, accessoires ou consécutifs liés à l’utilisation de l’application ou à la perte de données locales.</p>
+        <h2>5. Nous contacter</h2>
+        <p>Besoin d’aide ? Écrivez à <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Consultez également notre politique de <a href="./privacy.html?lang=fr">Confidentialité</a>.</p>
+      </section>
+
+      <!-- German -->
+      <section class="lang-pane" data-pane="de" lang="de">
+        <div class="badge">
+          <strong>Wohlbefinden &amp; Entspannung (Nicht-medizinischer Hinweis):</strong> OneBowl bietet prozedurale Klangschalen-Akustik, geführte Atemrhythmen und taktile Meditationsperlen für persönliche Ruhe, Schlafatmosphäre und Achtsamkeit. Es ist <strong>kein Medizinprodukt</strong> und nicht zur Diagnose, Behandlung, Heilung oder Vorbeugung von Krankheiten oder Schlafstörungen bestimmt.
+        </div>
+        <h2>1. Lizenz &amp; Apple Standard-EULA</h2>
+        <p>Durch das Herunterladen oder Nutzen von OneBowl stimmst du diesen Nutzungsbedingungen sowie der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standard-Endbenutzer-Lizenzvereinbarung von Apple (Standard EULA)</a> zu.</p>
+        <h2>2. Kostenlose Grundfunktionen &amp; Einmalkauf (ohne Abonnement)</h2>
+        <ul>
+          <li><strong>Dauerhaft kostenlos, werbefrei:</strong> Die handgehämmerte Klangschale aus Messing, die Sandelholz-Kette mit 108 Perlen, die 4-7-8-Atmung und der Blindmodus sind dauerhaft kostenlos und frei von Werbung.</li>
+          <li><strong>Vollständige Kollektion als Einmalkauf (<code>com.xufei.onebowl.pro.lifetime</code>):</strong> Die optionale vollständige Kollektion (9,99 USD bzw. lokaler App-Store-Gegenwert) ist ein <strong>einmaliger, nicht verbrauchbarer Kauf</strong> ohne sich automatisch verlängernde Abonnements.</li>
+          <li><strong>Wiederherstellung &amp; Erstattungen:</strong> Du kannst deinen Kauf jederzeit auf Geräten mit derselben Apple-ID wiederherstellen. Abrechnungen und Erstattungen richten sich nach den Richtlinien des Apple App Store und der Apple Standard-EULA über <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+        </ul>
+        <h2>3. Geistiges Eigentum</h2>
+        <p>Alle akustischen Algorithmen, visuellen Handwerkstexturen, Texte und Quellcodes gehören Dayleaf Studio und werden ausschließlich zur persönlichen, nicht kommerziellen Nutzung lizenziert.</p>
+        <h2>4. Haftungsausschluss</h2>
+        <p>OneBowl wird „wie besehen“ ohne jegliche Gewährleistung bereitgestellt. Im gesetzlich zulässigen Umfang haftet Dayleaf Studio nicht für mittelbare, zufällige oder Folgeschäden aus der Nutzung der App oder dem Verlust lokaler Gerätedaten.</p>
+        <h2>5. Kontakt</h2>
+        <p>Du brauchst Hilfe? Schreib uns an <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Bitte lies auch unsere <a href="./privacy.html?lang=de">Datenschutzerklärung</a>.</p>
+      </section>
+
+      <!-- Russian -->
+      <section class="lang-pane" data-pane="ru" lang="ru">
+        <div class="badge">
+          <strong>Спутник для отдыха и спокойствия (немедицинский отказ от ответственности):</strong> OneBowl предлагает процедурное звучание поющей чаши, дыхательные ритмы с подсказками и тактильные чётки для личного спокойствия, атмосферы сна и осознанности. Это <strong>не медицинское изделие</strong>; приложение не предназначено для диагностики, лечения, излечения или профилактики каких-либо заболеваний или нарушений сна.
+        </div>
+        <h2>1. Лицензия и стандартное соглашение EULA Apple</h2>
+        <p>Загружая или используя OneBowl, вы соглашаетесь с настоящими Условиями использования и <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Стандартным лицензионным соглашением Apple с конечным пользователем (Standard EULA)</a>.</p>
+        <h2>2. Бесплатная основа и разовая пожизненная покупка (без подписок)</h2>
+        <ul>
+          <li><strong>Бесплатно навсегда и без рекламы:</strong> поющая чаша ручной ковки из латуни, чётки из сандалового дерева на 108 бусин, дыхание 4-7-8 и слепой режим бесплатны навсегда и без рекламы.</li>
+          <li><strong>Полная коллекция — разовая покупка (<code>com.xufei.onebowl.pro.lifetime</code>):</strong> необязательная Полная коллекция ($9.99 USD или эквивалент в местной валюте App Store) — это <strong>однократная нерасходуемая покупка</strong> без автоматически продлеваемых подписок.</li>
+          <li><strong>Восстановление и возврат средств:</strong> восстановление покупки доступно в любое время на устройствах с тем же Apple ID. Вопросы оплаты и возвратов регулируются правилами Apple App Store и стандартным EULA Apple через <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
+        </ul>
+        <h2>3. Интеллектуальная собственность</h2>
+        <p>Акустические алгоритмы, визуальные ремесленные текстуры, тексты и исходный код принадлежат Dayleaf Studio и лицензируются исключительно для личного некоммерческого использования.</p>
+        <h2>4. Отказ от гарантий и ограничение ответственности</h2>
+        <p>OneBowl предоставляется «как есть» без каких-либо гарантий. В максимальной степени, допустимой законом, Dayleaf Studio не несёт ответственности за косвенные, случайные или последующие убытки, возникшие из-за использования приложения или потери локальных данных.</p>
+        <h2>5. Связь с нами</h2>
+        <p>Нужна помощь? Напишите нам на <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Также ознакомьтесь с <a href="./privacy.html?lang=ru">Политикой конфиденциальности</a>.</p>
+      </section>
+
+      <footer>
+        <span>© 2026 Dayleaf Studio · OneBowl (一鉢 / 一钵)</span>
+        <span><a href="./privacy.html" id="footer-privacy">Privacy Policy / 隱私政策</a></span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var meta = {
+        "zh-Hant": { title: "一鉢 · 使用條款", sub: "生效日期：2026 年 12 月 28 日 · 一次性買斷與非醫療聲明", privacy: "隱私政策" },
+        "zh-Hans": { title: "一钵 · 使用条款", sub: "生效日期：2026 年 12 月 28 日 · 一次性买断与非医疗声明", privacy: "隐私政策" },
+        "en":      { title: "OneBowl · Terms of Use", sub: "Effective December 28, 2026 · One-Time Purchase & Non-Medical Disclaimer", privacy: "Privacy Policy" },
+        "ja":      { title: "OneBowl · 利用規約", sub: "発効日：2026年12月28日 · 買い切りと非医療免責事項", privacy: "プライバシーポリシー" },
+        "ko":      { title: "OneBowl · 이용약관", sub: "시행일: 2026년 12월 28일 · 일회성 구매 및 비의료 면책 안내", privacy: "개인정보 처리방침" },
+        "fr":      { title: "OneBowl · Conditions d’utilisation", sub: "En vigueur le 28 décembre 2026 · Achat unique et avertissement non médical", privacy: "Confidentialité" },
+        "de":      { title: "OneBowl · Nutzungsbedingungen", sub: "Gültig ab 28. Dezember 2026 · Einmalkauf & nicht-medizinischer Hinweis", privacy: "Datenschutz" },
+        "ru":      { title: "OneBowl · Условия использования", sub: "Вступает в силу 28 декабря 2026 г. · Разовая покупка и отказ от гарантий", privacy: "Конфиденциальность" }
+      };
+      function normalizeTag(tag) {
+        var t = (tag || "").toLowerCase().replace(/_/g, "-");
+        if (!t) return null;
+        if (t === "zh-hant" || t.indexOf("zh-tw") === 0 || t.indexOf("zh-hk") === 0 || t.indexOf("zh-mo") === 0) return "zh-Hant";
+        if (t === "zh-hans" || t.indexOf("zh-cn") === 0 || t.indexOf("zh-sg") === 0) return "zh-Hans";
+        if (t.indexOf("zh") === 0) return "zh-Hant";
+        if (t.indexOf("ja") === 0) return "ja";
+        if (t.indexOf("ko") === 0) return "ko";
+        if (t.indexOf("fr") === 0) return "fr";
+        if (t.indexOf("de") === 0) return "de";
+        if (t.indexOf("ru") === 0) return "ru";
+        if (t.indexOf("en") === 0) return "en";
+        return null;
+      }
+      function detectLang() {
+        var q = new URLSearchParams(location.search).get("lang");
+        var matched = normalizeTag(q);
+        if (matched && meta[matched]) return matched;
+        var nav = normalizeTag(navigator.language || "en");
+        return (nav && meta[nav]) ? nav : "en";
+      }
+      function apply(lang) {
+        if (!meta[lang]) lang = "en";
+        document.documentElement.lang = lang;
+        document.title = meta[lang].title;
+        document.getElementById("page-title").textContent = meta[lang].title;
+        document.getElementById("page-sub").textContent = meta[lang].sub;
+        var fp = document.getElementById("footer-privacy");
+        fp.textContent = meta[lang].privacy;
+        fp.href = "./privacy.html?lang=" + encodeURIComponent(lang);
+        document.querySelectorAll(".lang-pane").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-pane") === lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-lang")); });
+      });
+      apply(detectLang());
+    })();
+  </script>
+</body>
+</html>

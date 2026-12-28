@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一鉢 OneBowl — 隱私政策 / Privacy Policy</title>
+  <meta name="description" content="OneBowl (一鉢 / 一钵) Privacy Policy — Offline-first Eastern sleep &amp; mindfulness companion with optional private Apple iCloud sync, zero developer servers, zero tracking, and zero personal data collected." />
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f2e8;
+      --card: #fffdf8;
+      --ink: #241f1c;
+      --body: #362f2b;
+      --muted: #6c625a;
+      --cinnabar: #b83b28;
+      --gold: #c49746;
+      --border: rgba(36, 31, 28, 0.11);
+      --soft: rgba(184, 59, 40, 0.08);
+      --switch-bg: rgba(36, 31, 28, 0.05);
+      --link-line: rgba(184, 59, 40, 0.35);
+      --shadow: rgba(36, 31, 28, 0.07);
+      --glow-a: rgba(196, 151, 70, 0.10);
+      --glow-b: rgba(184, 59, 40, 0.06);
+      --code-bg: rgba(36, 31, 28, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --paper: #14171c;
+        --card: #1c2027;
+        --ink: #ede6da;
+        --body: #d6cec2;
+        --muted: #9b9286;
+        --cinnabar: #d45d48;
+        --gold: #d2a858;
+        --border: rgba(237, 230, 218, 0.13);
+        --soft: rgba(212, 93, 72, 0.14);
+        --switch-bg: rgba(237, 230, 218, 0.07);
+        --link-line: rgba(212, 93, 72, 0.45);
+        --shadow: rgba(0, 0, 0, 0.42);
+        --glow-a: rgba(210, 168, 88, 0.09);
+        --glow-b: rgba(212, 93, 72, 0.08);
+        --code-bg: rgba(237, 230, 218, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background:
+        radial-gradient(circle at 16% 10%, var(--glow-a), transparent 42%),
+        radial-gradient(circle at 86% 24%, var(--glow-b), transparent 44%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.74;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 18px 48px var(--shadow);
+      overflow: hidden;
+    }
+    .top-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--cinnabar), var(--gold), var(--cinnabar));
+    }
+    .inner { padding: 32px 28px 36px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .seal {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--cinnabar);
+      color: #fffdf8;
+      display: grid;
+      place-items: center;
+      font-family: "Songti TC", "Songti SC", "Hiragino Mincho ProN", Georgia, serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      box-shadow: inset 0 0 0 2px rgba(255, 253, 248, 0.25);
+      flex-shrink: 0;
+    }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: 0.4px; }
+    .subtitle { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+    .lang-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      max-width: 100%;
+      background: var(--switch-bg);
+      padding: 4px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--cinnabar);
+      color: #fffdf8;
+    }
+    .badge {
+      margin: 22px 0 0;
+      padding: 14px 16px;
+      background: var(--soft);
+      border-left: 3.5px solid var(--cinnabar);
+      border-radius: 10px;
+      font-size: 14px;
+      color: var(--body);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    p, li { font-size: 14.5px; color: var(--body); }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: var(--code-bg);
+    }
+    a { color: var(--cinnabar); text-decoration: none; border-bottom: 1px solid var(--link-line); }
+    a:hover { border-bottom-color: var(--cinnabar); }
+    .lang-pane { display: none; }
+    .lang-pane.active { display: block; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .inner { padding: 24px 18px 28px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar"></div>
+    <div class="inner">
+      <header>
+        <div class="brand">
+          <div class="seal" aria-hidden="true">一鉢</div>
+          <div>
+            <h1 id="page-title">一鉢 · 隱私政策</h1>
+            <p class="subtitle" id="page-sub">生效日期：2026 年 12 月 28 日 · 離線優先 · 不收集資料</p>
+          </div>
+        </div>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+          <button type="button" class="lang-btn" data-lang="zh-Hans">简体中文</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+          <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+          <button type="button" class="lang-btn" data-lang="fr">Français</button>
+          <button type="button" class="lang-btn" data-lang="de">Deutsch</button>
+          <button type="button" class="lang-btn" data-lang="ru">Русский</button>
+        </nav>
+      </header>
+
+      <!-- Traditional Chinese -->
+      <section class="lang-pane" data-pane="zh-Hant" lang="zh-Hant">
+        <div class="badge">
+          <strong>核心承諾：</strong>一鉢是一款安靜、離線優先的東方助眠與正念陪伴應用。無需註冊帳號，不含任何追蹤、分析或廣告 SDK，我們<strong>無自有伺服器、不收集、不傳輸、不出售</strong>任何個人資料。
+        </div>
+        <h2>1. 不收集任何個人資料</h2>
+        <p><strong>零個人資料收集。</strong>所有靜心與助眠記錄、佛珠盤玩包漿進度，以及您的個人偏好（所選頌鉢、念珠材質、紙面主題、觸覺回饋設定），皆僅儲存在您的裝置本機中，開發者無法存取、查看或收集您的任何資訊。</p>
+        <h2>2. 本機儲存與 App Group</h2>
+        <p>本應用透過 Apple SwiftData 將靜心會話記錄、包漿進度與外觀偏好保存於裝置本機，並僅透過 Apple App Group（<code>group.com.xufei.onebowl</code>）與主畫面小工具共享必要顯示狀態。</p>
+        <h2>3. Apple iCloud 私人同步（可選）</h2>
+        <p>若您的裝置已登入 Apple iCloud，一鉢可選透過您個人的 <strong>Apple CloudKit 私人資料庫（<code>iCloud.com.xufei.onebowl</code>）</strong>與 iCloud Key-Value Storage，在您本人的 Apple 裝置之間私密同步資料與偏好。開發者對您的 iCloud 資料具備零存取權限，您可隨時於 iOS「設定 → iCloud」中管理或清除。</p>
+        <h2>4. 離線程式化音訊與系統權限</h2>
+        <p>頌鉢泛音、環境音床與念珠撥動聲響均於裝置本機即時程式化合成，離線即可運作。一鉢<strong>不會要求麥克風、相機、定位或聯絡人</strong>等任何敏感系統權限。</p>
+        <h2>5. 應用程式內購買（一次性終身典藏）</h2>
+        <p>一鉢僅提供一項可選的非消耗型終身典藏買斷（<code>com.xufei.onebowl.pro.lifetime</code>，US$9.99 或當地 App Store 等值價格，<strong>不含任何自動續訂訂閱</strong>）。所有付款均由 Apple App Store 透過 StoreKit 2 直接安全處理，開發者永遠不會接觸或保存您的付款資訊。</p>
+        <h2>6. 兒童隱私</h2>
+        <p>由於我們不收集任何個人資訊，本應用不會有意收集任何年齡層（包括 13 歲以下兒童）的個人資料。</p>
+        <h2>7. 聯絡我們</h2>
+        <p>如對本隱私政策有任何疑問，請來信：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另可查閱 <a href="./terms.html?lang=zh-Hant">使用條款</a>。</p>
+      </section>
+
+      <!-- Simplified Chinese -->
+      <section class="lang-pane" data-pane="zh-Hans" lang="zh-Hans">
+        <div class="badge">
+          <strong>核心承诺：</strong>一钵是一款安静、离线优先的东方助眠与正念陪伴应用。无需注册账号，不含任何追踪、分析或广告 SDK，我们<strong>无自有服务器、不收集、不传输、不出售</strong>任何个人数据。
+        </div>
+        <h2>1. 不收集任何个人数据</h2>
+        <p><strong>零个人数据收集。</strong>所有静心与助眠记录、念珠盘玩包浆进度以及您的偏好设置（颂钵款式、念珠材质、纸面主题、触觉反馈等），均仅保存在您的设备本地，开发者无法访问、查看或收集您的任何信息。</p>
+        <h2>2. 本地存储与 App Group</h2>
+        <p>本应用使用 Apple SwiftData 在设备本地存储静心会话记录、包浆进度与偏好设置，并仅通过 Apple App Group（<code>group.com.xufei.onebowl</code>）向主屏幕小组件共享必要的显示数据。</p>
+        <h2>3. Apple iCloud 私人同步（可选）</h2>
+        <p>若您已登录 Apple iCloud，一钵可通过您个人的 <strong>Apple CloudKit 私人数据库（<code>iCloud.com.xufei.onebowl</code>）</strong>与 iCloud Key-Value Storage，在您自己的 Apple 设备间可选地私密同步数据与偏好。开发者对您的 iCloud 数据零访问权限，您可随时在 iOS「设置 → iCloud」中管理或删除。</p>
+        <h2>4. 离线程序化音频与系统权限</h2>
+        <p>颂钵声学共振、环境氛围音床与念珠碰撞音均在设备本地离线程序化实时合成。一钵<strong>不请求麦克风、相机、位置或通讯录</strong>等任何敏感权限。</p>
+        <h2>5. 应用内购买（一次性终身典藏）</h2>
+        <p>一钵仅提供一项可选的非消耗型终身典藏买断（<code>com.xufei.onebowl.pro.lifetime</code>，$9.99 美元或当地 App Store 等值价格，<strong>无任何自动续期订阅</strong>）。所有交易均由 Apple App Store 通过 StoreKit 2 直接处理，开发者永远不会查看或保存您的支付详情。</p>
+        <h2>6. 儿童隐私</h2>
+        <p>鉴于本应用不收集任何个人数据，我们不会有意收集包括 13 岁以下儿童在内的任何用户的个人信息。</p>
+        <h2>7. 联系我们</h2>
+        <p>如有任何隐私相关疑问，请联系：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另请查阅 <a href="./terms.html?lang=zh-Hans">使用条款</a>。</p>
+      </section>
+
+      <!-- English -->
+      <section class="lang-pane" data-pane="en" lang="en">
+        <div class="badge">
+          <strong>Core Promise:</strong> OneBowl is a quiet, offline-first Eastern sleep and mindfulness companion. There is no account registration, no tracking, analytics, or advertising SDKs, and <strong>zero developer servers</strong> — we collect, transmit, and sell <strong>zero personal data</strong>.
+        </div>
+        <h2>1. Data Not Collected</h2>
+        <p><strong>None.</strong> Your calm session records, bead patina progress, and preferences (selected bowl, bead strand, paper theme, and haptic settings) remain solely yours. We do not collect, log, sell, or share any personal information.</p>
+        <h2>2. Local Storage &amp; App Group</h2>
+        <p>Calm session records, bead patina progress, and app preferences are stored locally on your device via Apple SwiftData and shared within an Apple App Group container (<code>group.com.xufei.onebowl</code>) exclusively to power Home Screen Widgets.</p>
+        <h2>3. Private Apple iCloud Sync (Optional)</h2>
+        <p>When signed in to iCloud, OneBowl supports optional private syncing across your own Apple devices through Apple's <strong>CloudKit Private Database (<code>iCloud.com.xufei.onebowl</code>)</strong> and iCloud Key-Value Storage. The developer has zero access to data inside your private iCloud container, and you can manage or delete it anytime in iOS Settings → iCloud.</p>
+        <h2>4. Offline Procedural Audio &amp; Permissions</h2>
+        <p>All singing bowl acoustics, ambient sound beds, and tactile bead sounds are synthesized procedurally and offline on your device. OneBowl requests <strong>no microphone, camera, location, or contacts permissions</strong>.</p>
+        <h2>5. In-App Purchase (Lifetime Collection)</h2>
+        <p>OneBowl offers a single optional Non-Consumable Lifetime Collection purchase (<code>com.xufei.onebowl.pro.lifetime</code>, $9.99 USD or local App Store equivalent) with <strong>no auto-renewing subscriptions</strong>. Purchases are processed directly by the Apple App Store via StoreKit 2; the developer never sees or stores your payment details.</p>
+        <h2>6. Children's Privacy</h2>
+        <p>Because OneBowl collects no personal data of any kind, we do not knowingly collect personal information from children under 13 or any other users.</p>
+        <h2>7. Contact Us</h2>
+        <p>Questions about privacy? Email us at <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. You may also review our <a href="./terms.html?lang=en">Terms of Use</a>.</p>
+      </section>
+
+      <!-- Japanese -->
+      <section class="lang-pane" data-pane="ja" lang="ja">
+        <div class="badge">
+          <strong>プライバシーへの約束：</strong>OneBowl は静かでオフラインファーストの東洋式スリープ＆マインドフルネス体験アプリです。アカウント登録は不要で、トラッキング・解析・広告 SDK は一切含まれていません。<strong>開発者サーバーは存在せず</strong>、個人データの収集・送信・販売は<strong>一切行いません</strong>。
+        </div>
+        <h2>1. 収集しないデータ</h2>
+        <p><strong>一切の個人データを収集しません。</strong>静穏セッションの記録、数珠の経年変化（パティナ）進捗、各種設定（ボウル、数珠の種類、紙面テーマ、触覚フィードバック）はすべてお客様の端末内のみで管理され、開発者が閲覧・収集することはありません。</p>
+        <h2>2. 端末内ストレージと App Group</h2>
+        <p>セッション記録、パティナ進捗、および環境設定は Apple SwiftData を用いて端末内にローカル保存され、ホーム画面ウィジェットへの表示目的のみに Apple App Group（<code>group.com.xufei.onebowl</code>）内で共有されます。</p>
+        <h2>3. Apple iCloud プライベート同期（任意）</h2>
+        <p>iCloud にサインインしている場合、お客様ご自身の Apple デバイス間で <strong>Apple CloudKit プライベートデータベース（<code>iCloud.com.xufei.onebowl</code>）</strong>および iCloud Key-Value Storage を通じた任意のプライベート同期を利用できます。開発者はお客様の iCloud データに一切アクセスできず、iOS の「設定 → iCloud」からいつでも管理・削除できます。</p>
+        <h2>4. オフライン・プロシージャル音響と権限</h2>
+        <p>シンギングボウルの響き、環境音、数珠の音はすべて端末内でオフラインのままリアルタイム合成されます。OneBowl は<strong>マイク、カメラ、位置情報、連絡先などの権限を一切要求しません</strong>。</p>
+        <h2>5. アプリ内課金（買い切り）</h2>
+        <p>OneBowl が提供するのは任意の非消耗型買い切りパック「フルコレクション」（<code>com.xufei.onebowl.pro.lifetime</code>、$9.99 USD または各国 App Store 相当額）の 1 種類のみであり、<strong>自動更新サブスクリプションはありません</strong>。決済は Apple App Store の StoreKit 2 経由で直接処理され、開発者がお支払い情報を見ることはありません。</p>
+        <h2>6. お子様のプライバシー</h2>
+        <p>本アプリはいかなる個人情報も収集しないため、13 歳未満のお子様を含む利用者の個人情報を意図的に収集することはありません。</p>
+        <h2>7. お問い合わせ</h2>
+        <p>本ポリシーに関するご質問は <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a> までご連絡ください。<a href="./terms.html?lang=ja">利用規約</a> もあわせてご確認ください。</p>
+      </section>
+
+      <!-- Korean -->
+      <section class="lang-pane" data-pane="ko" lang="ko">
+        <div class="badge">
+          <strong>핵심 약속:</strong> OneBowl은 조용하고 오프라인 우선인 동양 수면 및 마음챙김 동반자 앱입니다. 계정 가입이 필요 없으며, 추적·분석·광고 SDK가 전혀 없고 <strong>자체 서버를 운영하지 않습니다</strong>. 어떠한 개인정보도 수집·전송·판매하지 않습니다.
+        </div>
+        <h2>1. 수집하지 않는 데이터</h2>
+        <p><strong>수집하는 개인정보가 없습니다.</strong> 휴식 세션 기록, 염주 손때(파티나) 진행도 및 사용자 설정(싱잉볼, 염주 줄, 한지 테마, 햅틱 등)은 기기 내에만 보관되며 개발자가 수집하거나 열람하지 않습니다.</p>
+        <h2>2. 로컬 저장소 및 App Group</h2>
+        <p>세션 기록, 파티나 진행도 및 선호 설정은 Apple SwiftData로 기기에 로컬 저장되며, 홈 화면 위젯 표시를 위해서만 Apple App Group(<code>group.com.xufei.onebowl</code>)을 통해 공유됩니다.</p>
+        <h2>3. Apple iCloud 비공개 동기화(선택 사항)</h2>
+        <p>Apple iCloud에 로그인한 경우, <strong>Apple CloudKit 비공개 데이터베이스(<code>iCloud.com.xufei.onebowl</code>)</strong> 및 iCloud 키-값 저장소를 통해 본인의 Apple 기기 간 비공개 동기화를 선택적으로 사용할 수 있습니다. 개발자는 사용자의 iCloud 데이터에 접근할 권한이 전혀 없으며, 언제든 iOS 「설정 → iCloud」에서 관리하거나 삭제할 수 있습니다.</p>
+        <h2>4. 오프라인 절차적 오디오 및 권한</h2>
+        <p>싱잉볼 음향, 환경음 및 염주 소리는 기기에서 오프라인으로 실시간 절차적 합성됩니다. OneBowl은 <strong>마이크, 카메라, 위치 또는 연락처 권한을 요청하지 않습니다</strong>.</p>
+        <h2>5. 인앱 결제(평생 소장 단품)</h2>
+        <p>OneBowl은 선택 사항인 단일 비소모성 평생 컬렉션(<code>com.xufei.onebowl.pro.lifetime</code>, $9.99 USD 또는 현지 App Store 동등 금액)만 제공하며, <strong>자동 갱신 구독은 전혀 없습니다</strong>. 결제는 Apple App Store의 StoreKit 2를 통해 직접 처리되므로 개발자는 결제 세부 정보를 볼 수 없습니다.</p>
+        <h2>6. 아동 개인정보 보호</h2>
+        <p>본 앱은 어떠한 개인정보도 수집하지 않으므로, 13세 미만 아동을 포함한 모든 이용자의 개인정보를 의도적으로 수집하지 않습니다.</p>
+        <h2>7. 문의</h2>
+        <p>개인정보 처리방침에 대한 문의는 <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>으로 보내 주세요. <a href="./terms.html?lang=ko">이용약관</a>도 함께 확인하실 수 있습니다.</p>
+      </section>
+
+      <!-- French -->
+      <section class="lang-pane" data-pane="fr" lang="fr">
+        <div class="badge">
+          <strong>Engagement fondamental :</strong> OneBowl est un compagnon oriental de sommeil et de pleine conscience, silencieux et pensé pour fonctionner hors ligne. Sans création de compte, sans SDK de suivi, d’analyse ni de publicité, et sans <strong>aucun serveur développeur</strong> : nous ne collectons, ne transmettons ni ne vendons <strong>aucune donnée personnelle</strong>.
+        </div>
+        <h2>1. Aucune donnée collectée</h2>
+        <p><strong>Aucune.</strong> Vos sessions de calme, la patine de vos perles et vos préférences (bol chantant, chapelet, thème papier, retours haptiques) restent strictement locales et privées. Aucune donnée personnelle n’est collectée ni partagée.</p>
+        <h2>2. Stockage local et App Group</h2>
+        <p>Vos sessions, votre progression de patine et vos réglages sont stockés localement sur votre appareil via Apple SwiftData et partagés via un conteneur Apple App Group (<code>group.com.xufei.onebowl</code>) exclusivement pour les widgets de l’écran d’accueil.</p>
+        <h2>3. Synchronisation privée Apple iCloud (facultative)</h2>
+        <p>Si vous êtes connecté à iCloud, OneBowl peut synchroniser de manière facultative et privée vos données entre vos propres appareils Apple via la <strong>base de données privée Apple CloudKit (<code>iCloud.com.xufei.onebowl</code>)</strong> et iCloud Key-Value Storage. Le développeur n’a aucun accès à vos données iCloud, que vous pouvez gérer ou supprimer à tout moment dans Réglages iOS → iCloud.</p>
+        <h2>4. Audio procédural hors ligne et autorisations</h2>
+        <p>Les harmoniques de bol chantant, les ambiances sonores et les sons de perles sont synthétisés de façon procédurale et hors ligne sur l’appareil. OneBowl ne demande <strong>aucune autorisation d’accès au micro, à la caméra, à la localisation ou aux contacts</strong>.</p>
+        <h2>5. Achat intégré (Collection à vie unique)</h2>
+        <p>OneBowl propose un seul achat intégré facultatif non consommable, la Collection complète à vie (<code>com.xufei.onebowl.pro.lifetime</code>, 9,99 $ USD ou équivalent local App Store), <strong>sans aucun abonnement à renouvellement automatique</strong>. Le paiement est traité directement par l’App Store d’Apple via StoreKit 2 ; le développeur n’accède jamais à vos données bancaires.</p>
+        <h2>6. Confidentialité des enfants</h2>
+        <p>Comme OneBowl ne collecte aucune donnée personnelle, nous ne recueillons sciemment aucune information auprès d’enfants de moins de 13 ans ni d’aucun autre utilisateur.</p>
+        <h2>7. Nous contacter</h2>
+        <p>Pour toute question relative à la confidentialité, écrivez-nous à <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Vous pouvez aussi consulter nos <a href="./terms.html?lang=fr">Conditions d’utilisation</a>.</p>
+      </section>
+
+      <!-- German -->
+      <section class="lang-pane" data-pane="de" lang="de">
+        <div class="badge">
+          <strong>Grundversprechen:</strong> OneBowl ist ein ruhiger, offlinefähiger Begleiter für ostasiatische Schlafkultur und Achtsamkeit. Ohne Kontoregistrierung, ohne Tracking-, Analyse- oder Werbe-SDKs und ohne <strong>eigene Server</strong> erheben, übertragen oder verkaufen wir <strong>keinerlei personenbezogene Daten</strong>.
+        </div>
+        <h2>1. Keine Datenerhebung</h2>
+        <p><strong>Keine.</strong> Deine Ruhesitzungen, die Patina-Entwicklung deiner Perlen und deine Einstellungen (Klangschale, Perlenkette, Papierthema, Haptik) bleiben ausschließlich unter deiner Kontrolle. Es werden keinerlei personenbezogene Daten erhoben.</p>
+        <h2>2. Lokaler Speicher &amp; App Group</h2>
+        <p>Sitzungsprotokolle, Perlen-Patina und Einstellungen werden lokal per Apple SwiftData auf deinem Gerät gespeichert und über eine Apple App Group (<code>group.com.xufei.onebowl</code>) ausschließlich zur Versorgung der Home-Bildschirm-Widgets geteilt.</p>
+        <h2>3. Private Apple-iCloud-Synchronisierung (optional)</h2>
+        <p>Bei aktiviertem iCloud-Konto bietet OneBowl eine optionale private Synchronisierung zwischen deinen eigenen Apple-Geräten über die <strong>private Apple-CloudKit-Datenbank (<code>iCloud.com.xufei.onebowl</code>)</strong> und den iCloud Key-Value Store. Der Entwickler hat keinerlei Zugriff auf deine iCloud-Daten; du kannst sie jederzeit unter iOS-Einstellungen → iCloud verwalten oder löschen.</p>
+        <h2>4. Prozedurales Offline-Audio &amp; Berechtigungen</h2>
+        <p>Klangschalen-Akustik, Hintergrundklänge und Perlen-Töne werden offline und prozedural direkt auf dem Gerät erzeugt. OneBowl fordert <strong>keine Mikrofon-, Kamera-, Standort- oder Kontaktberechtigungen</strong> an.</p>
+        <h2>5. In-App-Kauf (Einmalige Vollversion)</h2>
+        <p>OneBowl bietet genau einen optionalen, nicht verbrauchbaren Einmalkauf für die vollständige Kollektion (<code>com.xufei.onebowl.pro.lifetime</code>, 9,99 USD bzw. lokaler App-Store-Gegenwert) — <strong>ohne sich automatisch verlängernde Abonnements</strong>. Die Abwicklung erfolgt direkt über den Apple App Store via StoreKit 2; der Entwickler sieht deine Zahlungsdaten niemals.</p>
+        <h2>6. Datenschutz für Kinder</h2>
+        <p>Da OneBowl keinerlei personenbezogene Daten erhebt, erfassen wir wissentlich keine Informationen von Kindern unter 13 Jahren oder anderen Nutzern.</p>
+        <h2>7. Kontakt</h2>
+        <p>Bei Fragen zum Datenschutz erreichst du uns unter <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Bitte beachte auch unsere <a href="./terms.html?lang=de">Nutzungsbedingungen</a>.</p>
+      </section>
+
+      <!-- Russian -->
+      <section class="lang-pane" data-pane="ru" lang="ru">
+        <div class="badge">
+          <strong>Главное обещание:</strong> OneBowl — спокойное офлайн-ориентированное восточное приложение для сна и осознанности. Без регистрации аккаунта, без трекеров, аналитики и рекламных SDK, и <strong>без собственных серверов</strong>: мы не собираем, не передаём и не продаём <strong>никакие персональные данные</strong>.
+        </div>
+        <h2>1. Данные не собираются</h2>
+        <p><strong>Никаких.</strong> Записи ваших сеансов покоя, прогресс патины бусин и настройки (выбранная чаша, чётки, тема бумаги и тактильный отклик) хранятся только у вас. Мы не собираем и не передаём никакие личные сведения.</p>
+        <h2>2. Локальное хранилище и App Group</h2>
+        <p>Записи сеансов, прогресс патины бусин и предпочтения сохраняются локально на устройстве с помощью Apple SwiftData и передаются через контейнер Apple App Group (<code>group.com.xufei.onebowl</code>) исключительно для работы виджетов экрана «Домой».</p>
+        <h2>3. Приватная синхронизация Apple iCloud (по желанию)</h2>
+        <p>При входе в iCloud доступна необязательная приватная синхронизация между вашими устройствами Apple через <strong>приватную базу Apple CloudKit (<code>iCloud.com.xufei.onebowl</code>)</strong> и iCloud Key-Value Storage. У разработчика нет доступа к вашим данным в iCloud; управлять ими или удалить их можно в любое время в «Настройки iOS → iCloud».</p>
+        <h2>4. Офлайн процедурное аудио и разрешения</h2>
+        <p>Звучание поющей чаши, фоновые звуки и щелчки бусин синтезируются процедурно в режиме офлайн прямо на устройстве. OneBowl <strong>не запрашивает доступ к микрофону, камере, геолокации или контактам</strong>.</p>
+        <h2>5. Встроенная покупка (разовая пожизненная коллекция)</h2>
+        <p>OneBowl предлагает одну необязательную нерасходуемую покупку — Полную коллекцию навсегда (<code>com.xufei.onebowl.pro.lifetime</code>, $9.99 USD или эквивалент в местной валюте App Store) — <strong>без каких-либо автоматически продлеваемых подписок</strong>. Оплата обрабатывается напрямую Apple App Store через StoreKit 2; разработчик никогда не видит платёжные данные.</p>
+        <h2>6. Конфиденциальность детей</h2>
+        <p>Поскольку OneBowl не собирает никаких персональных данных, мы сознательно не собираем сведения о детях младше 13 лет или любых других пользователях.</p>
+        <h2>7. Связь с нами</h2>
+        <p>По вопросам конфиденциальности пишите на <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Также ознакомьтесь с <a href="./terms.html?lang=ru">Условиями использования</a>.</p>
+      </section>
+
+      <footer>
+        <span>© 2026 Dayleaf Studio · OneBowl (一鉢 / 一钵)</span>
+        <span><a href="./terms.html" id="footer-terms">Terms of Use / 使用條款</a></span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var meta = {
+        "zh-Hant": { title: "一鉢 · 隱私政策", sub: "生效日期：2026 年 12 月 28 日 · 離線優先 · 不收集資料", terms: "使用條款" },
+        "zh-Hans": { title: "一钵 · 隐私政策", sub: "生效日期：2026 年 12 月 28 日 · 离线优先 · 不收集数据", terms: "使用条款" },
+        "en":      { title: "OneBowl · Privacy Policy", sub: "Effective December 28, 2026 · Offline-First · Zero Data Collected", terms: "Terms of Use" },
+        "ja":      { title: "OneBowl · プライバシーポリシー", sub: "発効日：2026年12月28日 · オフラインファースト · データ収集なし", terms: "利用規約" },
+        "ko":      { title: "OneBowl · 개인정보 처리방침", sub: "시행일: 2026년 12월 28일 · 오프라인 우선 · 데이터 수집 없음", terms: "이용약관" },
+        "fr":      { title: "OneBowl · Confidentialité", sub: "En vigueur le 28 décembre 2026 · Hors ligne · Aucune donnée collectée", terms: "Conditions d’utilisation" },
+        "de":      { title: "OneBowl · Datenschutz", sub: "Gültig ab 28. Dezember 2026 · Offlinefähig · Keine Datenerhebung", terms: "Nutzungsbedingungen" },
+        "ru":      { title: "OneBowl · Конфиденциальность", sub: "Вступает в силу 28 декабря 2026 г. · Офлайн · Без сбора данных", terms: "Условия использования" }
+      };
+      function normalizeTag(tag) {
+        var t = (tag || "").toLowerCase().replace(/_/g, "-");
+        if (!t) return null;
+        if (t === "zh-hant" || t.indexOf("zh-tw") === 0 || t.indexOf("zh-hk") === 0 || t.indexOf("zh-mo") === 0) return "zh-Hant";
+        if (t === "zh-hans" || t.indexOf("zh-cn") === 0 || t.indexOf("zh-sg") === 0) return "zh-Hans";
+        if (t.indexOf("zh") === 0) return "zh-Hant";
+        if (t.indexOf("ja") === 0) return "ja";
+        if (t.indexOf("ko") === 0) return "ko";
+        if (t.indexOf("fr") === 0) return "fr";
+        if (t.indexOf("de") === 0) return "de";
+        if (t.indexOf("ru") === 0) return "ru";
+        if (t.indexOf("en") === 0) return "en";
+        return null;
+      }
+      function detectLang() {
+        var q = new URLSearchParams(location.search).get("lang");
+        var matched = normalizeTag(q);
+        if (matched && meta[matched]) return matched;
+        var nav = normalizeTag(navigator.language || "en");
+        return (nav && meta[nav]) ? nav : "en";
+      }
+      function apply(lang) {
+        if (!meta[lang]) lang = "en";
+        document.documentElement.lang = lang;
+        document.title = meta[lang].title;
+        document.getElementById("page-title").textContent = meta[lang].title;
+        document.getElementById("page-sub").textContent = meta[lang].sub;
+        var ft = document.getElementById("footer-terms");
+        ft.textContent = meta[lang].terms;
+        ft.href = "./terms.html?lang=" + encodeURIComponent(lang);
+        document.querySelectorAll(".lang-pane").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-pane") === lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-lang")); });
+      });
+      apply(detectLang());
+    })();
+  </script>
+</body>
+</html>

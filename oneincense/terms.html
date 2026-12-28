@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一炷香 OneIncense — 使用條款 / Terms of Use</title>
+  <meta name="description" content="OneIncense (一炷香) Terms of Use &amp; EULA — free core experience, single lifetime purchase with zero auto-renewing subscriptions, non-medical disclaimer, and Apple Standard EULA." />
+  <style>
+    :root {
+      --paper: #f7f2e8;
+      --card: #fffdf8;
+      --ink: #241f1c;
+      --muted: #6c625a;
+      --cinnabar: #b83b28;
+      --gold: #c49746;
+      --border: rgba(36, 31, 28, 0.11);
+      --soft: rgba(184, 59, 40, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background:
+        radial-gradient(circle at 16% 10%, rgba(196, 151, 70, 0.10), transparent 42%),
+        radial-gradient(circle at 86% 24%, rgba(184, 59, 40, 0.06), transparent 44%),
+        var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "PingFang SC", "Hiragino Kaku Gothic ProN", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.74;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 18px 48px rgba(36, 31, 28, 0.07);
+      overflow: hidden;
+    }
+    .top-bar {
+      height: 6px;
+      background: linear-gradient(90deg, var(--cinnabar), var(--gold), var(--cinnabar));
+    }
+    .inner { padding: 32px 28px 36px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .seal {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--cinnabar);
+      color: #fffdf8;
+      display: grid;
+      place-items: center;
+      font-family: "Songti TC", "Songti SC", "Hiragino Mincho ProN", Georgia, serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      box-shadow: inset 0 0 0 2px rgba(255, 253, 248, 0.25);
+      flex-shrink: 0;
+    }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: 0.4px; }
+    .subtitle { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+    .lang-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      max-width: 100%;
+      background: rgba(36, 31, 28, 0.05);
+      padding: 4px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--cinnabar);
+      color: #fffdf8;
+    }
+    .badge {
+      margin: 22px 0 0;
+      padding: 14px 16px;
+      background: var(--soft);
+      border-left: 3.5px solid var(--cinnabar);
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    h2 { margin: 26px 0 10px; font-size: 17px; font-weight: 700; color: var(--ink); }
+    p, li { font-size: 14.5px; color: #362f2b; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--cinnabar); text-decoration: none; border-bottom: 1px solid rgba(184, 59, 40, 0.35); }
+    a:hover { border-bottom-color: var(--cinnabar); }
+    .lang-pane { display: none; }
+    .lang-pane.active { display: block; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .inner { padding: 24px 18px 28px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="top-bar"></div>
+    <div class="inner">
+      <header>
+        <div class="brand">
+          <div class="seal" aria-hidden="true">一炷</div>
+          <div>
+            <h1 id="page-title">一炷香 · 使用條款</h1>
+            <p class="subtitle" id="page-sub">生效日期：2026 年 12 月 28 日 · 單次買斷永久典藏（無訂閱）與非醫療聲明</p>
+          </div>
+        </div>
+        <nav class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+          <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
+          <button class="lang-btn" data-lang="en">English</button>
+          <button class="lang-btn" data-lang="ja">日本語</button>
+          <button class="lang-btn" data-lang="ko">한국어</button>
+          <button class="lang-btn" data-lang="fr">Français</button>
+          <button class="lang-btn" data-lang="de">Deutsch</button>
+          <button class="lang-btn" data-lang="ru">Русский</button>
+        </nav>
+      </header>
+
+      <!-- Traditional Chinese -->
+      <section class="lang-pane" data-pane="zh-Hant" lang="zh-Hant">
+        <div class="badge">
+          <strong>日常專注伴侶與非醫療聲明：</strong>「一炷香」旨在提供寧靜的日常專注、閱讀與靜心工作計時體驗。本應用<strong>並非醫療、臨床或心理治療裝置</strong>，亦不構成任何醫療診斷或健康建議。
+        </div>
+        <h2>1. 授權協議</h2>
+        <p>下載或使用「一炷香」即表示您同意本使用條款以及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準最終用戶授權協議（Standard EULA）</a>。</p>
+        <h2>2. 永久免費核心與單次買斷永久典藏（無訂閱）</h2>
+        <ul>
+          <li><strong>免費核心體驗：</strong>核心焚香專注計時、六週期專注統計（今日／本週／本月／本季／本年／累計）、素心檀香、宣紙銅座香案與基礎環境聲景<strong>永久免費且零廣告</strong>。</li>
+          <li><strong>永久典藏（單次買斷）：</strong>可選之「永久典藏」（<code>com.xufei.oneincense.pro.lifetime</code>，參考售價 $9.99 USD，依各地區 App Store 實際顯示為準）為<strong>一次性非消耗型買斷</strong>，<strong>絕無任何自動續訂扣款</strong>。</li>
+        </ul>
+        <h2>3. 恢復購買與退款</h2>
+        <p>您可隨時在登入同一 Apple ID 的裝置上透過應用內「恢復購買」重新取得永久典藏權益。所有帳務與退款事宜均受 Apple App Store 政策及 Apple 標準 EULA 約束，並由 Apple 透過 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 受理。</p>
+        <h2>4. 知識產權</h2>
+        <p>本應用內的程序化材質紋理、東方器物造型設計、離線合成音訊與原始碼皆歸 Dayleaf Studio 所有，僅授權您作個人非商業使用，未經許可不得複製或再分發。</p>
+        <h2>5. 免責與責任限制</h2>
+        <p>本應用按「現狀」提供，不作任何明示或暗示之保證。在適用法律允許之最大範圍內，Dayleaf Studio 不對因使用本應用或本機資料遺失所致之間接、附帶或衍生損失承擔責任。</p>
+        <h2>6. 聯絡我們</h2>
+        <p>如需技術支援或有任何疑問，請來信：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另可查閱 <a href="./privacy.html?lang=zh-Hant">隱私政策</a>。</p>
+      </section>
+
+      <!-- Simplified Chinese -->
+      <section class="lang-pane" data-pane="zh-Hans" lang="zh-Hans">
+        <div class="badge">
+          <strong>日常专注伴侣与非医疗声明：</strong>「一炷香」旨在提供宁静的日常专注、阅读与静心工作计时体验。本应用<strong>并非医疗、临床或心理治疗设备</strong>，也不构成任何医疗诊断或健康建议。
+        </div>
+        <h2>1. 许可协议</h2>
+        <p>下载或使用「一炷香」即表示您同意本使用条款及 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（Standard EULA）</a>。</p>
+        <h2>2. 永久免费核心与单次买断永久典藏（无订阅）</h2>
+        <ul>
+          <li><strong>免费核心体验：</strong>核心焚香专注计时、6 周期专注记录（今日／本周／本月／本季／本年／全部）、素心檀香、宣纸铜座香案与基础环境声景<strong>永久免费且零广告</strong>。</li>
+          <li><strong>永久典藏（单次买断）：</strong>可选的「永久典藏」（<code>com.xufei.oneincense.pro.lifetime</code>，参考售价 $9.99 USD，具体以所在地区 App Store 显示为准）为<strong>一次性非消耗型买断</strong>，<strong>无任何自动续费订阅</strong>。</li>
+        </ul>
+        <h2>3. 恢复购买与退款</h2>
+        <p>您可随时在登录同一 Apple ID 的设备上通过应用内「恢复购买」免费重新获取权益。所有扣款与退款均受 Apple App Store 政策及 Apple 标准 EULA 约束，并由 Apple 通过 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> 统一受理。</p>
+        <h2>4. 知识产权</h2>
+        <p>应用内的程序化纹理、东方器物造型、离线合成音频与源代码均归 Dayleaf Studio 所有，仅授权您作个人非商业使用，未经书面许可不得用于商业再分发。</p>
+        <h2>5. 免责与责任限制</h2>
+        <p>本应用按「现状」提供，不作任何明示或暗示的担保。在适用法律允许的最大范围内，Dayleaf Studio 不对因使用本应用或本地数据丢失而产生的间接或附带损失承担责任。</p>
+        <h2>6. 联系我们</h2>
+        <p>如需技术支持或有任何疑问，请联系：<a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>。另可查阅 <a href="./privacy.html?lang=zh-Hans">隐私政策</a>。</p>
+      </section>
+
+      <!-- English -->
+      <section class="lang-pane" data-pane="en" lang="en">
+        <div class="badge">
+          <strong>Everyday Focus Companion (Non-Medical Disclaimer):</strong> OneIncense is designed as a calm daily focus, reading, and mindful work timer. It is <strong>NOT</strong> a medical, clinical, or therapeutic device and does not provide medical or health advice.
+        </div>
+        <h2>1. License &amp; Apple Standard EULA</h2>
+        <p>By downloading or using OneIncense, you agree to these Terms of Use together with <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Standard End User License Agreement (EULA)</a>.</p>
+        <h2>2. Free Core &amp; Single Lifetime Purchase (No Subscriptions)</h2>
+        <ul>
+          <li><strong>Free Forever Core:</strong> Core incense focus sessions, 6-period focus tracking (today, week, month, quarter, year, and all-time), Plain Sandalwood, Xuan Bronze Holder, and core ambient stems are <strong>free forever with zero ads</strong>.</li>
+          <li><strong>Lifetime Collection (One-Time Purchase):</strong> The optional Lifetime Collection (<code>com.xufei.oneincense.pro.lifetime</code>, $9.99 USD or local App Store equivalent) is a <strong>one-time Non-Consumable purchase</strong> with <strong>zero auto-renewing subscriptions</strong>.</li>
+        </ul>
+        <h2>3. Restore &amp; Refunds</h2>
+        <p>You may use Restore Purchase anytime on devices signed in with the same Apple ID. All billing and refund requests are governed by Apple App Store policies and Apple's Standard EULA, and handled by Apple via <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+        <h2>4. Intellectual Property</h2>
+        <p>All procedural textures, vessel designs, synthesized audio, and source code remain the property of Dayleaf Studio and are licensed strictly for personal, non-commercial use.</p>
+        <h2>5. Disclaimer &amp; Limitation of Liability</h2>
+        <p>OneIncense is provided "as is" without warranties of any kind. To the maximum extent permitted by law, Dayleaf Studio is not liable for indirect, incidental, or consequential damages arising from use of the app or loss of local device data.</p>
+        <h2>6. Contact Us</h2>
+        <p>For support or inquiries, contact <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Please also review our <a href="./privacy.html?lang=en">Privacy Policy</a>.</p>
+      </section>
+
+      <!-- Japanese -->
+      <section class="lang-pane" data-pane="ja" lang="ja">
+        <div class="badge">
+          <strong>日常の集中コンパニオン（非医療免責事項）：</strong>OneIncense は、穏やかな日々の集中・読書・マインドフルな作業のためのタイマーです。<strong>医療・臨床・治療目的の機器ではなく</strong>、医療上または健康上の助言を提供するものではありません。
+        </div>
+        <h2>1. ライセンスと Apple 標準 EULA</h2>
+        <p>OneIncense をダウンロードまたは利用することで、本利用規約および <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準エンドユーザー使用許諾契約（Standard EULA）</a> に同意したものとみなされます。</p>
+        <h2>2. 無料コア機能と単一買い切りプラン（サブスクリプションなし）</h2>
+        <ul>
+          <li><strong>永久無料のコア体験：</strong>お香による集中セッション、6 期間トラッキング（今日・今週・今月・今四半期・今年・累計）、素心檀香（Plain Sandalwood）、宣紙銅座（Xuan Bronze Holder）、および基本の環境音ステムは、<strong>広告なしで永久無料</strong>です。</li>
+          <li><strong>永久コレクション（買い切り）：</strong>任意の「永久コレクション」（<code>com.xufei.oneincense.pro.lifetime</code>、$9.99 USD または各国 App Store 相当額）は<strong>1 回限りの非消耗型購入</strong>であり、<strong>自動更新サブスクリプションは一切ありません</strong>。</li>
+        </ul>
+        <h2>3. 購入の復元と返金</h2>
+        <p>同じ Apple ID でサインインした端末であれば、いつでも「購入を復元」からアクセスを取り戻せます。請求および返金は Apple App Store ポリシーおよび Apple 標準 EULA に準拠し、Apple（<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>）にて処理されます。</p>
+        <h2>4. 知的財産権</h2>
+        <p>プロシージャルテクスチャ、器物デザイン、合成オーディオおよびソースコードの権利はすべて Dayleaf Studio に帰属し、個人の非商用利用に限り許諾されます。</p>
+        <h2>5. 免責事項および責任制限</h2>
+        <p>本アプリは現状有姿で提供され、いかなる保証も行いません。法令で認められる最大限の範囲において、本アプリの利用または端末データ消失に伴う間接的・付随的損害について Dayleaf Studio は責任を負いません。</p>
+        <h2>6. お問い合わせ</h2>
+        <p>サポートやご質問は <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a> までお問い合わせください。<a href="./privacy.html?lang=ja">プライバシーポリシー</a> もあわせてご確認ください。</p>
+      </section>
+
+      <!-- Korean -->
+      <section class="lang-pane" data-pane="ko" lang="ko">
+        <div class="badge">
+          <strong>일상 집중 컴패니언(비의료 면책 안내):</strong> OneIncense는 차분한 일상 집중, 독서 및 마음챙김 작업을 돕는 타이머입니다. 본 앱은 <strong>의료·임상·치료 기기가 아니며</strong>, 어떠한 의학적·건강적 조언도 제공하지 않습니다.
+        </div>
+        <h2>1. 라이선스 및 Apple 표준 EULA</h2>
+        <p>OneIncense를 다운로드하거나 사용함으로써 귀하는 본 이용약관과 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 표준 최종 사용자 사용권 계약(Standard EULA)</a>에 동의하게 됩니다.</p>
+        <h2>2. 평생 무료 핵심 기능 및 단일 영구 소장 결제(구독 없음)</h2>
+        <ul>
+          <li><strong>평생 무료 핵심 체험:</strong> 핵심 향 집중 세션, 6기간 집중 기록(오늘/주/월/분기/연/전체), 소심 단향(Plain Sandalwood), 선지 청동 받침(Xuan Bronze Holder) 및 기본 환경음 스템은 <strong>광고 없이 평생 무료</strong>입니다.</li>
+          <li><strong>영구 소장(1회 결제):</strong> 선택형 영구 소장(<code>com.xufei.oneincense.pro.lifetime</code>, $9.99 USD 또는 현지 App Store 동등 가격)은 <strong>1회성 비소모성 구매</strong>이며 <strong>자동 갱신 구독이 전혀 없습니다</strong>.</li>
+        </ul>
+        <h2>3. 구매 복원 및 환불</h2>
+        <p>동일한 Apple ID로 로그인한 기기에서 언제든 「구매 복원」을 통해 혜택을 다시 활성화할 수 있습니다. 모든 결제 및 환불은 Apple App Store 정책과 Apple 표준 EULA에 따르며, Apple(<a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>)에서 전담 처리합니다.</p>
+        <h2>4. 지식재산권</h2>
+        <p>절차적 텍스처, 기물 디자인, 합성 오디오 및 소스 코드에 대한 모든 권리는 Dayleaf Studio에 귀속되며, 개인의 비상업적 용도로만 라이선스가 부여됩니다.</p>
+        <h2>5. 면책 및 책임 제한</h2>
+        <p>OneIncense는 “있는 그대로” 제공되며 어떠한 명시적·묵시적 보증도 하지 않습니다. 관련 법령이 허용하는 최대 범위 내에서 Dayleaf Studio는 앱 사용 또는 기기 데이터 손실로 인한 간접적·부수적 손해에 대해 책임을 지지 않습니다.</p>
+        <h2>6. 문의</h2>
+        <p>지원이나 문의 사항이 있으시면 <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>으로 연락해 주세요. <a href="./privacy.html?lang=ko">개인정보 처리방침</a>도 함께 확인하시기 바랍니다.</p>
+      </section>
+
+      <!-- French -->
+      <section class="lang-pane" data-pane="fr" lang="fr">
+        <div class="badge">
+          <strong>Compagnon de concentration quotidien (Avertissement non médical) :</strong> OneIncense est conçu comme un minuteur apaisant pour la concentration quotidienne, la lecture et le travail en pleine conscience. Il ne s’agit <strong>PAS</strong> d’un dispositif médical, clinique ou thérapeutique.
+        </div>
+        <h2>1. Licence et CLUF standard d’Apple</h2>
+        <p>En téléchargeant ou en utilisant OneIncense, vous acceptez les présentes Conditions d’utilisation ainsi que le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Contrat de licence utilisateur final standard d’Apple (Standard EULA)</a>.</p>
+        <h2>2. Fonctions essentielles gratuites et achat unique à vie (Sans abonnement)</h2>
+        <ul>
+          <li><strong>Cœur gratuit à vie :</strong> Les sessions de concentration à l’encens, le suivi sur 6 périodes (aujourd’hui, semaine, mois, trimestre, année et total), le bois de santal sobre (Plain Sandalwood), le porte-encens en bronze Xuan et les pistes d’ambiance essentielles sont <strong>gratuits à vie et sans publicité</strong>.</li>
+          <li><strong>Collection à vie (achat unique) :</strong> La Collection à vie facultative (<code>com.xufei.oneincense.pro.lifetime</code>, 9,99&nbsp;$ USD ou équivalent local sur l’App Store) est un <strong>achat non consommable unique</strong>, <strong>sans aucun abonnement à renouvellement automatique</strong>.</li>
+        </ul>
+        <h2>3. Restauration et remboursements</h2>
+        <p>Vous pouvez utiliser « Restaurer les achats » à tout moment sur les appareils connectés au même identifiant Apple. La facturation et les remboursements sont régis par les règles de l’Apple App Store et le Standard EULA d’Apple, et traités via <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+        <h2>4. Propriété intellectuelle</h2>
+        <p>L’ensemble des textures procédurales, designs de supports, sons synthétisés et codes sources demeure la propriété de Dayleaf Studio et vous est concédé sous licence uniquement pour un usage personnel et non commercial.</p>
+        <h2>5. Exclusion de garantie et limitation de responsabilité</h2>
+        <p>OneIncense est fourni « en l’état », sans garantie d’aucune sorte. Dans toute la mesure permise par la loi, Dayleaf Studio ne saurait être tenu responsable des dommages indirects, accessoires ou consécutifs liés à l’utilisation de l’application ou à la perte de données locales.</p>
+        <h2>6. Nous contacter</h2>
+        <p>Pour toute assistance ou question, contactez <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Consultez également notre <a href="./privacy.html?lang=fr">Politique de confidentialité</a>.</p>
+      </section>
+
+      <!-- German -->
+      <section class="lang-pane" data-pane="de" lang="de">
+        <div class="badge">
+          <strong>Alltäglicher Fokus-Begleiter (Kein Medizinprodukt):</strong> OneIncense ist als ruhiger Timer für tägliche Konzentration, Lesen und achtsames Arbeiten konzipiert. Es ist <strong>KEIN</strong> medizinisches, klinisches oder therapeutisches Gerät.
+        </div>
+        <h2>1. Lizenz &amp; Apple Standard-EULA</h2>
+        <p>Mit dem Herunterladen oder der Nutzung von OneIncense stimmst du diesen Nutzungsbedingungen sowie der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standard-Endbenutzer-Lizenzvereinbarung von Apple (Standard EULA)</a> zu.</p>
+        <h2>2. Kostenlose Basisfunktionen &amp; Einmaliger Kauf (Keine Abonnements)</h2>
+        <ul>
+          <li><strong>Dauerhaft kostenloser Kern:</strong> Zentrale Räucherstäbchen-Fokussitzungen, 6-Perioden-Auswertung (heute, Woche, Monat, Quartal, Jahr, gesamt), Plain Sandalwood, Xuan Bronze Holder und grundlegende Ambient-Klangspuren sind <strong>dauerhaft kostenlos und werbefrei</strong>.</li>
+          <li><strong>Dauerhafte Sammlung (Einmalkauf):</strong> Die optionale dauerhafte Sammlung (<code>com.xufei.oneincense.pro.lifetime</code>, 9,99&nbsp;$ USD oder lokaler App-Store-Preis) ist ein <strong>einmaliger, nicht verbrauchbarer Kauf</strong> ohne <strong>jegliche automatisch verlängerten Abonnements</strong>.</li>
+        </ul>
+        <h2>3. Wiederherstellung &amp; Erstattungen</h2>
+        <p>Käufe können jederzeit auf Geräten mit derselben Apple-ID über „Einkäufe wiederherstellen“ reaktiviert werden. Abrechnung und Erstattungen unterliegen den Richtlinien des Apple App Store sowie Apples Standard-EULA und werden über <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a> abgewickelt.</p>
+        <h2>4. Urheberrecht</h2>
+        <p>Alle prozeduralen Texturen, Gefäßdesigns, synthetisierten Klänge und Quellcodes bleiben Eigentum von Dayleaf Studio und werden ausschließlich für die persönliche, nicht-kommerzielle Nutzung lizenziert.</p>
+        <h2>5. Haftungsausschluss</h2>
+        <p>OneIncense wird „wie besehen“ ohne jegliche Gewährleistung bereitgestellt. Im gesetzlich zulässigen Umfang haftet Dayleaf Studio nicht für mittelbare, zufällige oder Folgeschäden aus der Nutzung der App oder dem Verlust lokaler Gerätedaten.</p>
+        <h2>6. Kontakt</h2>
+        <p>Für Support oder Anfragen schreib uns an <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Bitte lies auch unsere <a href="./privacy.html?lang=de">Datenschutzerklärung</a>.</p>
+      </section>
+
+      <!-- Russian -->
+      <section class="lang-pane" data-pane="ru" lang="ru">
+        <div class="badge">
+          <strong>Повседневный компаньон для концентрации (Не медицинский прибор):</strong> OneIncense создан как спокойный таймер для ежедневной концентрации, чтения и осознанной работы. Приложение <strong>НЕ</strong> является медицинским, клиническим или терапевтическим устройством.
+        </div>
+        <h2>1. Лицензия и стандартное соглашение EULA Apple</h2>
+        <p>Загружая или используя OneIncense, вы соглашаетесь с настоящими Условиями использования и <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Стандартным лицензионным соглашением Apple с конечным пользователем (Standard EULA)</a>.</p>
+        <h2>2. Бесплатная основа и разовая покупка (Без подписок)</h2>
+        <ul>
+          <li><strong>Бесплатно навсегда:</strong> Базовые сессии концентрации, статистика за 6 периодов (сегодня, неделя, месяц, квартал, год и всё время), сандал «Plain Sandalwood», бронзовая подставка «Xuan Bronze Holder» и основные фоновые звуковые дорожки <strong>бесплатны навсегда и без рекламы</strong>.</li>
+          <li><strong>Пожизненная коллекция (разовая покупка):</strong> Необязательная Пожизненная коллекция (<code>com.xufei.oneincense.pro.lifetime</code>, $9.99 USD или эквивалент в местном App Store) — это <strong>единоразовая непотребляемая покупка</strong> <strong>без каких-либо автоматически продлеваемых подписок</strong>.</li>
+        </ul>
+        <h2>3. Восстановление и возврат средств</h2>
+        <p>Вы можете восстановить покупку в любое время на устройствах с тем же Apple ID. Все вопросы оплаты и возвратов регулируются правилами Apple App Store и стандартным EULA Apple и обрабатываются через <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+        <h2>4. Интеллектуальная собственность</h2>
+        <p>Все процедурные текстуры, дизайн подставок, синтезированный звук и исходный код принадлежат Dayleaf Studio и лицензируются исключительно для личного некоммерческого использования.</p>
+        <h2>5. Отказ от гарантий и ограничение ответственности</h2>
+        <p>OneIncense предоставляется «как есть» без каких-либо гарантий. В максимальной степени, допустимой законом, Dayleaf Studio не несёт ответственности за косвенные, случайные или последующие убытки, возникшие в связи с использованием приложения или потерей локальных данных.</p>
+        <h2>6. Связь с нами</h2>
+        <p>По вопросам поддержки пишите на <a href="mailto:vlehxlsap769428406@163.com">vlehxlsap769428406@163.com</a>. Также ознакомьтесь с нашей <a href="./privacy.html?lang=ru">Политикой конфиденциальности</a>.</p>
+      </section>
+
+      <footer>
+        <span>© 2026 Dayleaf Studio</span>
+        <span><a href="./privacy.html" id="footer-privacy">Privacy Policy / 隱私政策</a></span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var meta = {
+        "zh-Hant": { title: "一炷香 · 使用條款", sub: "生效日期：2026 年 12 月 28 日 · 單次買斷永久典藏（無訂閱）與非醫療聲明", privacy: "隱私政策" },
+        "zh-Hans": { title: "一炷香 · 使用条款", sub: "生效日期：2026 年 12 月 28 日 · 单次买断永久典藏（无订阅）与非医疗声明", privacy: "隐私政策" },
+        "en":      { title: "OneIncense · Terms of Use", sub: "Effective December 28, 2026 · One-Time Lifetime Purchase & Non-Medical Disclaimer", privacy: "Privacy Policy" },
+        "ja":      { title: "OneIncense · 利用規約", sub: "発効日：2026年12月28日 · 買い切り（サブスクリプションなし）と非医療免責事項", privacy: "プライバシーポリシー" },
+        "ko":      { title: "OneIncense · 이용약관", sub: "시행일: 2026년 12월 28일 · 단일 영구 소장 결제(구독 없음) 및 비의료 면책", privacy: "개인정보 처리방침" },
+        "fr":      { title: "OneIncense · Conditions d’utilisation", sub: "En vigueur le 28 décembre 2026 · Achat unique à vie et avertissement non médical", privacy: "Confidentialité" },
+        "de":      { title: "OneIncense · Nutzungsbedingungen", sub: "Gültig ab 28. Dezember 2026 · Einmalkauf (kein Abo) & kein Medizinprodukt", privacy: "Datenschutz" },
+        "ru":      { title: "OneIncense · Условия использования", sub: "Вступает в силу 28 декабря 2026 г. · Разовая покупка и отказ от медицинских гарантий", privacy: "Конфиденциальность" }
+      };
+      function normalizeTag(tag) {
+        var t = (tag || "").toLowerCase().replace(/_/g, "-");
+        if (!t) return null;
+        if (t === "zh-hant" || t.indexOf("zh-tw") === 0 || t.indexOf("zh-hk") === 0 || t.indexOf("zh-mo") === 0) return "zh-Hant";
+        if (t === "zh-hans" || t.indexOf("zh-cn") === 0 || t.indexOf("zh-sg") === 0) return "zh-Hans";
+        if (t.indexOf("zh") === 0) return "zh-Hant";
+        if (t.indexOf("ja") === 0) return "ja";
+        if (t.indexOf("ko") === 0) return "ko";
+        if (t.indexOf("fr") === 0) return "fr";
+        if (t.indexOf("de") === 0) return "de";
+        if (t.indexOf("ru") === 0) return "ru";
+        if (t.indexOf("en") === 0) return "en";
+        return null;
+      }
+      function detectLang() {
+        var q = new URLSearchParams(location.search).get("lang");
+        var matched = normalizeTag(q);
+        if (matched && meta[matched]) return matched;
+        var nav = normalizeTag(navigator.language || "en");
+        return (nav && meta[nav]) ? nav : "en";
+      }
+      function apply(lang) {
+        if (!meta[lang]) lang = "en";
+        document.documentElement.lang = lang;
+        document.getElementById("page-title").textContent = meta[lang].title;
+        document.getElementById("page-sub").textContent = meta[lang].sub;
+        var fp = document.getElementById("footer-privacy");
+        fp.textContent = meta[lang].privacy;
+        fp.href = "./privacy.html?lang=" + encodeURIComponent(lang);
+        document.querySelectorAll(".lang-pane").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-pane") === lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () { apply(btn.getAttribute("data-lang")); });
+      });
+      apply(detectLang());
+    })();
+  </script>
+</body>
+</html>
